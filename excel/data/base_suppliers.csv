@@ -1,0 +1,9 @@
+supplier_id,supplier_name,supplier_type
+SUP-A,Supplier A - networking modules,third_party
+SUP-B,Supplier B - storage,third_party
+SUP-C,Supplier C - cold plates,third_party
+SUP-D,Supplier D - CDU and manifolds,third_party
+SUP-E,Supplier E - power shelves and PSUs,third_party
+SUP-F,Supplier F - busbars,third_party
+SUP-G,Supplier G - chassis and rack frames,third_party
+SUP-NV,NVIDIA (supplier of NVIDIA-supplied material),nvidia

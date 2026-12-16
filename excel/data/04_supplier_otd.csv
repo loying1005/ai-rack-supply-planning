@@ -1,0 +1,9 @@
+supplier_id,supplier_name,po_lines,otd_line_pct,otd_qty_pct,avg_weeks_late_when_late
+SUP-NV,NVIDIA (supplier of NVIDIA-supplied material),83,0.0,94.8,2.12
+SUP-F,Supplier F - busbars,44,79.5,85.1,2.11
+SUP-E,Supplier E - power shelves and PSUs,88,83.0,82.5,1.93
+SUP-A,Supplier A - networking modules,154,84.4,77.3,1.83
+SUP-C,Supplier C - cold plates,47,85.1,84.1,2.14
+SUP-D,Supplier D - CDU and manifolds,90,87.8,89.7,1.91
+SUP-B,Supplier B - storage,84,90.5,92.5,1.50
+SUP-G,Supplier G - chassis and rack frames,88,92.0,92.1,2.57

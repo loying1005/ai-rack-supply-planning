@@ -104,10 +104,37 @@ psql -d fii_scm -f sql/queries/01_ctb_weekly.sql
 
 Both `etl_load.py` and `validate.py` also read the connection string from the `PG_DSN` environment variable when `--dsn` is not given (e.g. `export PG_DSN="host=localhost user=postgres password=... dbname=fii_scm"`); otherwise they default to `host=/tmp user=postgres dbname=fii_scm`.
 
+## Excel planning workbook (week 2)
+
+`excel/AI_Rack_Material_Planning.xlsx` is the workbook a material planner would open every week. Every number on a report sheet is an Excel formula (XLOOKUP, SUMIFS, MINIFS, COUNTIFS, FILTER, SORTBY, SEQUENCE) over `Data_` sheets that hold the query results; light-yellow cells are the only inputs (drop-downs and the recovery plan). One labelled constant is typed in: the 13-week coverage horizon on Inventory_Health, copied from `sql/queries/05_excess_obsolete.sql`. Needs Excel 365 / 2021+.
+
+| Sheet | What it does |
+|---|---|
+| Cover | Purpose, how to use, sheet directory with links, data sources. |
+| CTB_Report | Pick a week and product: demand, clear-to-build, racks built, racks short, gating part, and the top 5 constraining parts (available, qty per rack, racks supported), plus a 26-week view and chart. |
+| Forecast_Waterfall | Version week x target week matrix (target weeks 14-26) with a per-column colour scale, first forecast vs final order per target week, and MAPE by weeks out with a line chart. |
+| Shortage_Recovery | Pick a base week: parts projected short in the next 8 weeks, first short week, shortage qty, past-due PO lines and qty, next PO week; plus a recovery action log (action, owner, date, status drop-downs). |
+| EO_Analysis | Obsolete / excess / ok by part with units, USD only where a public cost exists, weeks of cover; ECO-driven obsolete stock highlighted. Lot-for-lot ordering (no MOQ data) means E&O is understated. |
+| Inventory_Health | Weeks of cover per part vs safety stock: red below safety stock, yellow between 1x and 2x. |
+| Supplier_Scorecard | On-time delivery by PO line vs by quantity per supplier, why NVIDIA's two numbers differ, and a pivot table cross-check. |
+| Weekly_KPI | Weekly OTD, backlog, CTB attainment and first-pass yield for GB300 and VR, with line charts. |
+| Data_* | Query results and base tables exported from PostgreSQL (imported values, a few helper formula columns). |
+
+Rebuild and check it:
+
+```bash
+pip install openpyxl                                   # plus the packages above
+python src/export_for_excel.py                         # runs sql/queries/ -> excel/data/*.csv (uses PG_DSN)
+python src/build_workbook.py --soffice soffice         # builds the .xlsx; --soffice also stores calculated values
+python tests/validate_workbook.py --soffice soffice     # 25 checks: no errors, formulas, results = SQL
+```
+
+The validation recalculates the workbook in LibreOffice (24.8 or later, for XLOOKUP / FILTER / SORTBY), scans every sheet for `#REF!`, `#N/A`, `#VALUE!`, `#NAME?`, and compares formula results with the SQL queries at several drop-down selections.
+
 ## Roadmap
 
 - [x] Week 1: data model, simulation, ETL, SQL queries, validation
-- [ ] Week 2: Excel planning workbook (weekly CTB report, forecast waterfall, shortage recovery plan, E&O)
+- [x] Week 2: Excel planning workbook (weekly CTB report, forecast waterfall, shortage recovery plan, E&O)
 - [ ] Week 3: Tableau dashboard (executive KPIs, shortage & recovery, inventory health) + one-at-a-time sensitivity analysis
 - [ ] Week 4 (optional): Power BI on a real public supply-chain dataset
 

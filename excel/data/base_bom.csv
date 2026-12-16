@@ -1,0 +1,37 @@
+product_id,part_id,description,supply_type,supplier_id,bom_level,qty_per_parent,qty_per_rack
+GB300,GB3-BUS,Busbar 1400 A,purchased,SUP-F,1,1,1
+GB300,GB3-CART,NVLink cable cartridge,nvidia_supplied,SUP-NV,1,4,4
+GB300,GB3-CDU,Coolant distribution unit,purchased,SUP-D,1,1,1
+GB300,GB3-FRAME,48U MGX rack frame,purchased,SUP-G,1,1,1
+GB300,GB3-MANI,Liquid cooling manifold,purchased,SUP-D,1,2,2
+GB300,GB3-NVSW,NVLink 5 switch tray,nvidia_specified,SUP-A,1,9,9
+GB300,GB3-PSHELF,Power shelf 33 kW,purchased,SUP-E,1,8,8
+GB300,GB3-TRAY-ASM,Compute tray assembly (built in-house),in_house,,1,18,18
+GB300,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),nvidia_specified,SUP-A,1,2,2
+GB300,GB3-BF3,BlueField-3 B3240 DPU,nvidia_specified,SUP-A,2,1,18
+GB300,GB3-CHAS,Compute tray chassis,purchased,SUP-G,2,1,18
+GB300,GB3-CPL,Cold plate set (per tray),purchased,SUP-C,2,1,18
+GB300,GB3-CX8,ConnectX-8 mezzanine board,nvidia_specified,SUP-A,2,2,36
+GB300,GB3-E1S,E1.S NVMe drive,purchased,SUP-B,2,4,72
+GB300,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),nvidia_supplied,SUP-NV,2,2,36
+GB300,GB3-M2,M.2 NVMe boot drive,purchased,SUP-B,2,1,18
+GB300,GB3-PSU,PSU 5.5 kW,purchased,SUP-E,2,6,48
+VR,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),nvidia_specified,SUP-A,1,2,2
+VR,VR2-BUS,Busbar 5000 A,purchased,SUP-F,1,1,1
+VR,VR2-CART,NVLink 6 cable cartridge,nvidia_supplied,SUP-NV,1,4,4
+VR,VR2-CDU,Coolant distribution unit,purchased,SUP-D,1,1,1
+VR,VR2-FRAME,48U MGX rack frame,purchased,SUP-G,1,1,1
+VR,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,1,2,2
+VR,VR2-NVSW,NVLink 6 switch tray,nvidia_specified,SUP-A,1,9,9
+VR,VR2-PSHELF,Power shelf 110 kW,purchased,SUP-E,1,4,4
+VR,VR2-TRAY-ASM,Compute tray assembly (built in-house),in_house,,1,18,18
+VR,VR2-BF4,BlueField-4 B4240V DPU,nvidia_specified,SUP-A,2,1,18
+VR,VR2-CHAS,Compute tray chassis,purchased,SUP-G,2,1,18
+VR,VR2-CPL,Cold plate set rev A (per tray),purchased,SUP-C,2,1,18
+VR,VR2-CPL-B,Cold plate set rev B (ECO replacement),purchased,SUP-C,2,1,18
+VR,VR2-CX9,ConnectX-9 module (2 SuperNICs),nvidia_specified,SUP-A,2,4,72
+VR,VR2-E1S,E1.S Gen6 NVMe drive,purchased,SUP-B,2,4,72
+VR,VR2-E1SB,E1.S boot drive,purchased,SUP-B,2,1,18
+VR,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),nvidia_supplied,SUP-NV,2,2,36
+VR,VR2-PSU,PSU 18.3 kW rev A,purchased,SUP-E,2,6,24
+VR,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),purchased,SUP-E,2,6,24
