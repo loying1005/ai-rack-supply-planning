@@ -1,0 +1,125 @@
+# Model parameters
+# Every value carries an evidence reference (ref) pointing to docs/assumptions.md.
+# type:
+#   fact      - taken directly from a public source
+#   evidence_range - low/mid/high taken from a published range
+#   scenario  - NO public evidence; run low/mid/high as sensitivity, never claim as real
+#   decision  - a planning policy the planner chooses (not an assumption about the world)
+#   method    - modelling choice / simplification
+
+active_scenario: mid   # low | mid | high  (applies to every scenario / evidence_range parameter)
+random_seed: 42
+
+calendar:
+  ref: J1
+  type: fact
+  first_week_start: "2026-07-06"   # week 1 = first week of 2026 Q3
+  analysis_weeks: 26               # weeks 1-26 = 2026 Q3 + Q4
+  warmup_weeks: 24                 # weeks -23..0 build up a realistic open-PO pipeline; flagged is_warmup
+
+demand:
+  gb300_trend:
+    ref: [J2, C1]
+    type: fact
+    note: "GB demand stable at least into 2027 -> flat plan, no ramp-down"
+  vr_trend:
+    ref: [J3, C1, C2]
+    type: fact + scenario
+    note: "Direction is evidence (Q3 validation, Q4 volume ramp). Shape below is scenario."
+    pilot_start_week: 7            # scenario: small pilot builds start mid-Q3
+    pilot_racks_per_week: 1        # scenario
+    ramp_start_week: 14            # fact-aligned: Q4 starts at week 14
+    peak_ratio_to_gb300: {low: 0.25, mid: 0.5, high: 1.0}   # scenario: VR weekly plan at week 26 vs GB300
+  gb300_racks_per_week:
+    ref: J4
+    type: scenario
+    values: {low: 10, mid: 20, high: 40}
+    note: "Scale only. All KPIs are reported as ratios, so conclusions do not depend on it."
+  forecast_cumulative_revision_sd:
+    ref: J5
+    type: scenario
+    definition: "SD of total revision between the first forecast (26 weeks out) and the final firm order"
+    gb300: {low: 0.05, mid: 0.10, high: 0.20}
+    vr:    {low: 0.15, mid: 0.30, high: 0.50}
+  forecast_horizon_weeks:
+    ref: L1
+    type: decision
+    value: 26
+    note: "Must cover the longest evidenced lead time (26 weeks, F3)"
+
+operations:
+  first_pass_yield:
+    ref: J6
+    type: scenario
+    gb300: {low: 0.85, mid: 0.92, high: 0.97}
+    vr:    {low: 0.70, mid: 0.82, high: 0.92}
+  weekly_capacity_multiplier:
+    ref: L3
+    type: scenario
+    note: "Total racks/week = multiplier x (GB300 plan + VR peak plan). low = unconstrained"
+    values: {low: 99.0, mid: 1.10, high: 1.00}
+  bonepile_repair_weeks:
+    ref: L3
+    type: scenario
+    values: {low: 1, mid: 2, high: 4}
+  repair_success_rate:
+    ref: L3
+    type: scenario
+    values: {low: 0.70, mid: 0.85, high: 0.95}
+  shared_part_priority:
+    ref: K3
+    type: decision
+    value: GB300   # SN2201 goes to GB300 first (mature product with committed orders)
+
+supply:
+  supplier_on_time_rate:
+    ref: J8
+    type: scenario
+    values: {low: 0.70, mid: 0.85, high: 0.95}
+  late_delivery_weeks:
+    ref: J8
+    type: scenario
+    values: [1, 2, 3]   # a late PO slips by one of these, uniformly
+  nvidia_allocation_rate:
+    ref: J9
+    type: scenario
+    note: "Share of a due NVIDIA-supplied PO line delivered on the promised week; rest slips one week"
+    values: {low: 0.80, mid: 0.95, high: 1.00}
+  no_evidence_lead_time_weeks:
+    ref: [J7, K1, K2]
+    type: scenario
+    note: "All parts without published lead times get the SAME value (no basis to differentiate)"
+    values: {low: 8, mid: 12, high: 16}
+  single_source:
+    ref: L3
+    type: method
+    value: true
+
+planning:
+  safety_stock_weeks:
+    ref: J12
+    type: decision
+    values: {low: 1, mid: 2, high: 4}
+  lot_sizing:
+    ref: L5
+    type: method
+    value: lot_for_lot   # no MOQ data -> E&O is UNDERSTATED
+
+eco:
+  ref: L3
+  type: scenario
+  count: {low: 0, mid: 1, high: 2}
+  events:
+    # cut-in planning: announced, old rev used until the new rev's lead time has passed
+    - old_part: VR2-CPL
+      new_part: VR2-CPL-B
+      announce_week: 3          # during Q3 validation (C1)
+    - old_part: VR2-PSU
+      new_part: VR2-PSU-B
+      announce_week: 6
+
+eo:
+  ref: L1
+  type: decision
+  aging_buckets_days: [90, 180]
+  coverage_weeks: 13            # stock not consumed by the next 13 weeks of forecast = excess

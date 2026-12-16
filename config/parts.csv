@@ -1,0 +1,37 @@
+part_id,product_id,description,bom_level,parent,qty_per_parent,supply_type,supply_type_basis,lead_time_basis,lead_time_low,lead_time_mid,lead_time_high,unit_cost_usd,unit_cost_basis,spec_ref
+GB3-TRAY-ASM,GB300,Compute tray assembly (built in-house),1,GB300-RACK,18,in_house,B1,none,,,,,,D/K1
+GB3-HPM,GB300,GB300 host processor board (1 Grace + 2 B300),2,GB3-TRAY-ASM,2,nvidia_supplied,assumption (E5),scenario,,,,69825,derived: E1 x E3 / 36,D/K1
+GB3-CX8,GB300,ConnectX-8 mezzanine board,2,GB3-TRAY-ASM,2,nvidia_specified,assumption,scenario,,,,,,D/K1
+GB3-BF3,GB300,BlueField-3 B3240 DPU,2,GB3-TRAY-ASM,1,nvidia_specified,assumption,scenario,,,,,,D/K1
+GB3-M2,GB300,M.2 NVMe boot drive,2,GB3-TRAY-ASM,1,purchased,assumption,scenario,,,,,,D/K1
+GB3-E1S,GB300,E1.S NVMe drive,2,GB3-TRAY-ASM,4,purchased,assumption,scenario,,,,,,D/K1
+GB3-CPL,GB300,Cold plate set (per tray),2,GB3-TRAY-ASM,1,purchased,assumption,F4,14,17,20,,,K1
+GB3-CHAS,GB300,Compute tray chassis,2,GB3-TRAY-ASM,1,purchased,assumption,scenario,,,,,,K1
+GB3-NVSW,GB300,NVLink 5 switch tray,1,GB300-RACK,9,nvidia_specified,assumption,scenario,,,,,,D/K1
+GB3-PSHELF,GB300,Power shelf 33 kW,1,GB300-RACK,8,purchased,assumption,scenario,,,,,,D/K1
+GB3-PSU,GB300,PSU 5.5 kW,2,GB3-PSHELF,6,purchased,assumption,scenario,,,,,,D/K1
+SH-SN2201,SHARED,SN2201 OOB management switch (MSN2201-CSMRC),1,GB300-RACK,2,nvidia_specified,assumption,scenario,,,,,,D/K3
+GB3-CART,GB300,NVLink cable cartridge,1,GB300-RACK,4,nvidia_supplied,G1 (Lenovo),scenario,,,,,,D/K1
+GB3-CDU,GB300,Coolant distribution unit,1,GB300-RACK,1,purchased,assumption,F3,20,23,26,,,D/K1
+GB3-MANI,GB300,Liquid cooling manifold,1,GB300-RACK,2,purchased,assumption,F2,18,21,24,,,D/K1
+GB3-BUS,GB300,Busbar 1400 A,1,GB300-RACK,1,purchased,assumption,scenario,,,,,,D/K1
+GB3-FRAME,GB300,48U MGX rack frame,1,GB300-RACK,1,purchased,assumption,scenario,,,,,,D/K1
+VR2-TRAY-ASM,VR,Compute tray assembly (built in-house),1,VR-RACK,18,in_house,assumption,none,,,,,,D/K2
+VR2-HPM,VR,VR host processor board (1 Vera + 2 Rubin),2,VR2-TRAY-ASM,2,nvidia_supplied,assumption (E5),scenario,,,,110500,derived: E1 x E3 / 36,D/K2
+VR2-CX9,VR,ConnectX-9 module (2 SuperNICs),2,VR2-TRAY-ASM,4,nvidia_specified,assumption,scenario,,,,,,D/K2
+VR2-BF4,VR,BlueField-4 B4240V DPU,2,VR2-TRAY-ASM,1,nvidia_specified,assumption,scenario,,,,,,D/K2
+VR2-E1SB,VR,E1.S boot drive,2,VR2-TRAY-ASM,1,purchased,assumption,scenario,,,,,,D/K2
+VR2-E1S,VR,E1.S Gen6 NVMe drive,2,VR2-TRAY-ASM,4,purchased,assumption,scenario,,,,,,D/K2
+VR2-CPL,VR,Cold plate set rev A (per tray),2,VR2-TRAY-ASM,1,purchased,assumption,F4,14,17,20,,,K2
+VR2-CPL-B,VR,Cold plate set rev B (ECO replacement),2,VR2-TRAY-ASM,1,purchased,assumption,F4,14,17,20,,,K2/L3
+VR2-CHAS,VR,Compute tray chassis,2,VR2-TRAY-ASM,1,purchased,assumption,scenario,,,,,,K2
+VR2-NVSW,VR,NVLink 6 switch tray,1,VR-RACK,9,nvidia_specified,assumption,scenario,,,,,,D/K2
+VR2-PSHELF,VR,Power shelf 110 kW,1,VR-RACK,4,purchased,assumption,scenario,,,,,,D/K2
+VR2-PSU,VR,PSU 18.3 kW rev A,2,VR2-PSHELF,6,purchased,assumption,scenario,,,,,,D/K2
+VR2-PSU-B,VR,PSU 18.3 kW rev B (ECO replacement),2,VR2-PSHELF,6,purchased,assumption,scenario,,,,,,D/K2/L3
+SH-SN2201,SHARED,SN2201 OOB management switch (MSN2201-CSMRC),1,VR-RACK,2,nvidia_specified,assumption,scenario,,,,,,D/K3
+VR2-CART,VR,NVLink 6 cable cartridge,1,VR-RACK,4,nvidia_supplied,G1 (Lenovo),scenario,,,,,,D/K2
+VR2-CDU,VR,Coolant distribution unit,1,VR-RACK,1,purchased,assumption,F3,20,23,26,,,D/K2
+VR2-MANI,VR,Liquid cooling manifold,1,VR-RACK,2,purchased,assumption,F2,18,21,24,,,D/K2
+VR2-BUS,VR,Busbar 5000 A,1,VR-RACK,1,purchased,assumption,scenario,,,,,,D/K2
+VR2-FRAME,VR,48U MGX rack frame,1,VR-RACK,1,purchased,assumption,scenario,,,,,,D/K2
