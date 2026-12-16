@@ -1,0 +1,52 @@
+{
+  "scrap_not_in_erp": [
+    {
+      "week": 9,
+      "part_id": "GB3-PSU",
+      "qty": 6
+    },
+    {
+      "week": 17,
+      "part_id": "VR2-E1S",
+      "qty": 8
+    }
+  ],
+  "receipt_posting_lag": [
+    {
+      "receipt_id": "RC-000738",
+      "part_id": "GB3-E1S",
+      "receipt_week": 15,
+      "qty": 2106,
+      "posted_week": 17
+    },
+    {
+      "receipt_id": "RC-000722",
+      "part_id": "GB3-CDU",
+      "receipt_week": 15,
+      "qty": 12,
+      "posted_week": 17
+    },
+    {
+      "receipt_id": "RC-000474",
+      "part_id": "GB3-M2",
+      "receipt_week": 8,
+      "qty": 157,
+      "posted_week": 10
+    }
+  ],
+  "location_mismatch": [
+    {
+      "part_id": "GB3-E1S",
+      "weeks": [
+        12,
+        15
+      ],
+      "qty": 40,
+      "erp_location": "PLT1-WIP",
+      "mes_location": "PLT1-RAW"
+    }
+  ],
+  "po_mixed_date_format_rows": 58,
+  "po_missing_supplier_rows": 22,
+  "receipt_duplicate_rows": 18
+}
