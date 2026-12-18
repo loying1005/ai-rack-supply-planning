@@ -188,43 +188,82 @@
   })();
 
   // 2. Tornado: change in OTD by parameter ----------------------------------
+  // Display names with the base (mid) value, and short labels for each level.
+  const PARAM_SHOW = {
+    safety_stock: { name: "Safety stock", base: "2 wk", low: "1 wk", high: "4 wk" },
+    first_pass_yield: { name: "Test yield, GB300/VR", base: "92/82%", low: "85/70%", high: "97/92%" },
+    supplier_otd: { name: "Supplier on-time rate", base: "85%", low: "70%", high: "95%" },
+    repair_weeks: { name: "Bonepile repair time", base: "2 wk", low: "1 wk", high: "4 wk" },
+    repair_success: { name: "Repair success rate", base: "85%", low: "70%", high: "95%" },
+    vr_peak_ratio: { name: "VR volume vs GB300", base: "0.5x", low: "0.25x", high: "1x" },
+    capacity: { name: "Line capacity", base: "1.1x", low: "unlimited", high: "1.0x" },
+  };
+  const NOISE_SHORT = {
+    forecast_volatility: "forecast error", lead_time_no_evidence: "lead times", lead_time_evidence: "cooling-part lead times",
+    gb300_volume: "volume", eco_count: "ECOs", nvidia_allocation: "NVIDIA allocation",
+  };
+  const byParam = {};
+  D.tornado.forEach((r) => { (byParam[r.param] = byParam[r.param] || {})[r.level] = r; });
+  const params = Object.keys(byParam).sort((a, b) => byParam[a].low.swing_rank - byParam[b].low.swing_rank);
+  const real = params.filter((p) => byParam[p].low.beyond_noise || byParam[p].high.beyond_noise);
+  const noise = params.filter((p) => !real.includes(p));
+
   (function tornado() {
     const host = document.getElementById("chart-tornado");
-    header(host, "Change in on-time delivery vs base case, percentage points", [["Real effect", "var(--bar)"], ["Within noise", "var(--noise)"]]);
-    const params = [...new Map(D.tornado.map((r) => [r.param, r])).values()].sort((a, b) => a.swing_rank - b.swing_rank);
-    const rowH = 38, m = { l: 290, r: 90, t: 8, b: 30 };
-    const W = 900, H = m.t + m.b + params.length * rowH;
-    const s = svg(host, W, H, "Tornado chart of the change in on-time delivery for each parameter at its low and high value");
-    const x = lin(-40, 15, m.l, W - m.r);
+    header(host, "Change in on-time delivery when one assumption moves (base case = " + fmt(D.base_otd) + "%)", [["Real effect", "var(--bar)"], ["Within noise", "var(--noise)"]]);
+    const rowH = 44, m = { l: 250, r: 110, t: 8, b: 48 };
+    const rows = real.length + 1;
+    const W = 900, H = m.t + m.b + rows * rowH;
+    const s = svg(host, W, H, "Change in on-time delivery for each assumption at its low and high value");
+    const x = lin(-48, 16, m.l, W - m.r);
     const grid = el("g", { class: "grid" }, s);
     [-40, -30, -20, -10, 0, 10].forEach((t) => {
-      el("line", { x1: x(t), x2: x(t), y1: m.t, y2: H - m.b }, grid);
+      el("line", { x1: x(t), x2: x(t), y1: m.t, y2: m.t + real.length * rowH }, grid);
       text(s, x(t), H - m.b + 18, (t > 0 ? "+" : "") + t, { "text-anchor": "middle" });
     });
-    el("line", { x1: x(0), x2: x(0), y1: m.t, y2: H - m.b, class: "axis", "stroke-width": 1.5 }, s);
-    params.forEach((p, i) => {
-      const y0 = m.t + i * rowH;
-      const lbl = text(s, m.l - 12, y0 + rowH / 2 + 4, p.param_label, { "text-anchor": "end", class: "lbl" });
-      if (p.param_type === "decision") lbl.setAttribute("font-weight", 700);
+    text(s, x(-16), H - 8, "Change in on-time delivery, percentage points (left = worse, right = better)", { "text-anchor": "middle" });
+    el("line", { x1: x(0), x2: x(0), y1: m.t, y2: m.t + real.length * rowH, class: "axis", "stroke-width": 1.5 }, s);
+    real.forEach((p, i) => {
+      const y0 = m.t + i * rowH, show = PARAM_SHOW[p] || { name: byParam[p].low.param_label, base: "", low: byParam[p].low.value_label, high: byParam[p].high.value_label };
+      const lbl = text(s, m.l - 12, y0 + rowH / 2 - 2, (i < 3 ? "#" + (i + 1) + " " : "") + show.name, { "text-anchor": "end", class: "lbl" });
+      if (i < 3) lbl.setAttribute("font-weight", 700);
+      text(s, m.l - 12, y0 + rowH / 2 + 13, "base " + show.base, { "text-anchor": "end", "font-size": 11 });
       ["low", "high"].forEach((lv, j) => {
-        const r = D.tornado.find((d) => d.param === p.param && d.level === lv);
-        const by = y0 + 5 + j * 14, bh = 12, v = r.delta_vs_base;
+        const r = byParam[p][lv];
+        const by = y0 + 7 + j * 16, bh = 13, v = r.delta_vs_base;
         const x0 = Math.min(x(0), x(v)), w = Math.max(Math.abs(x(v) - x(0)), 1.5);
-        const bar = el("rect", { x: x0, y: by, width: w, height: bh, rx: 3, fill: r.beyond_noise ? "var(--bar)" : "var(--noise)" }, s);
-        const tag = (lv === "low" ? "Low " : "High ") + r.value_label;
+        el("rect", { x: x0, y: by, width: w, height: bh, rx: 3, fill: r.beyond_noise ? "var(--bar)" : "var(--noise)" }, s);
         const tx = v >= 0 ? x(v) + 6 : x(v) - 6;
-        if (r.beyond_noise) text(s, tx, by + 10, sign(v), { "text-anchor": v >= 0 ? "start" : "end", class: "lbl", "font-size": 11 });
+        text(s, tx, by + 10, show[lv] + ": " + (r.beyond_noise ? sign(v) : "noise"), { "text-anchor": v >= 0 ? "start" : "end", class: "lbl", "font-size": 11 });
         const hit = el("rect", { x: m.l, y: by - 1, width: W - m.l - m.r, height: bh + 2, fill: "transparent" }, s);
-        const on = (e) => showTip(e, [
-          { text: p.param_label },
-          { text: `${tag}: ${sign(v)} pts OTD` },
-          { text: r.beyond_noise ? `±${fmt(2 * r.delta_se)} pts = 2 SE, a real effect` : `Within noise (2 SE = ${fmt(2 * r.delta_se)} pts)` },
-        ]);
-        hit.addEventListener("mousemove", on);
+        hit.addEventListener("mousemove", (e) => showTip(e, [
+          { text: show.name + " = " + show[lv] + " (base " + show.base + ")" },
+          { text: `On-time delivery ${sign(v)} pts` },
+          { text: r.beyond_noise ? "Real effect (beyond 2 standard errors)" : `Within noise (2 SE = ${fmt(2 * r.delta_se)} pts)` },
+        ]));
         hit.addEventListener("mouseleave", hideTip);
-        void bar;
       });
     });
+    const yN = m.t + real.length * rowH + rowH / 2;
+    text(s, m.l - 12, yN + 4, noise.length + " other assumptions", { "text-anchor": "end", class: "lbl" });
+    text(s, m.l + 4, yN + 4, "No measurable effect: " + noise.map((p) => NOISE_SHORT[p] || p).join(", "), { "font-size": 12 });
+
+    // Top-3 cards, built from the same rows the chart shows
+    const NOTE = {
+      safety_stock: "A planner decision, not an uncertainty.",
+      first_pass_yield: "A testing problem, not a parts problem.",
+      supplier_otd: "Lead-time length itself had no effect.",
+    };
+    const cards = document.getElementById("tornado-cards");
+    real.slice(0, 3).forEach((p, i) => {
+      const show = PARAM_SHOW[p], lo = byParam[p].low, hi = byParam[p].high;
+      const c = document.createElement("div"); c.className = "card";
+      const h = document.createElement("h3"); h.textContent = "#" + (i + 1) + " " + show.name;
+      const t = document.createElement("p");
+      t.textContent = `${show.low}: ${sign(lo.delta_vs_base)} pts · ${show.high}: ${sign(hi.delta_vs_base)} pts (base ${show.base}). ${NOTE[p] || ""}`;
+      c.append(h, t); cards.appendChild(c);
+    });
+
     table("table-tornado", [
       { label: "Parameter", get: (r) => r.param_label },
       { label: "Type", get: (r) => r.param_type },

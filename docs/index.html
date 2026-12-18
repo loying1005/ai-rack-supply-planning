@@ -63,13 +63,9 @@
 
 <section id="sensitivity">
   <h2>Which assumptions change the answer?</h2>
-  <p class="lede2">Each parameter moved to its low (top bar) and high (bottom bar) value. Change in OTD vs base <span id="base-otd"></span>%, <span id="n-seeds"></span> seeds. Grey = noise.</p>
+  <p class="lede2">Each assumption is moved from its base value to a low and a high value, one at a time (<span id="n-seeds"></span> simulations each). Longer bar = bigger impact. Base on-time delivery: <span id="base-otd"></span>%.</p>
   <div class="chart" id="chart-tornado"></div>
-  <div class="grid3 findings">
-    <div class="card"><h3>Safety stock is the #1 lever</h3><p>2 → 1 week costs 36.5 pts OTD, and it is the planner's own decision.</p></div>
-    <div class="card"><h3>Test yield hides from CTB</h3><p>Low yield: −16.4 pts OTD but only −3.0 pts CTB.</p></div>
-    <div class="card"><h3>Lateness beats lead time</h3><p>Supplier on-time 70%: −12.9 pts. Lead time 8 vs 16 weeks: noise.</p></div>
-  </div>
+  <div class="grid3 findings" id="tornado-cards"></div>
   <details><summary>View data</summary><div id="table-tornado" class="tablewrap"></div></details>
 </section>
 
