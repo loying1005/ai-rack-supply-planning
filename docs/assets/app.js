@@ -336,23 +336,27 @@
 
   // 5. ERP vs MES: one card per root cause -----------------------------------
   (function recon() {
+    const maxWk = (g) => Math.max(...g.map((r) => r.n_weeks));
     const CAUSES = [
       { key: "Physical loss/scrap not posted in ERP", title: "Scrap not posted in ERP",
-        line: (g) => `ERP shows ${g.reduce((a, r) => a + r.diff_units, 0)} more units than the shelf has, unnoticed for up to ${Math.max(...g.map((r) => r.n_weeks))} weeks. MRP thinks the parts exist and does not reorder.` },
+        big: (g) => g.reduce((a, r) => a + r.diff_units, 0) + " units",
+        line: (g) => `on the books that are not on the shelf, unnoticed for up to ${maxWk(g)} weeks. MRP thinks the parts exist and does not reorder.` },
       { key: "Receipt posted late in ERP", title: "Receipt posted late",
-        line: (g) => `ERP short by up to ${Math.max(...g.map((r) => -r.diff_units))} units for ${Math.max(...g.map((r) => r.n_weeks))} weeks after the parts arrived. A false shortage the planner may chase.` },
+        big: (g) => Math.max(...g.map((r) => -r.diff_units)) + " units",
+        line: (g) => `already arrived but missing from the books for up to ${maxWk(g)} weeks. A false shortage the planner may chase.` },
       { key: "Booked to wrong storage location", title: "Wrong storage location",
-        line: (g) => `Total matches, but parts sat in the wrong bin for ${Math.max(...g.map((r) => r.n_weeks))} weeks. The line cannot pick what it cannot find.` },
+        big: (g) => maxWk(g) + " weeks",
+        line: () => "parts sat in the wrong bin. The total matches, but the line cannot pick what it cannot find." },
     ];
     const host = document.getElementById("recon-cards");
     CAUSES.forEach((c) => {
       const g = D.erp_mes.filter((r) => r.likely_root_cause === c.key);
       if (!g.length) return;
       const d = document.createElement("div"); d.className = "card";
-      const n = document.createElement("div"); n.className = "big"; n.textContent = g.length + (g.length === 1 ? " case" : " cases");
-      const h = document.createElement("h3"); h.textContent = c.title;
+      const h = document.createElement("h3"); h.textContent = `${c.title} (${g.length} ${g.length === 1 ? "case" : "cases"})`;
+      const n = document.createElement("div"); n.className = "big"; n.textContent = c.big(g);
       const p = document.createElement("p"); p.textContent = c.line(g);
-      d.append(n, h, p); host.appendChild(d);
+      d.append(h, n, p); host.appendChild(d);
     });
   })();
   table("table-recon", [
