@@ -334,7 +334,27 @@
     ], D.safety_stock);
   })();
 
-  // 5. ERP vs MES table -------------------------------------------------------
+  // 5. ERP vs MES: one card per root cause -----------------------------------
+  (function recon() {
+    const CAUSES = [
+      { key: "Physical loss/scrap not posted in ERP", title: "Scrap not posted in ERP",
+        line: (g) => `ERP shows ${g.reduce((a, r) => a + r.diff_units, 0)} more units than the shelf has, unnoticed for up to ${Math.max(...g.map((r) => r.n_weeks))} weeks. MRP thinks the parts exist and does not reorder.` },
+      { key: "Receipt posted late in ERP", title: "Receipt posted late",
+        line: (g) => `ERP short by up to ${Math.max(...g.map((r) => -r.diff_units))} units for ${Math.max(...g.map((r) => r.n_weeks))} weeks after the parts arrived. A false shortage the planner may chase.` },
+      { key: "Booked to wrong storage location", title: "Wrong storage location",
+        line: (g) => `Total matches, but parts sat in the wrong bin for ${Math.max(...g.map((r) => r.n_weeks))} weeks. The line cannot pick what it cannot find.` },
+    ];
+    const host = document.getElementById("recon-cards");
+    CAUSES.forEach((c) => {
+      const g = D.erp_mes.filter((r) => r.likely_root_cause === c.key);
+      if (!g.length) return;
+      const d = document.createElement("div"); d.className = "card";
+      const n = document.createElement("div"); n.className = "big"; n.textContent = g.length + (g.length === 1 ? " case" : " cases");
+      const h = document.createElement("h3"); h.textContent = c.title;
+      const p = document.createElement("p"); p.textContent = c.line(g);
+      d.append(n, h, p); host.appendChild(d);
+    });
+  })();
   table("table-recon", [
     { label: "Part", get: (r) => r.part_id },
     { label: "Weeks", get: (r) => r.from_week + "–" + r.to_week },

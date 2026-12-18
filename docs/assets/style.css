@@ -85,3 +85,4 @@ svg .axis { stroke: var(--axis); }
 .step p { margin: 6px 0; font-size: 15px; }
 .findings .card p { margin: 0; font-size: 15px; }
 .kf { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; opacity: .7; margin: 8px 0 8px; }
+.card .big { font-size: 26px; font-weight: 700; line-height: 1.1; margin-bottom: 4px; }
