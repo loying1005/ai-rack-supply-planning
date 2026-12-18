@@ -110,9 +110,9 @@
     const ss = Object.fromEntries(D.safety_stock.map((d) => [d.safety_stock_weeks, d]));
     const ssLow = D.tornado.find((r) => r.param === "safety_stock" && r.level === "low");
     const items = [
-      [fmt(100 * tot.VR.racks_built / tot.VR.build_target, 0) + "%", "Only this share of planned new-product (Vera Rubin) racks got built. Parts ran short."],
-      [sign(ssLow.delta_vs_base) + " pts", "Drop in on-time delivery if safety stock is cut from 2 weeks to 1."],
-      ["3 weeks", "The best safety stock level. A 4th week adds only " + fmt(ss[4].otd_pct_mean - ss[3].otd_pct_mean) + " pts of on-time delivery."],
+      [fmt(100 * tot.VR.racks_built / tot.VR.build_target, 0) + "%", "of planned Vera Rubin racks got built. The new-product ramp is the bottleneck."],
+      [sign(ssLow.delta_vs_base) + " pts", "on-time delivery if safety stock drops from 2 weeks to 1. The biggest lever."],
+      ["3 weeks", "is the safety-stock sweet spot: " + sign(ss[3].otd_pct_mean - ss[2].otd_pct_mean) + " pts on-time; a 4th week adds only " + sign(ss[4].otd_pct_mean - ss[3].otd_pct_mean) + "."],
     ];
     const host = document.getElementById("tiles");
     items.forEach(([v, l]) => {
