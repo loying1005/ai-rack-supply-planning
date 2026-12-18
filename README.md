@@ -131,11 +131,32 @@ python tests/validate_workbook.py --soffice soffice     # 25 checks: no errors, 
 
 The validation recalculates the workbook in LibreOffice (24.8 or later, for XLOOKUP / FILTER / SORTBY), scans every sheet for `#REF!`, `#N/A`, `#VALUE!`, `#NAME?`, and compares formula results with the SQL queries at several drop-down selections.
 
+## Tableau dashboards and sensitivity analysis (week 3)
+
+**Sensitivity analysis.** Most operating parameters have no public evidence, so `src/sensitivity.py` tests which of them change the answer. One parameter at a time moves to its low and high value (everything else at mid), each setting runs on the same 30 random seeds, and the effect is the average paired change against the base case; effects smaller than 2 standard errors are reported as noise. Full results: [`docs/sensitivity_analysis.md`](docs/sensitivity_analysis.md).
+
+| Finding | Evidence (change in on-time delivery vs base 65.8%) |
+|---|---|
+| Safety stock is the biggest lever, and it is a planner decision | 1 week instead of 2: -36.5 pts; 4 weeks: +10.5 pts |
+| Above 3 weeks, extra safety stock buys little | 3 to 4 weeks: +1.1 pts for about $54m more processor-board inventory |
+| Test yield and bonepile time hurt delivery but not clear-to-build | Low yield: -16.4 pts OTD, only -3.0 pts CTB |
+| Supplier lateness matters, lead-time length does not | Supplier on-time 0.70: -12.9 pts; lead times 8 vs 16 weeks: within noise |
+| Conclusions do not depend on the volume guess | GB300 10 vs 40 racks/week: within noise on every ratio |
+
+**Tableau.** `src/export_for_tableau.py` exports the SQL results (plus `sql/tableau/inventory_health_weekly.sql`) to `tableau/data/`. [`tableau/README.md`](tableau/README.md) is a step-by-step build guide for four dashboards (Executive KPIs, Shortage & Recovery, Inventory Health, Sensitivity) with every calculated field and the numbers each view should show.
+
+```bash
+python src/export_for_tableau.py          # tableau/data/*.csv from the SQL queries (uses PG_DSN)
+python src/sensitivity.py                 # 27 settings x 30 seeds + safety stock curve (~1 minute)
+python tests/validate_tableau_data.py     # 16 checks: Python KPIs = SQL, extracts complete and consistent
+```
+
 ## Roadmap
 
 - [x] Week 1: data model, simulation, ETL, SQL queries, validation
 - [x] Week 2: Excel planning workbook (weekly CTB report, forecast waterfall, shortage recovery plan, E&O)
-- [ ] Week 3: Tableau dashboard (executive KPIs, shortage & recovery, inventory health) + one-at-a-time sensitivity analysis
+- [x] Week 3: one-at-a-time sensitivity analysis, Tableau data sources and dashboard build guide (executive KPIs, shortage & recovery, inventory health, sensitivity)
+- [ ] Week 3b: build and publish the four dashboards on Tableau Public, add screenshots
 - [ ] Week 4 (optional): Power BI on a real public supply-chain dataset
 
 ## Tools

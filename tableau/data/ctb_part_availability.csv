@@ -1,0 +1,833 @@
+week_no,product_id,part_id,qty_per_rack,available,racks_supported,description,supplier_name,demand_to_build
+1,GB300,GB3-BF3,18,669,37,BlueField-3 B3240 DPU,Supplier A - networking modules,18
+1,GB300,GB3-BUS,1,51,51,Busbar 1400 A,Supplier F - busbars,18
+1,GB300,GB3-CART,4,205,51,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),18
+1,GB300,GB3-CDU,1,30,30,Coolant distribution unit,Supplier D - CDU and manifolds,18
+1,GB300,GB3-CHAS,18,918,51,Compute tray chassis,Supplier G - chassis and rack frames,18
+1,GB300,GB3-CPL,18,1004,55,Cold plate set (per tray),Supplier C - cold plates,18
+1,GB300,GB3-CX8,36,1188,33,ConnectX-8 mezzanine board,Supplier A - networking modules,18
+1,GB300,GB3-E1S,72,3672,51,E1.S NVMe drive,Supplier B - storage,18
+1,GB300,GB3-FRAME,1,51,51,48U MGX rack frame,Supplier G - chassis and rack frames,18
+1,GB300,GB3-HPM,36,1847,51,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),18
+1,GB300,GB3-M2,18,918,51,M.2 NVMe boot drive,Supplier B - storage,18
+1,GB300,GB3-MANI,2,68,34,Liquid cooling manifold,Supplier D - CDU and manifolds,18
+1,GB300,GB3-NVSW,9,459,51,NVLink 5 switch tray,Supplier A - networking modules,18
+1,GB300,GB3-PSHELF,8,408,51,Power shelf 33 kW,Supplier E - power shelves and PSUs,18
+1,GB300,GB3-PSU,48,2448,51,PSU 5.5 kW,Supplier E - power shelves and PSUs,18
+1,GB300,SH-SN2201,2,102,51,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,18
+2,GB300,GB3-BF3,18,345,19,BlueField-3 B3240 DPU,Supplier A - networking modules,22
+2,GB300,GB3-BUS,1,77,77,Busbar 1400 A,Supplier F - busbars,22
+2,GB300,GB3-CART,4,222,55,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),22
+2,GB300,GB3-CDU,1,34,34,Coolant distribution unit,Supplier D - CDU and manifolds,22
+2,GB300,GB3-CHAS,18,999,55,Compute tray chassis,Supplier G - chassis and rack frames,22
+2,GB300,GB3-CPL,18,1006,55,Cold plate set (per tray),Supplier C - cold plates,22
+2,GB300,GB3-CX8,36,1350,37,ConnectX-8 mezzanine board,Supplier A - networking modules,22
+2,GB300,GB3-E1S,72,3996,55,E1.S NVMe drive,Supplier B - storage,22
+2,GB300,GB3-FRAME,1,56,56,48U MGX rack frame,Supplier G - chassis and rack frames,22
+2,GB300,GB3-HPM,36,1994,55,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),22
+2,GB300,GB3-M2,18,594,33,M.2 NVMe boot drive,Supplier B - storage,22
+2,GB300,GB3-MANI,2,111,55,Liquid cooling manifold,Supplier D - CDU and manifolds,22
+2,GB300,GB3-NVSW,9,500,55,NVLink 5 switch tray,Supplier A - networking modules,22
+2,GB300,GB3-PSHELF,8,444,55,Power shelf 33 kW,Supplier E - power shelves and PSUs,22
+2,GB300,GB3-PSU,48,2664,55,PSU 5.5 kW,Supplier E - power shelves and PSUs,22
+2,GB300,SH-SN2201,2,111,55,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,22
+3,GB300,GB3-BF3,18,1173,65,BlueField-3 B3240 DPU,Supplier A - networking modules,23
+3,GB300,GB3-BUS,1,59,59,Busbar 1400 A,Supplier F - busbars,23
+3,GB300,GB3-CART,4,235,58,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),23
+3,GB300,GB3-CDU,1,36,36,Coolant distribution unit,Supplier D - CDU and manifolds,23
+3,GB300,GB3-CHAS,18,1419,78,Compute tray chassis,Supplier G - chassis and rack frames,23
+3,GB300,GB3-CPL,18,1058,58,Cold plate set (per tray),Supplier C - cold plates,23
+3,GB300,GB3-CX8,36,2112,58,ConnectX-8 mezzanine board,Supplier A - networking modules,23
+3,GB300,GB3-E1S,72,4224,58,E1.S NVMe drive,Supplier B - storage,23
+3,GB300,GB3-FRAME,1,59,59,48U MGX rack frame,Supplier G - chassis and rack frames,23
+3,GB300,GB3-HPM,36,2108,58,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),23
+3,GB300,GB3-M2,18,1422,79,M.2 NVMe boot drive,Supplier B - storage,23
+3,GB300,GB3-MANI,2,114,57,Liquid cooling manifold,Supplier D - CDU and manifolds,23
+3,GB300,GB3-NVSW,9,329,36,NVLink 5 switch tray,Supplier A - networking modules,23
+3,GB300,GB3-PSHELF,8,470,58,Power shelf 33 kW,Supplier E - power shelves and PSUs,23
+3,GB300,GB3-PSU,48,3784,78,PSU 5.5 kW,Supplier E - power shelves and PSUs,23
+3,GB300,SH-SN2201,2,118,59,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,23
+4,GB300,GB3-BF3,18,1008,56,BlueField-3 B3240 DPU,Supplier A - networking modules,19
+4,GB300,GB3-BUS,1,36,36,Busbar 1400 A,Supplier F - busbars,19
+4,GB300,GB3-CART,4,215,53,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),19
+4,GB300,GB3-CDU,1,56,56,Coolant distribution unit,Supplier D - CDU and manifolds,19
+4,GB300,GB3-CHAS,18,1005,55,Compute tray chassis,Supplier G - chassis and rack frames,19
+4,GB300,GB3-CPL,18,984,54,Cold plate set (per tray),Supplier C - cold plates,19
+4,GB300,GB3-CX8,36,1284,35,ConnectX-8 mezzanine board,Supplier A - networking modules,19
+4,GB300,GB3-E1S,72,5328,74,E1.S NVMe drive,Supplier B - storage,19
+4,GB300,GB3-FRAME,1,54,54,48U MGX rack frame,Supplier G - chassis and rack frames,19
+4,GB300,GB3-HPM,36,1930,53,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),19
+4,GB300,GB3-M2,18,1329,73,M.2 NVMe boot drive,Supplier B - storage,19
+4,GB300,GB3-MANI,2,105,52,Liquid cooling manifold,Supplier D - CDU and manifolds,19
+4,GB300,GB3-NVSW,9,482,53,NVLink 5 switch tray,Supplier A - networking modules,19
+4,GB300,GB3-PSHELF,8,428,53,Power shelf 33 kW,Supplier E - power shelves and PSUs,19
+4,GB300,GB3-PSU,48,4520,94,PSU 5.5 kW,Supplier E - power shelves and PSUs,19
+4,GB300,SH-SN2201,2,107,53,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,19
+5,GB300,GB3-BF3,18,666,37,BlueField-3 B3240 DPU,Supplier A - networking modules,25
+5,GB300,GB3-BUS,1,42,42,Busbar 1400 A,Supplier F - busbars,25
+5,GB300,GB3-CART,4,238,59,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),25
+5,GB300,GB3-CDU,1,55,55,Coolant distribution unit,Supplier D - CDU and manifolds,25
+5,GB300,GB3-CHAS,18,1065,59,Compute tray chassis,Supplier G - chassis and rack frames,25
+5,GB300,GB3-CPL,18,966,53,Cold plate set (per tray),Supplier C - cold plates,25
+5,GB300,GB3-CX8,36,600,16,ConnectX-8 mezzanine board,Supplier A - networking modules,25
+5,GB300,GB3-E1S,72,7656,106,E1.S NVMe drive,Supplier B - storage,25
+5,GB300,GB3-FRAME,1,60,60,48U MGX rack frame,Supplier G - chassis and rack frames,25
+5,GB300,GB3-HPM,36,2133,59,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),25
+5,GB300,GB3-M2,18,1065,59,M.2 NVMe boot drive,Supplier B - storage,25
+5,GB300,GB3-MANI,2,112,56,Liquid cooling manifold,Supplier D - CDU and manifolds,25
+5,GB300,GB3-NVSW,9,533,59,NVLink 5 switch tray,Supplier A - networking modules,25
+5,GB300,GB3-PSHELF,8,474,59,Power shelf 33 kW,Supplier E - power shelves and PSUs,25
+5,GB300,GB3-PSU,48,3608,75,PSU 5.5 kW,Supplier E - power shelves and PSUs,25
+5,GB300,SH-SN2201,2,119,59,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,25
+6,GB300,GB3-BF3,18,627,34,BlueField-3 B3240 DPU,Supplier A - networking modules,28
+6,GB300,GB3-BUS,1,39,39,Busbar 1400 A,Supplier F - busbars,28
+6,GB300,GB3-CART,4,230,57,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),28
+6,GB300,GB3-CDU,1,57,57,Coolant distribution unit,Supplier D - CDU and manifolds,28
+6,GB300,GB3-CHAS,18,1026,57,Compute tray chassis,Supplier G - chassis and rack frames,28
+6,GB300,GB3-CPL,18,974,54,Cold plate set (per tray),Supplier C - cold plates,28
+6,GB300,GB3-CX8,36,522,14,ConnectX-8 mezzanine board,Supplier A - networking modules,28
+6,GB300,GB3-E1S,72,7500,104,E1.S NVMe drive,Supplier B - storage,28
+6,GB300,GB3-FRAME,1,57,57,48U MGX rack frame,Supplier G - chassis and rack frames,28
+6,GB300,GB3-HPM,36,2066,57,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),28
+6,GB300,GB3-M2,18,777,43,M.2 NVMe boot drive,Supplier B - storage,28
+6,GB300,GB3-MANI,2,116,58,Liquid cooling manifold,Supplier D - CDU and manifolds,28
+6,GB300,GB3-NVSW,9,513,57,NVLink 5 switch tray,Supplier A - networking modules,28
+6,GB300,GB3-PSHELF,8,456,57,Power shelf 33 kW,Supplier E - power shelves and PSUs,28
+6,GB300,GB3-PSU,48,2840,59,PSU 5.5 kW,Supplier E - power shelves and PSUs,28
+6,GB300,SH-SN2201,2,114,57,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,28
+7,GB300,GB3-BF3,18,813,45,BlueField-3 B3240 DPU,Supplier A - networking modules,35
+7,GB300,GB3-BUS,1,43,43,Busbar 1400 A,Supplier F - busbars,35
+7,GB300,GB3-CART,4,270,67,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),35
+7,GB300,GB3-CDU,1,67,67,Coolant distribution unit,Supplier D - CDU and manifolds,35
+7,GB300,GB3-CHAS,18,1212,67,Compute tray chassis,Supplier G - chassis and rack frames,35
+7,GB300,GB3-CPL,18,1164,64,Cold plate set (per tray),Supplier C - cold plates,35
+7,GB300,GB3-CX8,36,2424,67,ConnectX-8 mezzanine board,Supplier A - networking modules,35
+7,GB300,GB3-E1S,72,6492,90,E1.S NVMe drive,Supplier B - storage,35
+7,GB300,GB3-FRAME,1,68,68,48U MGX rack frame,Supplier G - chassis and rack frames,35
+7,GB300,GB3-HPM,36,2419,67,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),35
+7,GB300,GB3-M2,18,1353,75,M.2 NVMe boot drive,Supplier B - storage,35
+7,GB300,GB3-MANI,2,134,67,Liquid cooling manifold,Supplier D - CDU and manifolds,35
+7,GB300,GB3-NVSW,9,606,67,NVLink 5 switch tray,Supplier A - networking modules,35
+7,GB300,GB3-PSHELF,8,712,89,Power shelf 33 kW,Supplier E - power shelves and PSUs,35
+7,GB300,GB3-PSU,48,3032,63,PSU 5.5 kW,Supplier E - power shelves and PSUs,35
+7,GB300,SH-SN2201,2,137,68,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,35
+8,GB300,GB3-BF3,18,1005,55,BlueField-3 B3240 DPU,Supplier A - networking modules,20
+8,GB300,GB3-BUS,1,51,51,Busbar 1400 A,Supplier F - busbars,20
+8,GB300,GB3-CART,4,223,55,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),20
+8,GB300,GB3-CDU,1,34,34,Coolant distribution unit,Supplier D - CDU and manifolds,20
+8,GB300,GB3-CHAS,18,618,34,Compute tray chassis,Supplier G - chassis and rack frames,20
+8,GB300,GB3-CPL,18,948,52,Cold plate set (per tray),Supplier C - cold plates,20
+8,GB300,GB3-CX8,36,1236,34,ConnectX-8 mezzanine board,Supplier A - networking modules,20
+8,GB300,GB3-E1S,72,4116,57,E1.S NVMe drive,Supplier B - storage,20
+8,GB300,GB3-FRAME,1,56,56,48U MGX rack frame,Supplier G - chassis and rack frames,20
+8,GB300,GB3-HPM,36,2006,55,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),20
+8,GB300,GB3-M2,18,1746,97,M.2 NVMe boot drive,Supplier B - storage,20
+8,GB300,GB3-MANI,2,110,55,Liquid cooling manifold,Supplier D - CDU and manifolds,20
+8,GB300,GB3-NVSW,9,503,55,NVLink 5 switch tray,Supplier A - networking modules,20
+8,GB300,GB3-PSHELF,8,620,77,Power shelf 33 kW,Supplier E - power shelves and PSUs,20
+8,GB300,GB3-PSU,48,3616,75,PSU 5.5 kW,Supplier E - power shelves and PSUs,20
+8,GB300,SH-SN2201,2,117,58,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,20
+9,GB300,GB3-BF3,18,1338,74,BlueField-3 B3240 DPU,Supplier A - networking modules,18
+9,GB300,GB3-BUS,1,77,77,Busbar 1400 A,Supplier F - busbars,18
+9,GB300,GB3-CART,4,224,56,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),18
+9,GB300,GB3-CDU,1,36,36,Coolant distribution unit,Supplier D - CDU and manifolds,18
+9,GB300,GB3-CHAS,18,951,52,Compute tray chassis,Supplier G - chassis and rack frames,18
+9,GB300,GB3-CPL,18,945,52,Cold plate set (per tray),Supplier C - cold plates,18
+9,GB300,GB3-CX8,36,1248,34,ConnectX-8 mezzanine board,Supplier A - networking modules,18
+9,GB300,GB3-E1S,72,4044,56,E1.S NVMe drive,Supplier B - storage,18
+9,GB300,GB3-FRAME,1,36,36,48U MGX rack frame,Supplier G - chassis and rack frames,18
+9,GB300,GB3-HPM,36,2018,56,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),18
+9,GB300,GB3-M2,18,1752,97,M.2 NVMe boot drive,Supplier B - storage,18
+9,GB300,GB3-MANI,2,102,51,Liquid cooling manifold,Supplier D - CDU and manifolds,18
+9,GB300,GB3-NVSW,9,506,56,NVLink 5 switch tray,Supplier A - networking modules,18
+9,GB300,GB3-PSHELF,8,460,57,Power shelf 33 kW,Supplier E - power shelves and PSUs,18
+9,GB300,GB3-PSU,48,3632,75,PSU 5.5 kW,Supplier E - power shelves and PSUs,18
+9,GB300,SH-SN2201,2,152,76,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,18
+10,GB300,GB3-BF3,18,1014,56,BlueField-3 B3240 DPU,Supplier A - networking modules,19
+10,GB300,GB3-BUS,1,76,76,Busbar 1400 A,Supplier F - busbars,19
+10,GB300,GB3-CART,4,223,55,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),19
+10,GB300,GB3-CDU,1,41,41,Coolant distribution unit,Supplier D - CDU and manifolds,19
+10,GB300,GB3-CHAS,18,1698,94,Compute tray chassis,Supplier G - chassis and rack frames,19
+10,GB300,GB3-CPL,18,1021,56,Cold plate set (per tray),Supplier C - cold plates,19
+10,GB300,GB3-CX8,36,1998,55,ConnectX-8 mezzanine board,Supplier A - networking modules,19
+10,GB300,GB3-E1S,72,5484,76,E1.S NVMe drive,Supplier B - storage,19
+10,GB300,GB3-FRAME,1,35,35,48U MGX rack frame,Supplier G - chassis and rack frames,19
+10,GB300,GB3-HPM,36,2004,55,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),19
+10,GB300,GB3-M2,18,1428,79,M.2 NVMe boot drive,Supplier B - storage,19
+10,GB300,GB3-MANI,2,106,53,Liquid cooling manifold,Supplier D - CDU and manifolds,19
+10,GB300,GB3-NVSW,9,500,55,NVLink 5 switch tray,Supplier A - networking modules,19
+10,GB300,GB3-PSHELF,8,444,55,Power shelf 33 kW,Supplier E - power shelves and PSUs,19
+10,GB300,GB3-PSU,48,4586,95,PSU 5.5 kW,Supplier E - power shelves and PSUs,19
+10,GB300,SH-SN2201,2,151,75,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,19
+11,GB300,GB3-BF3,18,1008,56,BlueField-3 B3240 DPU,Supplier A - networking modules,16
+11,GB300,GB3-BUS,1,57,57,Busbar 1400 A,Supplier F - busbars,16
+11,GB300,GB3-CART,4,224,56,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),16
+11,GB300,GB3-CDU,1,54,54,Coolant distribution unit,Supplier D - CDU and manifolds,16
+11,GB300,GB3-CHAS,18,1356,75,Compute tray chassis,Supplier G - chassis and rack frames,16
+11,GB300,GB3-CPL,18,1275,70,Cold plate set (per tray),Supplier C - cold plates,16
+11,GB300,GB3-CX8,36,2016,56,ConnectX-8 mezzanine board,Supplier A - networking modules,16
+11,GB300,GB3-E1S,72,5520,76,E1.S NVMe drive,Supplier B - storage,16
+11,GB300,GB3-FRAME,1,35,35,48U MGX rack frame,Supplier G - chassis and rack frames,16
+11,GB300,GB3-HPM,36,2017,56,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),16
+11,GB300,GB3-M2,18,1086,60,M.2 NVMe boot drive,Supplier B - storage,16
+11,GB300,GB3-MANI,2,108,54,Liquid cooling manifold,Supplier D - CDU and manifolds,16
+11,GB300,GB3-NVSW,9,504,56,NVLink 5 switch tray,Supplier A - networking modules,16
+11,GB300,GB3-PSHELF,8,448,56,Power shelf 33 kW,Supplier E - power shelves and PSUs,16
+11,GB300,GB3-PSU,48,3674,76,PSU 5.5 kW,Supplier E - power shelves and PSUs,16
+11,GB300,SH-SN2201,2,120,60,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,16
+12,GB300,GB3-BF3,18,960,53,BlueField-3 B3240 DPU,Supplier A - networking modules,20
+12,GB300,GB3-BUS,1,41,41,Busbar 1400 A,Supplier F - busbars,20
+12,GB300,GB3-CART,4,215,53,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),20
+12,GB300,GB3-CDU,1,56,56,Coolant distribution unit,Supplier D - CDU and manifolds,20
+12,GB300,GB3-CHAS,18,1308,72,Compute tray chassis,Supplier G - chassis and rack frames,20
+12,GB300,GB3-CPL,18,1368,76,Cold plate set (per tray),Supplier C - cold plates,20
+12,GB300,GB3-CX8,36,1440,40,ConnectX-8 mezzanine board,Supplier A - networking modules,20
+12,GB300,GB3-E1S,72,5328,74,E1.S NVMe drive,Supplier B - storage,20
+12,GB300,GB3-FRAME,1,54,54,48U MGX rack frame,Supplier G - chassis and rack frames,20
+12,GB300,GB3-HPM,36,1929,53,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),20
+12,GB300,GB3-M2,18,960,53,M.2 NVMe boot drive,Supplier B - storage,20
+12,GB300,GB3-MANI,2,113,56,Liquid cooling manifold,Supplier D - CDU and manifolds,20
+12,GB300,GB3-NVSW,9,360,40,NVLink 5 switch tray,Supplier A - networking modules,20
+12,GB300,GB3-PSHELF,8,320,40,Power shelf 33 kW,Supplier E - power shelves and PSUs,20
+12,GB300,GB3-PSU,48,3546,73,PSU 5.5 kW,Supplier E - power shelves and PSUs,20
+12,GB300,SH-SN2201,2,115,57,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,20
+13,GB300,GB3-BF3,18,1278,71,BlueField-3 B3240 DPU,Supplier A - networking modules,21
+13,GB300,GB3-BUS,1,58,58,Busbar 1400 A,Supplier F - busbars,21
+13,GB300,GB3-CART,4,227,56,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),21
+13,GB300,GB3-CDU,1,57,57,Coolant distribution unit,Supplier D - CDU and manifolds,21
+13,GB300,GB3-CHAS,18,1005,55,Compute tray chassis,Supplier G - chassis and rack frames,21
+13,GB300,GB3-CPL,18,1052,58,Cold plate set (per tray),Supplier C - cold plates,21
+13,GB300,GB3-CX8,36,1578,43,ConnectX-8 mezzanine board,Supplier A - networking modules,21
+13,GB300,GB3-E1S,72,4116,57,E1.S NVMe drive,Supplier B - storage,21
+13,GB300,GB3-FRAME,1,58,58,48U MGX rack frame,Supplier G - chassis and rack frames,21
+13,GB300,GB3-HPM,36,2042,56,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),21
+13,GB300,GB3-M2,18,1029,57,M.2 NVMe boot drive,Supplier B - storage,21
+13,GB300,GB3-MANI,2,73,36,Liquid cooling manifold,Supplier D - CDU and manifolds,21
+13,GB300,GB3-NVSW,9,515,57,NVLink 5 switch tray,Supplier A - networking modules,21
+13,GB300,GB3-PSHELF,8,458,57,Power shelf 33 kW,Supplier E - power shelves and PSUs,21
+13,GB300,GB3-PSU,48,2738,57,PSU 5.5 kW,Supplier E - power shelves and PSUs,21
+13,GB300,SH-SN2201,2,121,60,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,21
+14,GB300,GB3-BF3,18,900,50,BlueField-3 B3240 DPU,Supplier A - networking modules,19
+14,GB300,GB3-BUS,1,56,56,Busbar 1400 A,Supplier F - busbars,19
+14,GB300,GB3-CART,4,222,55,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),19
+14,GB300,GB3-CDU,1,55,55,Coolant distribution unit,Supplier D - CDU and manifolds,19
+14,GB300,GB3-CHAS,18,993,55,Compute tray chassis,Supplier G - chassis and rack frames,19
+14,GB300,GB3-CPL,18,998,55,Cold plate set (per tray),Supplier C - cold plates,19
+14,GB300,GB3-CX8,36,1506,41,ConnectX-8 mezzanine board,Supplier A - networking modules,19
+14,GB300,GB3-E1S,72,2604,36,E1.S NVMe drive,Supplier B - storage,19
+14,GB300,GB3-FRAME,1,56,56,48U MGX rack frame,Supplier G - chassis and rack frames,19
+14,GB300,GB3-HPM,36,1991,55,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),19
+14,GB300,GB3-M2,18,1764,98,M.2 NVMe boot drive,Supplier B - storage,19
+14,GB300,GB3-MANI,2,71,35,Liquid cooling manifold,Supplier D - CDU and manifolds,19
+14,GB300,GB3-NVSW,9,326,36,NVLink 5 switch tray,Supplier A - networking modules,19
+14,GB300,GB3-PSHELF,8,442,55,Power shelf 33 kW,Supplier E - power shelves and PSUs,19
+14,GB300,GB3-PSU,48,2642,55,PSU 5.5 kW,Supplier E - power shelves and PSUs,19
+14,GB300,SH-SN2201,2,116,58,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,19
+15,GB300,GB3-BF3,18,558,31,BlueField-3 B3240 DPU,Supplier A - networking modules,19
+15,GB300,GB3-BUS,1,54,54,Busbar 1400 A,Supplier F - busbars,19
+15,GB300,GB3-CART,4,215,53,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),19
+15,GB300,GB3-CDU,1,57,57,Coolant distribution unit,Supplier D - CDU and manifolds,19
+15,GB300,GB3-CHAS,18,960,53,Compute tray chassis,Supplier G - chassis and rack frames,19
+15,GB300,GB3-CPL,18,992,55,Cold plate set (per tray),Supplier C - cold plates,19
+15,GB300,GB3-CX8,36,1950,54,ConnectX-8 mezzanine board,Supplier A - networking modules,19
+15,GB300,GB3-E1S,72,3840,53,E1.S NVMe drive,Supplier B - storage,19
+15,GB300,GB3-FRAME,1,54,54,48U MGX rack frame,Supplier G - chassis and rack frames,19
+15,GB300,GB3-HPM,36,1930,53,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),19
+15,GB300,GB3-M2,18,1422,79,M.2 NVMe boot drive,Supplier B - storage,19
+15,GB300,GB3-MANI,2,104,52,Liquid cooling manifold,Supplier D - CDU and manifolds,19
+15,GB300,GB3-NVSW,9,508,56,NVLink 5 switch tray,Supplier A - networking modules,19
+15,GB300,GB3-PSHELF,8,427,53,Power shelf 33 kW,Supplier E - power shelves and PSUs,19
+15,GB300,GB3-PSU,48,1730,36,PSU 5.5 kW,Supplier E - power shelves and PSUs,19
+15,GB300,SH-SN2201,2,115,57,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,19
+16,GB300,GB3-BF3,18,1329,73,BlueField-3 B3240 DPU,Supplier A - networking modules,17
+16,GB300,GB3-BUS,1,72,72,Busbar 1400 A,Supplier F - busbars,17
+16,GB300,GB3-CART,4,214,53,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),17
+16,GB300,GB3-CDU,1,56,56,Coolant distribution unit,Supplier D - CDU and manifolds,17
+16,GB300,GB3-CHAS,18,960,53,Compute tray chassis,Supplier G - chassis and rack frames,17
+16,GB300,GB3-CPL,18,1043,57,Cold plate set (per tray),Supplier C - cold plates,17
+16,GB300,GB3-CX8,36,2562,71,ConnectX-8 mezzanine board,Supplier A - networking modules,17
+16,GB300,GB3-E1S,72,3840,53,E1.S NVMe drive,Supplier B - storage,17
+16,GB300,GB3-FRAME,1,54,54,48U MGX rack frame,Supplier G - chassis and rack frames,17
+16,GB300,GB3-HPM,36,1919,53,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),17
+16,GB300,GB3-M2,18,1080,60,M.2 NVMe boot drive,Supplier B - storage,17
+16,GB300,GB3-MANI,2,106,53,Liquid cooling manifold,Supplier D - CDU and manifolds,17
+16,GB300,GB3-NVSW,9,508,56,NVLink 5 switch tray,Supplier A - networking modules,17
+16,GB300,GB3-PSHELF,8,275,34,Power shelf 33 kW,Supplier E - power shelves and PSUs,17
+16,GB300,GB3-PSU,48,1730,36,PSU 5.5 kW,Supplier E - power shelves and PSUs,17
+16,GB300,SH-SN2201,2,117,58,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,17
+17,GB300,GB3-BF3,18,1446,80,BlueField-3 B3240 DPU,Supplier A - networking modules,19
+17,GB300,GB3-BUS,1,77,77,Busbar 1400 A,Supplier F - busbars,19
+17,GB300,GB3-CART,4,233,58,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),19
+17,GB300,GB3-CDU,1,54,54,Coolant distribution unit,Supplier D - CDU and manifolds,19
+17,GB300,GB3-CHAS,18,654,36,Compute tray chassis,Supplier G - chassis and rack frames,19
+17,GB300,GB3-CPL,18,981,54,Cold plate set (per tray),Supplier C - cold plates,19
+17,GB300,GB3-CX8,36,3624,100,ConnectX-8 mezzanine board,Supplier A - networking modules,19
+17,GB300,GB3-E1S,72,4188,58,E1.S NVMe drive,Supplier B - storage,19
+17,GB300,GB3-FRAME,1,59,59,48U MGX rack frame,Supplier G - chassis and rack frames,19
+17,GB300,GB3-HPM,36,2099,58,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),19
+17,GB300,GB3-M2,18,1047,58,M.2 NVMe boot drive,Supplier B - storage,19
+17,GB300,GB3-MANI,2,117,58,Liquid cooling manifold,Supplier D - CDU and manifolds,19
+17,GB300,GB3-NVSW,9,524,58,NVLink 5 switch tray,Supplier A - networking modules,19
+17,GB300,GB3-PSHELF,8,314,39,Power shelf 33 kW,Supplier E - power shelves and PSUs,19
+17,GB300,GB3-PSU,48,1738,36,PSU 5.5 kW,Supplier E - power shelves and PSUs,19
+17,GB300,SH-SN2201,2,130,65,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,19
+18,GB300,GB3-BF3,18,1461,81,BlueField-3 B3240 DPU,Supplier A - networking modules,18
+18,GB300,GB3-BUS,1,77,77,Busbar 1400 A,Supplier F - busbars,18
+18,GB300,GB3-CART,4,235,58,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),18
+18,GB300,GB3-CDU,1,56,56,Coolant distribution unit,Supplier D - CDU and manifolds,18
+18,GB300,GB3-CHAS,18,669,37,Compute tray chassis,Supplier G - chassis and rack frames,18
+18,GB300,GB3-CPL,18,639,35,Cold plate set (per tray),Supplier C - cold plates,18
+18,GB300,GB3-CX8,36,3654,101,ConnectX-8 mezzanine board,Supplier A - networking modules,18
+18,GB300,GB3-E1S,72,4248,59,E1.S NVMe drive,Supplier B - storage,18
+18,GB300,GB3-FRAME,1,59,59,48U MGX rack frame,Supplier G - chassis and rack frames,18
+18,GB300,GB3-HPM,36,2115,58,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),18
+18,GB300,GB3-M2,18,1311,72,M.2 NVMe boot drive,Supplier B - storage,18
+18,GB300,GB3-MANI,2,113,56,Liquid cooling manifold,Supplier D - CDU and manifolds,18
+18,GB300,GB3-NVSW,9,531,59,NVLink 5 switch tray,Supplier A - networking modules,18
+18,GB300,GB3-PSHELF,8,472,59,Power shelf 33 kW,Supplier E - power shelves and PSUs,18
+18,GB300,GB3-PSU,48,826,17,PSU 5.5 kW,Supplier E - power shelves and PSUs,18
+18,GB300,SH-SN2201,2,139,69,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,18
+19,GB300,GB3-BF3,18,1455,80,BlueField-3 B3240 DPU,Supplier A - networking modules,21
+19,GB300,GB3-BUS,1,84,84,Busbar 1400 A,Supplier F - busbars,21
+19,GB300,GB3-CART,4,236,59,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),21
+19,GB300,GB3-CDU,1,64,64,Coolant distribution unit,Supplier D - CDU and manifolds,21
+19,GB300,GB3-CHAS,18,1056,58,Compute tray chassis,Supplier G - chassis and rack frames,21
+19,GB300,GB3-CPL,18,333,18,Cold plate set (per tray),Supplier C - cold plates,21
+19,GB300,GB3-CX8,36,3042,84,ConnectX-8 mezzanine board,Supplier A - networking modules,21
+19,GB300,GB3-E1S,72,4224,58,E1.S NVMe drive,Supplier B - storage,21
+19,GB300,GB3-FRAME,1,59,59,48U MGX rack frame,Supplier G - chassis and rack frames,21
+19,GB300,GB3-HPM,36,2125,59,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),21
+19,GB300,GB3-M2,18,1305,72,M.2 NVMe boot drive,Supplier B - storage,21
+19,GB300,GB3-MANI,2,123,61,Liquid cooling manifold,Supplier D - CDU and manifolds,21
+19,GB300,GB3-NVSW,9,528,58,NVLink 5 switch tray,Supplier A - networking modules,21
+19,GB300,GB3-PSHELF,8,470,58,Power shelf 33 kW,Supplier E - power shelves and PSUs,21
+19,GB300,GB3-PSU,48,1762,36,PSU 5.5 kW,Supplier E - power shelves and PSUs,21
+19,GB300,SH-SN2201,2,137,68,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,21
+20,GB300,GB3-BF3,18,1131,62,BlueField-3 B3240 DPU,Supplier A - networking modules,22
+20,GB300,GB3-BUS,1,85,85,Busbar 1400 A,Supplier F - busbars,22
+20,GB300,GB3-CART,4,239,59,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),22
+20,GB300,GB3-CDU,1,62,62,Coolant distribution unit,Supplier D - CDU and manifolds,22
+20,GB300,GB3-CHAS,18,1458,81,Compute tray chassis,Supplier G - chassis and rack frames,22
+20,GB300,GB3-CPL,18,373,20,Cold plate set (per tray),Supplier C - cold plates,22
+20,GB300,GB3-CX8,36,2916,81,ConnectX-8 mezzanine board,Supplier A - networking modules,22
+20,GB300,GB3-E1S,72,4284,59,E1.S NVMe drive,Supplier B - storage,22
+20,GB300,GB3-FRAME,1,60,60,48U MGX rack frame,Supplier G - chassis and rack frames,22
+20,GB300,GB3-HPM,36,2148,59,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),22
+20,GB300,GB3-M2,18,1071,59,M.2 NVMe boot drive,Supplier B - storage,22
+20,GB300,GB3-MANI,2,133,66,Liquid cooling manifold,Supplier D - CDU and manifolds,22
+20,GB300,GB3-NVSW,9,536,59,NVLink 5 switch tray,Supplier A - networking modules,22
+20,GB300,GB3-PSHELF,8,476,59,Power shelf 33 kW,Supplier E - power shelves and PSUs,22
+20,GB300,GB3-PSU,48,2850,59,PSU 5.5 kW,Supplier E - power shelves and PSUs,22
+20,GB300,SH-SN2201,2,101,50,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,22
+21,GB300,GB3-BF3,18,1098,61,BlueField-3 B3240 DPU,Supplier A - networking modules,22
+21,GB300,GB3-BUS,1,65,65,Busbar 1400 A,Supplier F - busbars,22
+21,GB300,GB3-CART,4,244,61,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),22
+21,GB300,GB3-CDU,1,63,63,Coolant distribution unit,Supplier D - CDU and manifolds,22
+21,GB300,GB3-CHAS,18,1485,82,Compute tray chassis,Supplier G - chassis and rack frames,22
+21,GB300,GB3-CPL,18,688,38,Cold plate set (per tray),Supplier C - cold plates,22
+21,GB300,GB3-CX8,36,2970,82,ConnectX-8 mezzanine board,Supplier A - networking modules,22
+21,GB300,GB3-E1S,72,4392,61,E1.S NVMe drive,Supplier B - storage,22
+21,GB300,GB3-FRAME,1,82,82,48U MGX rack frame,Supplier G - chassis and rack frames,22
+21,GB300,GB3-HPM,36,2194,60,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),22
+21,GB300,GB3-M2,18,1098,61,M.2 NVMe boot drive,Supplier B - storage,22
+21,GB300,GB3-MANI,2,122,61,Liquid cooling manifold,Supplier D - CDU and manifolds,22
+21,GB300,GB3-NVSW,9,356,39,NVLink 5 switch tray,Supplier A - networking modules,22
+21,GB300,GB3-PSHELF,8,488,61,Power shelf 33 kW,Supplier E - power shelves and PSUs,22
+21,GB300,GB3-PSU,48,1890,39,PSU 5.5 kW,Supplier E - power shelves and PSUs,22
+21,GB300,SH-SN2201,2,166,83,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,22
+22,GB300,GB3-BF3,18,702,39,BlueField-3 B3240 DPU,Supplier A - networking modules,21
+22,GB300,GB3-BUS,1,60,60,Busbar 1400 A,Supplier F - busbars,21
+22,GB300,GB3-CART,4,237,59,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),21
+22,GB300,GB3-CDU,1,64,64,Coolant distribution unit,Supplier D - CDU and manifolds,21
+22,GB300,GB3-CHAS,18,1089,60,Compute tray chassis,Supplier G - chassis and rack frames,21
+22,GB300,GB3-CPL,18,1124,62,Cold plate set (per tray),Supplier C - cold plates,21
+22,GB300,GB3-CX8,36,2178,60,ConnectX-8 mezzanine board,Supplier A - networking modules,21
+22,GB300,GB3-E1S,72,4260,59,E1.S NVMe drive,Supplier B - storage,21
+22,GB300,GB3-FRAME,1,81,81,48U MGX rack frame,Supplier G - chassis and rack frames,21
+22,GB300,GB3-HPM,36,2125,59,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),21
+22,GB300,GB3-M2,18,1065,59,M.2 NVMe boot drive,Supplier B - storage,21
+22,GB300,GB3-MANI,2,156,78,Liquid cooling manifold,Supplier D - CDU and manifolds,21
+22,GB300,GB3-NVSW,9,340,37,NVLink 5 switch tray,Supplier A - networking modules,21
+22,GB300,GB3-PSHELF,8,474,59,Power shelf 33 kW,Supplier E - power shelves and PSUs,21
+22,GB300,GB3-PSU,48,2840,59,PSU 5.5 kW,Supplier E - power shelves and PSUs,21
+22,GB300,SH-SN2201,2,162,81,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,21
+23,GB300,GB3-BF3,18,717,39,BlueField-3 B3240 DPU,Supplier A - networking modules,17
+23,GB300,GB3-BUS,1,60,60,Busbar 1400 A,Supplier F - busbars,17
+23,GB300,GB3-CART,4,239,59,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),17
+23,GB300,GB3-CDU,1,57,57,Coolant distribution unit,Supplier D - CDU and manifolds,17
+23,GB300,GB3-CHAS,18,1104,61,Compute tray chassis,Supplier G - chassis and rack frames,17
+23,GB300,GB3-CPL,18,746,41,Cold plate set (per tray),Supplier C - cold plates,17
+23,GB300,GB3-CX8,36,2160,60,ConnectX-8 mezzanine board,Supplier A - networking modules,17
+23,GB300,GB3-E1S,72,4320,60,E1.S NVMe drive,Supplier B - storage,17
+23,GB300,GB3-FRAME,1,81,81,48U MGX rack frame,Supplier G - chassis and rack frames,17
+23,GB300,GB3-HPM,36,2155,59,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),17
+23,GB300,GB3-M2,18,687,38,M.2 NVMe boot drive,Supplier B - storage,17
+23,GB300,GB3-MANI,2,114,57,Liquid cooling manifold,Supplier D - CDU and manifolds,17
+23,GB300,GB3-NVSW,9,540,60,NVLink 5 switch tray,Supplier A - networking modules,17
+23,GB300,GB3-PSHELF,8,480,60,Power shelf 33 kW,Supplier E - power shelves and PSUs,17
+23,GB300,GB3-PSU,48,2880,60,PSU 5.5 kW,Supplier E - power shelves and PSUs,17
+23,GB300,SH-SN2201,2,108,54,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,17
+24,GB300,GB3-BF3,18,1029,57,BlueField-3 B3240 DPU,Supplier A - networking modules,17
+24,GB300,GB3-BUS,1,71,71,Busbar 1400 A,Supplier F - busbars,17
+24,GB300,GB3-CART,4,229,57,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),17
+24,GB300,GB3-CDU,1,78,78,Coolant distribution unit,Supplier D - CDU and manifolds,17
+24,GB300,GB3-CHAS,18,1053,58,Compute tray chassis,Supplier G - chassis and rack frames,17
+24,GB300,GB3-CPL,18,753,41,Cold plate set (per tray),Supplier C - cold plates,17
+24,GB300,GB3-CX8,36,1548,43,ConnectX-8 mezzanine board,Supplier A - networking modules,17
+24,GB300,GB3-E1S,72,4116,57,E1.S NVMe drive,Supplier B - storage,17
+24,GB300,GB3-FRAME,1,64,64,48U MGX rack frame,Supplier G - chassis and rack frames,17
+24,GB300,GB3-HPM,36,2057,57,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),17
+24,GB300,GB3-M2,18,636,35,M.2 NVMe boot drive,Supplier B - storage,17
+24,GB300,GB3-MANI,2,118,59,Liquid cooling manifold,Supplier D - CDU and manifolds,17
+24,GB300,GB3-NVSW,9,635,70,NVLink 5 switch tray,Supplier A - networking modules,17
+24,GB300,GB3-PSHELF,8,565,70,Power shelf 33 kW,Supplier E - power shelves and PSUs,17
+24,GB300,GB3-PSU,48,2744,57,PSU 5.5 kW,Supplier E - power shelves and PSUs,17
+24,GB300,SH-SN2201,2,99,49,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,17
+25,GB300,GB3-BF3,18,1017,56,BlueField-3 B3240 DPU,Supplier A - networking modules,15
+25,GB300,GB3-BUS,1,57,57,Busbar 1400 A,Supplier F - busbars,15
+25,GB300,GB3-CART,4,227,56,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),15
+25,GB300,GB3-CDU,1,83,83,Coolant distribution unit,Supplier D - CDU and manifolds,15
+25,GB300,GB3-CHAS,18,1041,57,Compute tray chassis,Supplier G - chassis and rack frames,15
+25,GB300,GB3-CPL,18,1098,61,Cold plate set (per tray),Supplier C - cold plates,15
+25,GB300,GB3-CX8,36,3162,87,ConnectX-8 mezzanine board,Supplier A - networking modules,15
+25,GB300,GB3-E1S,72,2892,40,E1.S NVMe drive,Supplier B - storage,15
+25,GB300,GB3-FRAME,1,57,57,48U MGX rack frame,Supplier G - chassis and rack frames,15
+25,GB300,GB3-HPM,36,2046,56,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),15
+25,GB300,GB3-M2,18,1017,56,M.2 NVMe boot drive,Supplier B - storage,15
+25,GB300,GB3-MANI,2,126,63,Liquid cooling manifold,Supplier D - CDU and manifolds,15
+25,GB300,GB3-NVSW,9,509,56,NVLink 5 switch tray,Supplier A - networking modules,15
+25,GB300,GB3-PSHELF,8,452,56,Power shelf 33 kW,Supplier E - power shelves and PSUs,15
+25,GB300,GB3-PSU,48,1928,40,PSU 5.5 kW,Supplier E - power shelves and PSUs,15
+25,GB300,SH-SN2201,2,117,58,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,15
+26,GB300,GB3-BF3,18,2181,121,BlueField-3 B3240 DPU,Supplier A - networking modules,18
+26,GB300,GB3-BUS,1,60,60,Busbar 1400 A,Supplier F - busbars,18
+26,GB300,GB3-CART,4,238,59,NVLink cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),18
+26,GB300,GB3-CDU,1,86,86,Coolant distribution unit,Supplier D - CDU and manifolds,18
+26,GB300,GB3-CHAS,18,771,42,Compute tray chassis,Supplier G - chassis and rack frames,18
+26,GB300,GB3-CPL,18,1193,66,Cold plate set (per tray),Supplier C - cold plates,18
+26,GB300,GB3-CX8,36,3264,90,ConnectX-8 mezzanine board,Supplier A - networking modules,18
+26,GB300,GB3-E1S,72,5640,78,E1.S NVMe drive,Supplier B - storage,18
+26,GB300,GB3-FRAME,1,60,60,48U MGX rack frame,Supplier G - chassis and rack frames,18
+26,GB300,GB3-HPM,36,2140,59,GB300 host processor board (1 Grace + 2 B300),NVIDIA (supplier of NVIDIA-supplied material),18
+26,GB300,GB3-M2,18,1068,59,M.2 NVMe boot drive,Supplier B - storage,18
+26,GB300,GB3-MANI,2,141,70,Liquid cooling manifold,Supplier D - CDU and manifolds,18
+26,GB300,GB3-NVSW,9,705,78,NVLink 5 switch tray,Supplier A - networking modules,18
+26,GB300,GB3-PSHELF,8,475,59,Power shelf 33 kW,Supplier E - power shelves and PSUs,18
+26,GB300,GB3-PSU,48,2064,43,PSU 5.5 kW,Supplier E - power shelves and PSUs,18
+26,GB300,SH-SN2201,2,215,107,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,18
+1,VR,SH-SN2201,2,102,51,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,0
+1,VR,VR2-BF4,18,0,0,BlueField-4 B4240V DPU,Supplier A - networking modules,0
+1,VR,VR2-BUS,1,0,0,Busbar 5000 A,Supplier F - busbars,0
+1,VR,VR2-CART,4,0,0,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),0
+1,VR,VR2-CDU,1,0,0,Coolant distribution unit,Supplier D - CDU and manifolds,0
+1,VR,VR2-CHAS,18,0,0,Compute tray chassis,Supplier G - chassis and rack frames,0
+1,VR,VR2-CPL,18,0,0,Cold plate set rev A (per tray),Supplier C - cold plates,0
+1,VR,VR2-CX9,72,0,0,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,0
+1,VR,VR2-E1S,72,0,0,E1.S Gen6 NVMe drive,Supplier B - storage,0
+1,VR,VR2-E1SB,18,0,0,E1.S boot drive,Supplier B - storage,0
+1,VR,VR2-FRAME,1,0,0,48U MGX rack frame,Supplier G - chassis and rack frames,0
+1,VR,VR2-HPM,36,0,0,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),0
+1,VR,VR2-MANI,2,0,0,Liquid cooling manifold,Supplier D - CDU and manifolds,0
+1,VR,VR2-NVSW,9,0,0,NVLink 6 switch tray,Supplier A - networking modules,0
+1,VR,VR2-PSHELF,4,0,0,Power shelf 110 kW,Supplier E - power shelves and PSUs,0
+1,VR,VR2-PSU,24,0,0,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,0
+2,VR,SH-SN2201,2,111,55,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,0
+2,VR,VR2-BF4,18,0,0,BlueField-4 B4240V DPU,Supplier A - networking modules,0
+2,VR,VR2-BUS,1,0,0,Busbar 5000 A,Supplier F - busbars,0
+2,VR,VR2-CART,4,0,0,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),0
+2,VR,VR2-CDU,1,0,0,Coolant distribution unit,Supplier D - CDU and manifolds,0
+2,VR,VR2-CHAS,18,0,0,Compute tray chassis,Supplier G - chassis and rack frames,0
+2,VR,VR2-CPL,18,0,0,Cold plate set rev A (per tray),Supplier C - cold plates,0
+2,VR,VR2-CX9,72,0,0,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,0
+2,VR,VR2-E1S,72,0,0,E1.S Gen6 NVMe drive,Supplier B - storage,0
+2,VR,VR2-E1SB,18,0,0,E1.S boot drive,Supplier B - storage,0
+2,VR,VR2-FRAME,1,0,0,48U MGX rack frame,Supplier G - chassis and rack frames,0
+2,VR,VR2-HPM,36,0,0,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),0
+2,VR,VR2-MANI,2,0,0,Liquid cooling manifold,Supplier D - CDU and manifolds,0
+2,VR,VR2-NVSW,9,0,0,NVLink 6 switch tray,Supplier A - networking modules,0
+2,VR,VR2-PSHELF,4,0,0,Power shelf 110 kW,Supplier E - power shelves and PSUs,0
+2,VR,VR2-PSU,24,0,0,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,0
+3,VR,SH-SN2201,2,118,59,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,0
+3,VR,VR2-BF4,18,0,0,BlueField-4 B4240V DPU,Supplier A - networking modules,0
+3,VR,VR2-BUS,1,0,0,Busbar 5000 A,Supplier F - busbars,0
+3,VR,VR2-CART,4,0,0,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),0
+3,VR,VR2-CDU,1,0,0,Coolant distribution unit,Supplier D - CDU and manifolds,0
+3,VR,VR2-CHAS,18,0,0,Compute tray chassis,Supplier G - chassis and rack frames,0
+3,VR,VR2-CPL,18,0,0,Cold plate set rev A (per tray),Supplier C - cold plates,0
+3,VR,VR2-CX9,72,0,0,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,0
+3,VR,VR2-E1S,72,0,0,E1.S Gen6 NVMe drive,Supplier B - storage,0
+3,VR,VR2-E1SB,18,0,0,E1.S boot drive,Supplier B - storage,0
+3,VR,VR2-FRAME,1,0,0,48U MGX rack frame,Supplier G - chassis and rack frames,0
+3,VR,VR2-HPM,36,0,0,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),0
+3,VR,VR2-MANI,2,0,0,Liquid cooling manifold,Supplier D - CDU and manifolds,0
+3,VR,VR2-NVSW,9,0,0,NVLink 6 switch tray,Supplier A - networking modules,0
+3,VR,VR2-PSHELF,4,0,0,Power shelf 110 kW,Supplier E - power shelves and PSUs,0
+3,VR,VR2-PSU,24,0,0,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,0
+4,VR,SH-SN2201,2,107,53,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,0
+4,VR,VR2-BF4,18,0,0,BlueField-4 B4240V DPU,Supplier A - networking modules,0
+4,VR,VR2-BUS,1,0,0,Busbar 5000 A,Supplier F - busbars,0
+4,VR,VR2-CART,4,0,0,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),0
+4,VR,VR2-CDU,1,0,0,Coolant distribution unit,Supplier D - CDU and manifolds,0
+4,VR,VR2-CHAS,18,0,0,Compute tray chassis,Supplier G - chassis and rack frames,0
+4,VR,VR2-CPL,18,0,0,Cold plate set rev A (per tray),Supplier C - cold plates,0
+4,VR,VR2-CX9,72,0,0,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,0
+4,VR,VR2-E1S,72,0,0,E1.S Gen6 NVMe drive,Supplier B - storage,0
+4,VR,VR2-E1SB,18,0,0,E1.S boot drive,Supplier B - storage,0
+4,VR,VR2-FRAME,1,0,0,48U MGX rack frame,Supplier G - chassis and rack frames,0
+4,VR,VR2-HPM,36,0,0,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),0
+4,VR,VR2-MANI,2,0,0,Liquid cooling manifold,Supplier D - CDU and manifolds,0
+4,VR,VR2-NVSW,9,0,0,NVLink 6 switch tray,Supplier A - networking modules,0
+4,VR,VR2-PSHELF,4,0,0,Power shelf 110 kW,Supplier E - power shelves and PSUs,0
+4,VR,VR2-PSU,24,0,0,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,0
+5,VR,SH-SN2201,2,119,59,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,0
+5,VR,VR2-BF4,18,0,0,BlueField-4 B4240V DPU,Supplier A - networking modules,0
+5,VR,VR2-BUS,1,0,0,Busbar 5000 A,Supplier F - busbars,0
+5,VR,VR2-CART,4,0,0,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),0
+5,VR,VR2-CDU,1,0,0,Coolant distribution unit,Supplier D - CDU and manifolds,0
+5,VR,VR2-CHAS,18,0,0,Compute tray chassis,Supplier G - chassis and rack frames,0
+5,VR,VR2-CPL,18,0,0,Cold plate set rev A (per tray),Supplier C - cold plates,0
+5,VR,VR2-CX9,72,0,0,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,0
+5,VR,VR2-E1S,72,0,0,E1.S Gen6 NVMe drive,Supplier B - storage,0
+5,VR,VR2-E1SB,18,0,0,E1.S boot drive,Supplier B - storage,0
+5,VR,VR2-FRAME,1,0,0,48U MGX rack frame,Supplier G - chassis and rack frames,0
+5,VR,VR2-HPM,36,0,0,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),0
+5,VR,VR2-MANI,2,0,0,Liquid cooling manifold,Supplier D - CDU and manifolds,0
+5,VR,VR2-NVSW,9,0,0,NVLink 6 switch tray,Supplier A - networking modules,0
+5,VR,VR2-PSHELF,4,0,0,Power shelf 110 kW,Supplier E - power shelves and PSUs,0
+5,VR,VR2-PSU,24,0,0,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,0
+6,VR,SH-SN2201,2,114,57,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,0
+6,VR,VR2-BF4,18,0,0,BlueField-4 B4240V DPU,Supplier A - networking modules,0
+6,VR,VR2-BUS,1,0,0,Busbar 5000 A,Supplier F - busbars,0
+6,VR,VR2-CART,4,0,0,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),0
+6,VR,VR2-CDU,1,0,0,Coolant distribution unit,Supplier D - CDU and manifolds,0
+6,VR,VR2-CHAS,18,0,0,Compute tray chassis,Supplier G - chassis and rack frames,0
+6,VR,VR2-CPL,18,0,0,Cold plate set rev A (per tray),Supplier C - cold plates,0
+6,VR,VR2-CX9,72,0,0,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,0
+6,VR,VR2-E1S,72,0,0,E1.S Gen6 NVMe drive,Supplier B - storage,0
+6,VR,VR2-E1SB,18,0,0,E1.S boot drive,Supplier B - storage,0
+6,VR,VR2-FRAME,1,0,0,48U MGX rack frame,Supplier G - chassis and rack frames,0
+6,VR,VR2-HPM,36,0,0,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),0
+6,VR,VR2-MANI,2,0,0,Liquid cooling manifold,Supplier D - CDU and manifolds,0
+6,VR,VR2-NVSW,9,0,0,NVLink 6 switch tray,Supplier A - networking modules,0
+6,VR,VR2-PSHELF,4,0,0,Power shelf 110 kW,Supplier E - power shelves and PSUs,0
+6,VR,VR2-PSU,24,0,0,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,0
+7,VR,SH-SN2201,2,137,68,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,1
+7,VR,VR2-BF4,18,21,1,BlueField-4 B4240V DPU,Supplier A - networking modules,1
+7,VR,VR2-BUS,1,2,2,Busbar 5000 A,Supplier F - busbars,1
+7,VR,VR2-CART,4,4,1,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),1
+7,VR,VR2-CDU,1,2,2,Coolant distribution unit,Supplier D - CDU and manifolds,1
+7,VR,VR2-CHAS,18,21,1,Compute tray chassis,Supplier G - chassis and rack frames,1
+7,VR,VR2-CPL,18,21,1,Cold plate set rev A (per tray),Supplier C - cold plates,1
+7,VR,VR2-CX9,72,84,1,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,1
+7,VR,VR2-E1S,72,84,1,E1.S Gen6 NVMe drive,Supplier B - storage,1
+7,VR,VR2-E1SB,18,21,1,E1.S boot drive,Supplier B - storage,1
+7,VR,VR2-FRAME,1,2,2,48U MGX rack frame,Supplier G - chassis and rack frames,1
+7,VR,VR2-HPM,36,39,1,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),1
+7,VR,VR2-MANI,2,3,1,Liquid cooling manifold,Supplier D - CDU and manifolds,1
+7,VR,VR2-NVSW,9,11,1,NVLink 6 switch tray,Supplier A - networking modules,1
+7,VR,VR2-PSHELF,4,5,1,Power shelf 110 kW,Supplier E - power shelves and PSUs,1
+7,VR,VR2-PSU,24,28,1,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,1
+8,VR,SH-SN2201,2,117,58,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,2
+8,VR,VR2-BF4,18,42,2,BlueField-4 B4240V DPU,Supplier A - networking modules,2
+8,VR,VR2-BUS,1,3,3,Busbar 5000 A,Supplier F - busbars,2
+8,VR,VR2-CART,4,9,2,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),2
+8,VR,VR2-CDU,1,3,3,Coolant distribution unit,Supplier D - CDU and manifolds,2
+8,VR,VR2-CHAS,18,42,2,Compute tray chassis,Supplier G - chassis and rack frames,2
+8,VR,VR2-CPL,18,41,2,Cold plate set rev A (per tray),Supplier C - cold plates,2
+8,VR,VR2-CX9,72,168,2,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,2
+8,VR,VR2-E1S,72,168,2,E1.S Gen6 NVMe drive,Supplier B - storage,2
+8,VR,VR2-E1SB,18,42,2,E1.S boot drive,Supplier B - storage,2
+8,VR,VR2-FRAME,1,3,3,48U MGX rack frame,Supplier G - chassis and rack frames,2
+8,VR,VR2-HPM,36,80,2,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),2
+8,VR,VR2-MANI,2,5,2,Liquid cooling manifold,Supplier D - CDU and manifolds,2
+8,VR,VR2-NVSW,9,21,2,NVLink 6 switch tray,Supplier A - networking modules,2
+8,VR,VR2-PSHELF,4,10,2,Power shelf 110 kW,Supplier E - power shelves and PSUs,2
+8,VR,VR2-PSU,24,56,2,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,2
+9,VR,SH-SN2201,2,152,76,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,1
+9,VR,VR2-BF4,18,27,1,BlueField-4 B4240V DPU,Supplier A - networking modules,1
+9,VR,VR2-BUS,1,2,2,Busbar 5000 A,Supplier F - busbars,1
+9,VR,VR2-CART,4,5,1,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),1
+9,VR,VR2-CDU,1,2,2,Coolant distribution unit,Supplier D - CDU and manifolds,1
+9,VR,VR2-CHAS,18,27,1,Compute tray chassis,Supplier G - chassis and rack frames,1
+9,VR,VR2-CPL,18,25,1,Cold plate set rev A (per tray),Supplier C - cold plates,1
+9,VR,VR2-CX9,72,108,1,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,1
+9,VR,VR2-E1S,72,108,1,E1.S Gen6 NVMe drive,Supplier B - storage,1
+9,VR,VR2-E1SB,18,27,1,E1.S boot drive,Supplier B - storage,1
+9,VR,VR2-FRAME,1,2,2,48U MGX rack frame,Supplier G - chassis and rack frames,1
+9,VR,VR2-HPM,36,50,1,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),1
+9,VR,VR2-MANI,2,3,1,Liquid cooling manifold,Supplier D - CDU and manifolds,1
+9,VR,VR2-NVSW,9,14,1,NVLink 6 switch tray,Supplier A - networking modules,1
+9,VR,VR2-PSHELF,4,6,1,Power shelf 110 kW,Supplier E - power shelves and PSUs,1
+9,VR,VR2-PSU,24,36,1,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,1
+10,VR,SH-SN2201,2,151,75,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,1
+10,VR,VR2-BF4,18,30,1,BlueField-4 B4240V DPU,Supplier A - networking modules,1
+10,VR,VR2-BUS,1,1,1,Busbar 5000 A,Supplier F - busbars,1
+10,VR,VR2-CART,4,6,1,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),1
+10,VR,VR2-CDU,1,2,2,Coolant distribution unit,Supplier D - CDU and manifolds,1
+10,VR,VR2-CHAS,18,30,1,Compute tray chassis,Supplier G - chassis and rack frames,1
+10,VR,VR2-CPL,18,27,1,Cold plate set rev A (per tray),Supplier C - cold plates,1
+10,VR,VR2-CX9,72,120,1,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,1
+10,VR,VR2-E1S,72,120,1,E1.S Gen6 NVMe drive,Supplier B - storage,1
+10,VR,VR2-E1SB,18,30,1,E1.S boot drive,Supplier B - storage,1
+10,VR,VR2-FRAME,1,2,2,48U MGX rack frame,Supplier G - chassis and rack frames,1
+10,VR,VR2-HPM,36,56,1,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),1
+10,VR,VR2-MANI,2,1,0,Liquid cooling manifold,Supplier D - CDU and manifolds,1
+10,VR,VR2-NVSW,9,15,1,NVLink 6 switch tray,Supplier A - networking modules,1
+10,VR,VR2-PSHELF,4,2,0,Power shelf 110 kW,Supplier E - power shelves and PSUs,1
+10,VR,VR2-PSU,24,40,1,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,1
+11,VR,SH-SN2201,2,120,60,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,3
+11,VR,VR2-BF4,18,72,4,BlueField-4 B4240V DPU,Supplier A - networking modules,3
+11,VR,VR2-BUS,1,1,1,Busbar 5000 A,Supplier F - busbars,3
+11,VR,VR2-CART,4,15,3,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),3
+11,VR,VR2-CDU,1,3,3,Coolant distribution unit,Supplier D - CDU and manifolds,3
+11,VR,VR2-CHAS,18,72,4,Compute tray chassis,Supplier G - chassis and rack frames,3
+11,VR,VR2-CPL,18,47,2,Cold plate set rev A (per tray),Supplier C - cold plates,3
+11,VR,VR2-CX9,72,288,4,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,3
+11,VR,VR2-E1S,72,288,4,E1.S Gen6 NVMe drive,Supplier B - storage,3
+11,VR,VR2-E1SB,18,30,1,E1.S boot drive,Supplier B - storage,3
+11,VR,VR2-FRAME,1,4,4,48U MGX rack frame,Supplier G - chassis and rack frames,3
+11,VR,VR2-HPM,36,138,3,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),3
+11,VR,VR2-MANI,2,3,1,Liquid cooling manifold,Supplier D - CDU and manifolds,3
+11,VR,VR2-NVSW,9,36,4,NVLink 6 switch tray,Supplier A - networking modules,3
+11,VR,VR2-PSHELF,4,11,2,Power shelf 110 kW,Supplier E - power shelves and PSUs,3
+11,VR,VR2-PSU,24,96,4,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,3
+12,VR,SH-SN2201,2,115,57,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,3
+12,VR,VR2-BF4,18,54,3,BlueField-4 B4240V DPU,Supplier A - networking modules,3
+12,VR,VR2-BUS,1,4,4,Busbar 5000 A,Supplier F - busbars,3
+12,VR,VR2-CART,4,16,4,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),3
+12,VR,VR2-CDU,1,3,3,Coolant distribution unit,Supplier D - CDU and manifolds,3
+12,VR,VR2-CHAS,18,54,3,Compute tray chassis,Supplier G - chassis and rack frames,3
+12,VR,VR2-CPL,18,49,2,Cold plate set rev A (per tray),Supplier C - cold plates,3
+12,VR,VR2-CX9,72,300,4,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,3
+12,VR,VR2-E1S,72,300,4,E1.S Gen6 NVMe drive,Supplier B - storage,3
+12,VR,VR2-E1SB,18,75,4,E1.S boot drive,Supplier B - storage,3
+12,VR,VR2-FRAME,1,5,5,48U MGX rack frame,Supplier G - chassis and rack frames,3
+12,VR,VR2-HPM,36,146,4,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),3
+12,VR,VR2-MANI,2,6,3,Liquid cooling manifold,Supplier D - CDU and manifolds,3
+12,VR,VR2-NVSW,9,38,4,NVLink 6 switch tray,Supplier A - networking modules,3
+12,VR,VR2-PSHELF,4,12,3,Power shelf 110 kW,Supplier E - power shelves and PSUs,3
+12,VR,VR2-PSU,24,100,4,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,3
+13,VR,SH-SN2201,2,121,60,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,2
+13,VR,VR2-BF4,18,60,3,BlueField-4 B4240V DPU,Supplier A - networking modules,2
+13,VR,VR2-BUS,1,3,3,Busbar 5000 A,Supplier F - busbars,2
+13,VR,VR2-CART,4,13,3,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),2
+13,VR,VR2-CDU,1,2,2,Coolant distribution unit,Supplier D - CDU and manifolds,2
+13,VR,VR2-CHAS,18,39,2,Compute tray chassis,Supplier G - chassis and rack frames,2
+13,VR,VR2-CPL,18,53,2,Cold plate set rev A (per tray),Supplier C - cold plates,2
+13,VR,VR2-CX9,72,240,3,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,2
+13,VR,VR2-E1S,72,240,3,E1.S Gen6 NVMe drive,Supplier B - storage,2
+13,VR,VR2-E1SB,18,60,3,E1.S boot drive,Supplier B - storage,2
+13,VR,VR2-FRAME,1,4,4,48U MGX rack frame,Supplier G - chassis and rack frames,2
+13,VR,VR2-HPM,36,116,3,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),2
+13,VR,VR2-MANI,2,4,2,Liquid cooling manifold,Supplier D - CDU and manifolds,2
+13,VR,VR2-NVSW,9,30,3,NVLink 6 switch tray,Supplier A - networking modules,2
+13,VR,VR2-PSHELF,4,14,3,Power shelf 110 kW,Supplier E - power shelves and PSUs,2
+13,VR,VR2-PSU,24,80,3,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,2
+14,VR,SH-SN2201,2,116,58,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,1
+14,VR,VR2-BF4,18,45,2,BlueField-4 B4240V DPU,Supplier A - networking modules,1
+14,VR,VR2-BUS,1,2,2,Busbar 5000 A,Supplier F - busbars,1
+14,VR,VR2-CART,4,9,2,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),1
+14,VR,VR2-CDU,1,1,1,Coolant distribution unit,Supplier D - CDU and manifolds,1
+14,VR,VR2-CHAS,18,24,1,Compute tray chassis,Supplier G - chassis and rack frames,1
+14,VR,VR2-CPL,18,38,2,Cold plate set rev A (per tray),Supplier C - cold plates,1
+14,VR,VR2-CX9,72,180,2,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,1
+14,VR,VR2-E1S,72,96,1,E1.S Gen6 NVMe drive,Supplier B - storage,1
+14,VR,VR2-E1SB,18,45,2,E1.S boot drive,Supplier B - storage,1
+14,VR,VR2-FRAME,1,3,3,48U MGX rack frame,Supplier G - chassis and rack frames,1
+14,VR,VR2-HPM,36,86,2,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),1
+14,VR,VR2-MANI,2,2,1,Liquid cooling manifold,Supplier D - CDU and manifolds,1
+14,VR,VR2-NVSW,9,23,2,NVLink 6 switch tray,Supplier A - networking modules,1
+14,VR,VR2-PSHELF,4,10,2,Power shelf 110 kW,Supplier E - power shelves and PSUs,1
+14,VR,VR2-PSU,24,32,1,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,1
+15,VR,SH-SN2201,2,115,57,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,2
+15,VR,VR2-BF4,18,69,3,BlueField-4 B4240V DPU,Supplier A - networking modules,2
+15,VR,VR2-BUS,1,4,4,Busbar 5000 A,Supplier F - busbars,2
+15,VR,VR2-CART,4,15,3,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),2
+15,VR,VR2-CDU,1,2,2,Coolant distribution unit,Supplier D - CDU and manifolds,2
+15,VR,VR2-CHAS,18,48,2,Compute tray chassis,Supplier G - chassis and rack frames,2
+15,VR,VR2-CPL,18,60,3,Cold plate set rev A (per tray),Supplier C - cold plates,2
+15,VR,VR2-CX9,72,108,1,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,2
+15,VR,VR2-E1S,72,192,2,E1.S Gen6 NVMe drive,Supplier B - storage,2
+15,VR,VR2-E1SB,18,69,3,E1.S boot drive,Supplier B - storage,2
+15,VR,VR2-FRAME,1,4,4,48U MGX rack frame,Supplier G - chassis and rack frames,2
+15,VR,VR2-HPM,36,132,3,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),2
+15,VR,VR2-MANI,2,4,2,Liquid cooling manifold,Supplier D - CDU and manifolds,2
+15,VR,VR2-NVSW,9,35,3,NVLink 6 switch tray,Supplier A - networking modules,2
+15,VR,VR2-PSHELF,4,16,4,Power shelf 110 kW,Supplier E - power shelves and PSUs,2
+15,VR,VR2-PSU,24,36,1,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,2
+16,VR,SH-SN2201,2,117,58,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,3
+16,VR,VR2-BF4,18,93,5,BlueField-4 B4240V DPU,Supplier A - networking modules,3
+16,VR,VR2-BUS,1,6,6,Busbar 5000 A,Supplier F - busbars,3
+16,VR,VR2-CART,4,20,5,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),3
+16,VR,VR2-CDU,1,4,4,Coolant distribution unit,Supplier D - CDU and manifolds,3
+16,VR,VR2-CHAS,18,72,4,Compute tray chassis,Supplier G - chassis and rack frames,3
+16,VR,VR2-CPL,18,82,4,Cold plate set rev A (per tray),Supplier C - cold plates,3
+16,VR,VR2-CX9,72,372,5,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,3
+16,VR,VR2-E1S,72,288,4,E1.S Gen6 NVMe drive,Supplier B - storage,3
+16,VR,VR2-E1SB,18,51,2,E1.S boot drive,Supplier B - storage,3
+16,VR,VR2-FRAME,1,6,6,48U MGX rack frame,Supplier G - chassis and rack frames,3
+16,VR,VR2-HPM,36,180,5,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),3
+16,VR,VR2-MANI,2,7,3,Liquid cooling manifold,Supplier D - CDU and manifolds,3
+16,VR,VR2-NVSW,9,47,5,NVLink 6 switch tray,Supplier A - networking modules,3
+16,VR,VR2-PSHELF,4,21,5,Power shelf 110 kW,Supplier E - power shelves and PSUs,3
+16,VR,VR2-PSU,24,68,2,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,3
+17,VR,SH-SN2201,2,130,65,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,3
+17,VR,VR2-BF4,18,57,3,BlueField-4 B4240V DPU,Supplier A - networking modules,3
+17,VR,VR2-BUS,1,7,7,Busbar 5000 A,Supplier F - busbars,3
+17,VR,VR2-CART,4,26,6,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),3
+17,VR,VR2-CDU,1,5,5,Coolant distribution unit,Supplier D - CDU and manifolds,3
+17,VR,VR2-CHAS,18,120,6,Compute tray chassis,Supplier G - chassis and rack frames,3
+17,VR,VR2-CPL,18,106,5,Cold plate set rev A (per tray),Supplier C - cold plates,3
+17,VR,VR2-CX9,72,480,6,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,3
+17,VR,VR2-E1S,72,480,6,E1.S Gen6 NVMe drive,Supplier B - storage,3
+17,VR,VR2-E1SB,18,120,6,E1.S boot drive,Supplier B - storage,3
+17,VR,VR2-FRAME,1,7,7,48U MGX rack frame,Supplier G - chassis and rack frames,3
+17,VR,VR2-HPM,36,232,6,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),3
+17,VR,VR2-MANI,2,12,6,Liquid cooling manifold,Supplier D - CDU and manifolds,3
+17,VR,VR2-NVSW,9,60,6,NVLink 6 switch tray,Supplier A - networking modules,3
+17,VR,VR2-PSHELF,4,27,6,Power shelf 110 kW,Supplier E - power shelves and PSUs,3
+17,VR,VR2-PSU,24,20,0,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,3
+18,VR,SH-SN2201,2,139,69,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,7
+18,VR,VR2-BF4,18,183,10,BlueField-4 B4240V DPU,Supplier A - networking modules,7
+18,VR,VR2-BUS,1,11,11,Busbar 5000 A,Supplier F - busbars,7
+18,VR,VR2-CART,4,40,10,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),7
+18,VR,VR2-CDU,1,5,5,Coolant distribution unit,Supplier D - CDU and manifolds,7
+18,VR,VR2-CHAS,18,183,10,Compute tray chassis,Supplier G - chassis and rack frames,7
+18,VR,VR2-CPL,18,106,5,Cold plate set rev A (per tray),Supplier C - cold plates,7
+18,VR,VR2-CX9,72,732,10,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,7
+18,VR,VR2-E1S,72,724,10,E1.S Gen6 NVMe drive,Supplier B - storage,7
+18,VR,VR2-E1SB,18,183,10,E1.S boot drive,Supplier B - storage,7
+18,VR,VR2-FRAME,1,11,11,48U MGX rack frame,Supplier G - chassis and rack frames,7
+18,VR,VR2-HPM,36,358,9,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),7
+18,VR,VR2-MANI,2,18,9,Liquid cooling manifold,Supplier D - CDU and manifolds,7
+18,VR,VR2-NVSW,9,92,10,NVLink 6 switch tray,Supplier A - networking modules,7
+18,VR,VR2-PSHELF,4,41,10,Power shelf 110 kW,Supplier E - power shelves and PSUs,7
+18,VR,VR2-PSU,24,160,6,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,7
+19,VR,SH-SN2201,2,137,68,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,5
+19,VR,VR2-BF4,18,177,9,BlueField-4 B4240V DPU,Supplier A - networking modules,5
+19,VR,VR2-BUS,1,10,10,Busbar 5000 A,Supplier F - busbars,5
+19,VR,VR2-CART,4,40,10,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),5
+19,VR,VR2-CDU,1,11,11,Coolant distribution unit,Supplier D - CDU and manifolds,5
+19,VR,VR2-CHAS,18,177,9,Compute tray chassis,Supplier G - chassis and rack frames,5
+19,VR,VR2-CPL,18,16,0,Cold plate set rev A (per tray),Supplier C - cold plates,5
+19,VR,VR2-CX9,72,708,9,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,5
+19,VR,VR2-E1S,72,700,9,E1.S Gen6 NVMe drive,Supplier B - storage,5
+19,VR,VR2-E1SB,18,177,9,E1.S boot drive,Supplier B - storage,5
+19,VR,VR2-FRAME,1,10,10,48U MGX rack frame,Supplier G - chassis and rack frames,5
+19,VR,VR2-HPM,36,347,9,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),5
+19,VR,VR2-MANI,2,8,4,Liquid cooling manifold,Supplier D - CDU and manifolds,5
+19,VR,VR2-NVSW,9,47,5,NVLink 6 switch tray,Supplier A - networking modules,5
+19,VR,VR2-PSHELF,4,40,10,Power shelf 110 kW,Supplier E - power shelves and PSUs,5
+19,VR,VR2-PSU,24,236,9,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,5
+20,VR,SH-SN2201,2,101,50,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,12
+20,VR,VR2-BF4,18,297,16,BlueField-4 B4240V DPU,Supplier A - networking modules,12
+20,VR,VR2-BUS,1,17,17,Busbar 5000 A,Supplier F - busbars,12
+20,VR,VR2-CART,4,65,16,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),12
+20,VR,VR2-CDU,1,16,16,Coolant distribution unit,Supplier D - CDU and manifolds,12
+20,VR,VR2-CHAS,18,297,16,Compute tray chassis,Supplier G - chassis and rack frames,12
+20,VR,VR2-CPL-B,18,121,6,Cold plate set rev B (ECO replacement),Supplier C - cold plates,12
+20,VR,VR2-CX9,72,1188,16,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,12
+20,VR,VR2-E1S,72,1180,16,E1.S Gen6 NVMe drive,Supplier B - storage,12
+20,VR,VR2-E1SB,18,297,16,E1.S boot drive,Supplier B - storage,12
+20,VR,VR2-FRAME,1,17,17,48U MGX rack frame,Supplier G - chassis and rack frames,12
+20,VR,VR2-HPM,36,584,16,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),12
+20,VR,VR2-MANI,2,8,4,Liquid cooling manifold,Supplier D - CDU and manifolds,12
+20,VR,VR2-NVSW,9,107,11,NVLink 6 switch tray,Supplier A - networking modules,12
+20,VR,VR2-PSHELF,4,66,16,Power shelf 110 kW,Supplier E - power shelves and PSUs,12
+20,VR,VR2-PSU,24,396,16,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,12
+21,VR,SH-SN2201,2,166,83,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,14
+21,VR,VR2-BF4,18,390,21,BlueField-4 B4240V DPU,Supplier A - networking modules,14
+21,VR,VR2-BUS,1,13,13,Busbar 5000 A,Supplier F - busbars,14
+21,VR,VR2-CART,4,85,21,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),14
+21,VR,VR2-CDU,1,12,12,Coolant distribution unit,Supplier D - CDU and manifolds,14
+21,VR,VR2-CHAS,18,390,21,Compute tray chassis,Supplier G - chassis and rack frames,14
+21,VR,VR2-CPL-B,18,210,11,Cold plate set rev B (ECO replacement),Supplier C - cold plates,14
+21,VR,VR2-CX9,72,900,12,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,14
+21,VR,VR2-E1S,72,1552,21,E1.S Gen6 NVMe drive,Supplier B - storage,14
+21,VR,VR2-E1SB,18,390,21,E1.S boot drive,Supplier B - storage,14
+21,VR,VR2-FRAME,1,13,13,48U MGX rack frame,Supplier G - chassis and rack frames,14
+21,VR,VR2-HPM,36,766,21,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),14
+21,VR,VR2-MANI,2,16,8,Liquid cooling manifold,Supplier D - CDU and manifolds,14
+21,VR,VR2-NVSW,9,71,7,NVLink 6 switch tray,Supplier A - networking modules,14
+21,VR,VR2-PSHELF,4,87,21,Power shelf 110 kW,Supplier E - power shelves and PSUs,14
+21,VR,VR2-PSU,24,520,21,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,14
+22,VR,SH-SN2201,2,162,81,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,13
+22,VR,VR2-BF4,18,390,21,BlueField-4 B4240V DPU,Supplier A - networking modules,13
+22,VR,VR2-BUS,1,6,6,Busbar 5000 A,Supplier F - busbars,13
+22,VR,VR2-CART,4,85,21,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),13
+22,VR,VR2-CDU,1,12,12,Coolant distribution unit,Supplier D - CDU and manifolds,13
+22,VR,VR2-CHAS,18,390,21,Compute tray chassis,Supplier G - chassis and rack frames,13
+22,VR,VR2-CPL-B,18,225,12,Cold plate set rev B (ECO replacement),Supplier C - cold plates,13
+22,VR,VR2-CX9,72,900,12,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,13
+22,VR,VR2-E1S,72,1552,21,E1.S Gen6 NVMe drive,Supplier B - storage,13
+22,VR,VR2-E1SB,18,390,21,E1.S boot drive,Supplier B - storage,13
+22,VR,VR2-FRAME,1,13,13,48U MGX rack frame,Supplier G - chassis and rack frames,13
+22,VR,VR2-HPM,36,770,21,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),13
+22,VR,VR2-MANI,2,34,17,Liquid cooling manifold,Supplier D - CDU and manifolds,13
+22,VR,VR2-NVSW,9,195,21,NVLink 6 switch tray,Supplier A - networking modules,13
+22,VR,VR2-PSHELF,4,92,23,Power shelf 110 kW,Supplier E - power shelves and PSUs,13
+22,VR,VR2-PSU,24,520,21,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,13
+23,VR,SH-SN2201,2,108,54,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,14
+23,VR,VR2-BF4,18,468,26,BlueField-4 B4240V DPU,Supplier A - networking modules,14
+23,VR,VR2-BUS,1,12,12,Busbar 5000 A,Supplier F - busbars,14
+23,VR,VR2-CART,4,101,25,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),14
+23,VR,VR2-CDU,1,23,23,Coolant distribution unit,Supplier D - CDU and manifolds,14
+23,VR,VR2-CHAS,18,468,26,Compute tray chassis,Supplier G - chassis and rack frames,14
+23,VR,VR2-CPL-B,18,298,16,Cold plate set rev B (ECO replacement),Supplier C - cold plates,14
+23,VR,VR2-CX9,72,1872,26,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,14
+23,VR,VR2-E1S,72,1864,25,E1.S Gen6 NVMe drive,Supplier B - storage,14
+23,VR,VR2-E1SB,18,510,28,E1.S boot drive,Supplier B - storage,14
+23,VR,VR2-FRAME,1,17,17,48U MGX rack frame,Supplier G - chassis and rack frames,14
+23,VR,VR2-HPM,36,922,25,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),14
+23,VR,VR2-MANI,2,35,17,Liquid cooling manifold,Supplier D - CDU and manifolds,14
+23,VR,VR2-NVSW,9,141,15,NVLink 6 switch tray,Supplier A - networking modules,14
+23,VR,VR2-PSHELF,4,109,27,Power shelf 110 kW,Supplier E - power shelves and PSUs,14
+23,VR,VR2-PSU,24,376,15,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,14
+24,VR,SH-SN2201,2,99,49,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,15
+24,VR,VR2-BF4,18,252,14,BlueField-4 B4240V DPU,Supplier A - networking modules,15
+24,VR,VR2-BUS,1,18,18,Busbar 5000 A,Supplier F - busbars,15
+24,VR,VR2-CART,4,94,23,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),15
+24,VR,VR2-CDU,1,11,11,Coolant distribution unit,Supplier D - CDU and manifolds,15
+24,VR,VR2-CHAS,18,456,25,Compute tray chassis,Supplier G - chassis and rack frames,15
+24,VR,VR2-CPL-B,18,82,4,Cold plate set rev B (ECO replacement),Supplier C - cold plates,15
+24,VR,VR2-CX9,72,1740,24,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,15
+24,VR,VR2-E1S,72,1732,24,E1.S Gen6 NVMe drive,Supplier B - storage,15
+24,VR,VR2-E1SB,18,435,24,E1.S boot drive,Supplier B - storage,15
+24,VR,VR2-FRAME,1,25,25,48U MGX rack frame,Supplier G - chassis and rack frames,15
+24,VR,VR2-HPM,36,854,23,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),15
+24,VR,VR2-MANI,2,11,5,Liquid cooling manifold,Supplier D - CDU and manifolds,15
+24,VR,VR2-NVSW,9,125,13,NVLink 6 switch tray,Supplier A - networking modules,15
+24,VR,VR2-PSHELF,4,61,15,Power shelf 110 kW,Supplier E - power shelves and PSUs,15
+24,VR,VR2-PSU,24,88,3,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,15
+25,VR,SH-SN2201,2,117,58,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,25
+25,VR,VR2-BF4,18,606,33,BlueField-4 B4240V DPU,Supplier A - networking modules,25
+25,VR,VR2-BUS,1,23,23,Busbar 5000 A,Supplier F - busbars,25
+25,VR,VR2-CART,4,132,33,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),25
+25,VR,VR2-CDU,1,19,19,Coolant distribution unit,Supplier D - CDU and manifolds,25
+25,VR,VR2-CHAS,18,627,34,Compute tray chassis,Supplier G - chassis and rack frames,25
+25,VR,VR2-CPL-B,18,390,21,Cold plate set rev B (ECO replacement),Supplier C - cold plates,25
+25,VR,VR2-CX9,72,2424,33,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,25
+25,VR,VR2-E1S,72,2416,33,E1.S Gen6 NVMe drive,Supplier B - storage,25
+25,VR,VR2-E1SB,18,381,21,E1.S boot drive,Supplier B - storage,25
+25,VR,VR2-FRAME,1,34,34,48U MGX rack frame,Supplier G - chassis and rack frames,25
+25,VR,VR2-HPM,36,1192,33,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),25
+25,VR,VR2-MANI,2,5,2,Liquid cooling manifold,Supplier D - CDU and manifolds,25
+25,VR,VR2-NVSW,9,303,33,NVLink 6 switch tray,Supplier A - networking modules,25
+25,VR,VR2-PSHELF,4,94,23,Power shelf 110 kW,Supplier E - power shelves and PSUs,25
+25,VR,VR2-PSU,24,316,13,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,25
+26,VR,SH-SN2201,2,215,107,SN2201 OOB management switch (MSN2201-CSMRC),Supplier A - networking modules,34
+26,VR,VR2-BF4,18,570,31,BlueField-4 B4240V DPU,Supplier A - networking modules,34
+26,VR,VR2-BUS,1,49,49,Busbar 5000 A,Supplier F - busbars,34
+26,VR,VR2-CART,4,188,47,NVLink 6 cable cartridge,NVIDIA (supplier of NVIDIA-supplied material),34
+26,VR,VR2-CDU,1,33,33,Coolant distribution unit,Supplier D - CDU and manifolds,34
+26,VR,VR2-CHAS,18,882,49,Compute tray chassis,Supplier G - chassis and rack frames,34
+26,VR,VR2-CPL-B,18,575,31,Cold plate set rev B (ECO replacement),Supplier C - cold plates,34
+26,VR,VR2-CX9,72,3444,47,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules,34
+26,VR,VR2-E1S,72,3520,48,E1.S Gen6 NVMe drive,Supplier B - storage,34
+26,VR,VR2-E1SB,18,345,19,E1.S boot drive,Supplier B - storage,34
+26,VR,VR2-FRAME,1,48,48,48U MGX rack frame,Supplier G - chassis and rack frames,34
+26,VR,VR2-HPM,36,1694,47,VR host processor board (1 Vera + 2 Rubin),NVIDIA (supplier of NVIDIA-supplied material),34
+26,VR,VR2-MANI,2,45,22,Liquid cooling manifold,Supplier D - CDU and manifolds,34
+26,VR,VR2-NVSW,9,431,47,NVLink 6 switch tray,Supplier A - networking modules,34
+26,VR,VR2-PSHELF,4,192,48,Power shelf 110 kW,Supplier E - power shelves and PSUs,34
+26,VR,VR2-PSU,24,1176,49,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs,34

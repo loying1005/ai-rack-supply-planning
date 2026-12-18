@@ -111,4 +111,4 @@ See `config/parameters.yaml`. Each parameter is typed **fact / evidence_range / 
 | Full costing | Most unit costs unknown | $ only where evidence exists |
 | Dual sourcing | No data | Every part single-source -> shortage risk is **overstated** |
 
-**Note on low / mid / high:** they are parameter *values*, not optimistic / pessimistic cases (a low yield is pessimistic, a low lead time is optimistic). Sensitivity is analysed one parameter at a time.
+**Note on low / mid / high:** they are parameter *values*, not optimistic / pessimistic cases (a low yield is pessimistic, a low lead time is optimistic). Sensitivity is analysed one parameter at a time (30 seeds per setting, common random numbers); see [`sensitivity_analysis.md`](sensitivity_analysis.md) for which parameters change the results and which stay within noise.

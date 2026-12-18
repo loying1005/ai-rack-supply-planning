@@ -1,0 +1,33 @@
+part_id,description,product_scope,qty_on_hand,need_next_13w,safety_stock,eo_class,eo_units,eo_value_usd,weeks_since_last_receipt,weeks_of_cover
+VR2-CPL,Cold plate set rev A (per tray),VR,157,0,0,obsolete (ECO),157,,4,
+GB3-CX8,ConnectX-8 mezzanine board,GB300,2616,9360,1440,ok,0,,0,3.6
+GB3-BF3,BlueField-3 B3240 DPU,GB300,1857,4680,720,ok,0,,0,5.2
+GB3-M2,M.2 NVMe boot drive,GB300,744,4680,720,ok,0,,0,2.1
+GB3-E1S,E1.S NVMe drive,GB300,4344,18720,2880,ok,0,,0,3.0
+GB3-CPL,Cold plate set (per tray),GB300,869,4680,720,ok,0,,0,2.4
+GB3-CHAS,Compute tray chassis,GB300,447,4680,720,ok,0,,1,1.2
+GB3-NVSW,NVLink 5 switch tray,GB300,543,2340,360,ok,0,,0,3.0
+GB3-PSHELF,Power shelf 33 kW,GB300,331,2080,320,ok,0,,0,2.1
+GB3-PSU,PSU 5.5 kW,GB300,1200,12480,1920,ok,0,,0,1.3
+SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,149,752,116,ok,0,,0,2.6
+GB3-CART,NVLink cable cartridge,GB300,166,1040,160,ok,0,,0,2.1
+GB3-CDU,Coolant distribution unit,GB300,68,260,40,ok,0,,0,3.4
+GB3-MANI,Liquid cooling manifold,GB300,105,520,80,ok,0,,0,2.6
+GB3-BUS,Busbar 1400 A,GB300,42,260,40,ok,0,,0,2.1
+GB3-FRAME,48U MGX rack frame,GB300,42,260,40,ok,0,,0,2.1
+VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,1154,4176,642,ok,0,0,0,3.6
+VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,2364,8352,1285,ok,0,,0,3.7
+VR2-BF4,BlueField-4 B4240V DPU,VR,300,2088,321,ok,0,,1,1.9
+VR2-E1SB,E1.S boot drive,VR,75,2088,321,ok,0,,2,0.5
+VR2-E1S,E1.S Gen6 NVMe drive,VR,2440,8352,1285,ok,0,,0,3.8
+VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,305,2088,321,ok,0,,0,1.9
+VR2-CHAS,Compute tray chassis,VR,612,2088,321,ok,0,,0,3.8
+VR2-NVSW,NVLink 6 switch tray,VR,296,1044,161,ok,0,,0,3.7
+VR2-PSHELF,Power shelf 110 kW,VR,132,464,71,ok,0,,0,3.7
+VR2-PSU,PSU 18.3 kW rev A,VR,816,2784,428,ok,0,,0,3.8
+VR2-CART,NVLink 6 cable cartridge,VR,128,464,71,ok,0,,0,3.6
+VR2-CDU,Coolant distribution unit,VR,18,116,18,ok,0,,0,2.0
+VR2-MANI,Liquid cooling manifold,VR,15,232,36,ok,0,,0,0.8
+VR2-BUS,Busbar 5000 A,VR,34,116,18,ok,0,,0,3.8
+GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,1492,9360,1440,ok,0,0,0,2.1
+VR2-FRAME,48U MGX rack frame,VR,33,116,18,ok,0,,0,3.7

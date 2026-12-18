@@ -65,6 +65,7 @@ class Sim:
     parts: dict = field(default_factory=dict)
     qty_per_rack: dict = field(default_factory=dict)   # (product, part) -> qty
     bom_rows: list = field(default_factory=list)
+    lead_time_level: str | None = None   # low|mid|high for evidence-range lead times; None = same as scenario
 
 
 # ---------------------------------------------------------------- master data
@@ -99,7 +100,7 @@ def load_master(sim: Sim):
     cfg, sc = sim.cfg, sim.scenario
     bom = pd.read_csv(ROOT / "config" / "parts.csv")
     default_lt = pick(cfg["supply"]["no_evidence_lead_time_weeks"]["values"], sc)
-    lt_col = {"low": "lead_time_low", "mid": "lead_time_mid", "high": "lead_time_high"}[sc]
+    lt_col = {"low": "lead_time_low", "mid": "lead_time_mid", "high": "lead_time_high"}[sim.lead_time_level or sc]
 
     for r in bom.itertuples(index=False):
         if r.part_id in sim.parts:
@@ -204,9 +205,9 @@ def build_forecasts(sim: Sim, first_week, last_week):
 
 
 # ---------------------------------------------------------------- simulation
-def run(cfg, scenario):
+def run(cfg, scenario, lead_time_level=None):
     rng = np.random.default_rng(cfg["random_seed"])
-    sim = Sim(cfg=cfg, scenario=scenario, rng=rng)
+    sim = Sim(cfg=cfg, scenario=scenario, rng=rng, lead_time_level=lead_time_level)
     load_master(sim)
     sc = scenario
 
