@@ -1,4 +1,4 @@
--- FII-style AI rack material planning: PostgreSQL schema
+-- AI rack material planning: PostgreSQL schema
 -- All data is SIMULATED. See docs/assumptions.md for what is evidence and what is scenario.
 
 DROP SCHEMA IF EXISTS scm CASCADE;

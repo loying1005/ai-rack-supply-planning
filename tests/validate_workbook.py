@@ -190,7 +190,7 @@ def ctb_checks(xlsx, soffice, S, combos):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--dsn", default=os.environ.get("PG_DSN", "host=/tmp user=postgres dbname=fii_scm"))
+    ap.add_argument("--dsn", default=os.environ.get("PG_DSN", "host=/tmp user=postgres dbname=rack_scm"))
     ap.add_argument("--soffice", default=os.environ.get("SOFFICE", "soffice"))
     ap.add_argument("--xlsx", default=str(ROOT / "excel" / "AI_Rack_Material_Planning.xlsx"))
     a = ap.parse_args()

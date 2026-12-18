@@ -922,7 +922,7 @@ def build_cover(ws, wb, D, eo_asof):
     ws[f"A{r}"] = "Data sources"
     ws[f"A{r}"].font = SECTION_FONT
     src_lines = [
-        "PostgreSQL database fii_scm (schema scm), built by src/generate_data.py --scenario mid + src/etl_load.py.",
+        "PostgreSQL database rack_scm (schema scm), built by src/generate_data.py --scenario mid + src/etl_load.py.",
         "src/export_for_excel.py runs sql/queries/01-08 and a few base tables → excel/data/*.csv → Data_ sheets.",
         "Q2 (shortage) is run once per as-of week 1-26; Q1's 'avail' step is exported per part for the top-5 table.",
         "Assumptions, sources and limitations: docs/assumptions.md. Key limits: no MOQ (E&O understated), "

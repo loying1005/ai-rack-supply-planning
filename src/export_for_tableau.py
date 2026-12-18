@@ -42,7 +42,7 @@ PARTS_SQL = """SELECT p.part_id, p.description, p.product_scope, p.supply_type, 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--dsn", default=os.environ.get("PG_DSN", "host=/tmp user=postgres dbname=fii_scm"))
+    ap.add_argument("--dsn", default=os.environ.get("PG_DSN", "host=/tmp user=postgres dbname=rack_scm"))
     ap.add_argument("--out", default=str(ROOT / "tableau" / "data"))
     a = ap.parse_args()
     out = Path(a.out)

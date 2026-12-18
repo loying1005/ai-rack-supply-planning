@@ -25,7 +25,7 @@ demand:
   vr_trend:
     ref: [J3, C1, C2]
     type: fact + scenario
-    note: "Direction is evidence (Q3 validation, Q4 volume ramp). Shape below is scenario."
+    note: "Direction is evidence (Q3 first production shipments, Q4 volume ramp). Shape below is scenario."
     pilot_start_week: 7            # scenario: small pilot builds start mid-Q3
     pilot_racks_per_week: 1        # scenario
     ramp_start_week: 14            # fact-aligned: Q4 starts at week 14
@@ -113,7 +113,7 @@ eco:
     # cut-in planning: announced, old rev used until the new rev's lead time has passed
     - old_part: VR2-CPL
       new_part: VR2-CPL-B
-      announce_week: 3          # during Q3 validation (C1)
+      announce_week: 3          # during Q3 initial builds (C1)
     - old_part: VR2-PSU
       new_part: VR2-PSU-B
       announce_week: 6

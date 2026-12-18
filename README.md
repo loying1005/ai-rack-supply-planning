@@ -6,6 +6,10 @@
 
 ---
 
+## The scenario (fictional)
+
+**Ridgeline Compute Systems** is a fictional U.S. contract manufacturer that assembles and tests liquid-cooled NVIDIA NVL72 racks for hyperscale and AI-lab customers. Its single plant runs a mature GB300 NVL72 line while a second line ramps Vera Rubin NVL72 in the second half of 2026. The company, plant, customers, suppliers and all operating data are invented; only the rack hardware and the industry timeline come from public sources.
+
 ## The business questions
 
 Every week the plant has to answer:
@@ -23,7 +27,7 @@ Every week the plant has to answer:
 
 ## Why this setup
 
-- **Two product lines in parallel.** Foxconn has said Vera Rubin finishes validation in Q3 2026 and ramps from Q4, while GB-series demand stays stable into 2027. The simulation covers 2026 Q3-Q4 (26 weeks) with a mature line (GB300) and a new-product ramp (VR).
+- **Two product lines in parallel.** NVIDIA has said Vera Rubin production shipments start in Q3 2026 and keep ramping into Q4, while GB300 NVL72 demand stays strong (Blackwell and Rubin revenue is expected through 2027). The simulation covers 2026 Q3-Q4 (26 weeks) with a mature line (GB300) and a new-product ramp (VR).
 - **Real rack structure.** 18 compute trays, 9 NVLink switch trays, 8 x 33 kW (GB300) vs 4 x 110 kW (VR) power shelves, per NVIDIA reference architectures. The only part shared across generations is the SN2201 management switch (same model number in both Lenovo product guides). All other shared-part assumptions were dropped for lack of evidence.
 - **Three supply types.** Purchased, NVIDIA-specified, and NVIDIA-supplied (allocated) material behave differently in the shortage analysis.
 
@@ -95,14 +99,14 @@ Every parameter in `config/parameters.yaml` is typed:
 
 ```bash
 pip install pandas numpy pyyaml psycopg2-binary
-createdb fii_scm
+createdb rack_scm
 python src/generate_data.py --scenario mid        # -> data/raw/
-python src/etl_load.py --dsn "dbname=fii_scm"     # schema + clean load
-python tests/validate.py --dsn "dbname=fii_scm"   # 11 checks
-psql -d fii_scm -f sql/queries/01_ctb_weekly.sql
+python src/etl_load.py --dsn "dbname=rack_scm"     # schema + clean load
+python tests/validate.py --dsn "dbname=rack_scm"   # 11 checks
+psql -d rack_scm -f sql/queries/01_ctb_weekly.sql
 ```
 
-Both `etl_load.py` and `validate.py` also read the connection string from the `PG_DSN` environment variable when `--dsn` is not given (e.g. `export PG_DSN="host=localhost user=postgres password=... dbname=fii_scm"`); otherwise they default to `host=/tmp user=postgres dbname=fii_scm`.
+Both `etl_load.py` and `validate.py` also read the connection string from the `PG_DSN` environment variable when `--dsn` is not given (e.g. `export PG_DSN="host=localhost user=postgres password=... dbname=rack_scm"`); otherwise they default to `host=/tmp user=postgres dbname=rack_scm`.
 
 ## Excel planning workbook (week 2)
 

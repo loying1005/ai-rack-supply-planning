@@ -6,7 +6,7 @@ Data-quality rules (each fix is written to scm.etl_issue_log):
   purchase_order_raw.csv  mixed date formats (MM/DD/YYYY) -> parse both, store ISO DATE
   purchase_order_raw.csv  missing supplier_id             -> fill from part master (single-source parts)
 
-Usage:  python src/etl_load.py [--raw data/raw] [--dsn "host=/tmp user=postgres dbname=fii_scm"]
+Usage:  python src/etl_load.py [--raw data/raw] [--dsn "host=/tmp user=postgres dbname=rack_scm"]
 """
 from __future__ import annotations
 
@@ -84,7 +84,7 @@ def copy_df(cur, table, df):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--raw", default=str(ROOT / "data" / "raw"))
-    ap.add_argument("--dsn", default=os.environ.get("PG_DSN", "host=/tmp user=postgres dbname=fii_scm"))
+    ap.add_argument("--dsn", default=os.environ.get("PG_DSN", "host=/tmp user=postgres dbname=rack_scm"))
     a = ap.parse_args()
 
     tables, log = clean(Path(a.raw))
