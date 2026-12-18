@@ -1,0 +1,7 @@
+part_id,from_week,to_week,n_weeks,diff_units,likely_root_cause
+GB3-PSU,9,26,18,6,Physical loss/scrap not posted in ERP
+VR2-BUS,9,10,2,-1,Receipt posted late in ERP
+GB3-PSHELF,11,12,2,-156,Receipt posted late in ERP
+GB3-E1S,12,15,4,0,Booked to wrong storage location
+VR2-E1S,17,26,10,8,Physical loss/scrap not posted in ERP
+GB3-CHAS,21,22,2,-387,Receipt posted late in ERP

@@ -1,0 +1,487 @@
+param,param_label,param_type,evidence_ref,level,value_label,product,kpi,n_seeds,mean,p10,p90,base_mean,delta_vs_base,delta_se,beyond_noise,kpi_label,better_when,effect,swing,swing_rank
+base,Base case (all mid),base,,mid,all mid,GB300,otd_pct,30,74.361,62.755,81.553,74.361,0.0,0.0,False,On-time delivery %,higher,within noise,,
+base,Base case (all mid),base,,mid,all mid,VR,otd_pct,30,9.451,0.0,22.375,9.451,0.0,0.0,False,On-time delivery %,higher,within noise,,
+base,Base case (all mid),base,,mid,all mid,All,otd_pct,30,65.811,56.07,73.06,65.811,0.0,0.0,False,On-time delivery %,higher,within noise,,
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,GB300,otd_pct,30,73.861,65.049,80.854,74.361,-0.5,1.268,False,On-time delivery %,higher,within noise,0.481,12.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,VR,otd_pct,30,12.452,0.0,25.427,9.451,3.001,2.596,False,On-time delivery %,higher,within noise,4.238,8.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,All,otd_pct,30,64.569,55.822,70.57,65.811,-1.242,1.171,False,On-time delivery %,higher,within noise,1.728,11.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,GB300,otd_pct,30,74.343,68.604,81.909,74.361,-0.018,1.715,False,On-time delivery %,higher,within noise,0.481,12.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,VR,otd_pct,30,8.214,0.647,20.643,9.451,-1.237,1.907,False,On-time delivery %,higher,within noise,4.238,8.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,All,otd_pct,30,66.296,61.618,72.217,65.811,0.485,1.545,False,On-time delivery %,higher,within noise,1.728,11.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,GB300,otd_pct,30,72.324,59.843,80.991,74.361,-2.037,0.928,True,On-time delivery %,higher,worse,2.474,7.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,VR,otd_pct,30,8.574,0.0,23.189,9.451,-0.877,1.887,False,On-time delivery %,higher,within noise,2.255,10.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,All,otd_pct,30,67.104,55.884,76.598,65.811,1.293,0.909,False,On-time delivery %,higher,within noise,6.206,6.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,GB300,otd_pct,30,74.799,62.187,82.131,74.361,0.438,0.878,False,On-time delivery %,higher,within noise,2.474,7.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,VR,otd_pct,30,10.828,0.725,23.845,9.451,1.378,1.721,False,On-time delivery %,higher,within noise,2.255,10.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,All,otd_pct,30,60.897,49.871,69.089,65.811,-4.914,0.892,True,On-time delivery %,higher,worse,6.206,6.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,GB300,otd_pct,30,75.161,66.423,82.762,74.361,0.8,1.421,False,On-time delivery %,higher,within noise,5.323,6.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,VR,otd_pct,30,12.238,0.0,28.817,9.451,2.787,2.818,False,On-time delivery %,higher,within noise,1.427,11.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,All,otd_pct,30,66.883,58.71,75.131,65.811,1.072,1.418,False,On-time delivery %,higher,within noise,4.855,7.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,GB300,otd_pct,30,69.838,57.161,82.497,74.361,-4.523,2.213,True,On-time delivery %,higher,worse,5.323,6.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,VR,otd_pct,30,10.81,0.0,22.914,9.451,1.36,2.534,False,On-time delivery %,higher,within noise,1.427,11.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,All,otd_pct,30,62.028,49.787,72.417,65.811,-3.783,2.032,False,On-time delivery %,higher,within noise,4.855,7.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,GB300,otd_pct,30,56.052,47.424,62.805,74.361,-18.309,1.396,True,On-time delivery %,higher,worse,32.226,2.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,VR,otd_pct,30,5.367,0.0,13.166,9.451,-4.083,1.82,True,On-time delivery %,higher,worse,15.579,3.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,All,otd_pct,30,49.365,40.447,56.152,65.811,-16.446,1.279,True,On-time delivery %,higher,worse,29.977,2.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,GB300,otd_pct,30,88.278,81.986,93.734,74.361,13.917,1.372,True,On-time delivery %,higher,better,32.226,2.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,VR,otd_pct,30,20.946,4.884,47.279,9.451,11.495,3.68,True,On-time delivery %,higher,better,15.579,3.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,All,otd_pct,30,79.342,73.372,85.502,65.811,13.531,1.335,True,On-time delivery %,higher,better,29.977,2.0
+capacity,Line capacity multiplier,scenario,L3,low,99,GB300,otd_pct,30,74.972,66.032,81.477,74.361,0.611,0.311,False,On-time delivery %,higher,within noise,1.565,9.0
+capacity,Line capacity multiplier,scenario,L3,low,99,VR,otd_pct,30,14.093,1.285,30.502,9.451,4.642,1.27,True,On-time delivery %,higher,better,6.375,5.0
+capacity,Line capacity multiplier,scenario,L3,low,99,All,otd_pct,30,66.96,60.392,73.07,65.811,1.149,0.347,True,On-time delivery %,higher,better,2.223,8.0
+capacity,Line capacity multiplier,scenario,L3,high,1,GB300,otd_pct,30,73.408,61.593,81.612,74.361,-0.953,0.431,True,On-time delivery %,higher,worse,1.565,9.0
+capacity,Line capacity multiplier,scenario,L3,high,1,VR,otd_pct,30,7.718,0.0,21.976,9.451,-1.733,1.004,False,On-time delivery %,higher,within noise,6.375,5.0
+capacity,Line capacity multiplier,scenario,L3,high,1,All,otd_pct,30,64.737,54.272,72.806,65.811,-1.074,0.379,True,On-time delivery %,higher,worse,2.223,8.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,GB300,otd_pct,30,82.221,69.45,89.593,74.361,7.86,1.453,True,On-time delivery %,higher,better,22.498,3.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,VR,otd_pct,30,13.474,1.188,27.841,9.451,4.023,2.469,False,On-time delivery %,higher,within noise,6.293,6.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,All,otd_pct,30,73.098,62.569,80.64,65.811,7.287,1.346,True,On-time delivery %,higher,better,20.333,4.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,GB300,otd_pct,30,59.723,51.556,66.53,74.361,-14.638,1.289,True,On-time delivery %,higher,worse,22.498,3.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,VR,otd_pct,30,7.181,0.0,19.206,9.451,-2.27,2.177,False,On-time delivery %,higher,within noise,6.293,6.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,All,otd_pct,30,52.765,46.685,57.677,65.811,-13.046,1.135,True,On-time delivery %,higher,worse,20.333,4.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,GB300,otd_pct,30,69.533,56.497,82.424,74.361,-4.828,1.699,True,On-time delivery %,higher,worse,9.049,5.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,VR,otd_pct,30,8.035,0.0,19.226,9.451,-1.416,2.104,False,On-time delivery %,higher,within noise,2.411,9.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,All,otd_pct,30,61.373,49.497,71.682,65.811,-4.438,1.61,True,On-time delivery %,higher,worse,8.173,5.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,GB300,otd_pct,30,78.582,73.285,83.457,74.361,4.221,1.272,True,On-time delivery %,higher,better,9.049,5.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,VR,otd_pct,30,10.446,1.279,24.709,9.451,0.995,2.174,False,On-time delivery %,higher,within noise,2.411,9.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,All,otd_pct,30,69.546,64.201,75.643,65.811,3.735,1.173,True,On-time delivery %,higher,better,8.173,5.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,GB300,otd_pct,30,60.59,46.462,72.282,74.361,-13.771,2.085,True,On-time delivery %,higher,worse,21.938,4.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,VR,otd_pct,30,1.983,0.0,4.548,9.451,-7.468,1.794,True,On-time delivery %,higher,worse,28.75,1.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,All,otd_pct,30,52.874,41.032,62.745,65.811,-12.937,1.932,True,On-time delivery %,higher,worse,22.783,3.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,GB300,otd_pct,30,82.527,79.983,85.1,74.361,8.166,1.264,True,On-time delivery %,higher,better,21.938,4.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,VR,otd_pct,30,30.733,14.929,50.152,9.451,21.282,2.799,True,On-time delivery %,higher,better,28.75,1.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,All,otd_pct,30,75.657,71.896,78.794,65.811,9.846,1.151,True,On-time delivery %,higher,better,22.783,3.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,GB300,otd_pct,30,74.42,65.217,81.789,74.361,0.059,0.185,False,On-time delivery %,higher,within noise,0.059,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,VR,otd_pct,30,10.237,0.0,23.978,9.451,0.786,0.517,False,On-time delivery %,higher,within noise,0.786,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,All,otd_pct,30,65.969,59.067,72.909,65.811,0.158,0.199,False,On-time delivery %,higher,within noise,0.158,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,GB300,otd_pct,30,74.361,62.755,81.553,74.361,0.0,0.0,False,On-time delivery %,higher,within noise,0.059,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,VR,otd_pct,30,9.451,0.0,22.375,9.451,0.0,0.0,False,On-time delivery %,higher,within noise,0.786,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,All,otd_pct,30,65.811,56.07,73.06,65.811,0.0,0.0,False,On-time delivery %,higher,within noise,0.158,13.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,GB300,otd_pct,30,74.207,67.38,80.565,74.361,-0.154,0.916,False,On-time delivery %,higher,within noise,1.385,10.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,VR,otd_pct,30,12.012,0.0,27.201,9.451,2.561,2.702,False,On-time delivery %,higher,within noise,6.405,4.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,All,otd_pct,30,66.017,59.947,73.819,65.811,0.206,0.92,False,On-time delivery %,higher,within noise,2.079,9.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,GB300,otd_pct,30,72.822,63.304,82.559,74.361,-1.539,1.179,False,On-time delivery %,higher,within noise,1.385,10.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,VR,otd_pct,30,5.607,0.0,16.529,9.451,-3.844,1.676,True,On-time delivery %,higher,worse,6.405,4.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,All,otd_pct,30,63.938,56.363,71.55,65.811,-1.873,1.111,False,On-time delivery %,higher,within noise,2.079,9.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,GB300,otd_pct,30,75.855,66.589,82.102,74.361,1.495,1.34,False,On-time delivery %,higher,within noise,1.924,8.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,VR,otd_pct,30,11.979,2.22,27.335,9.451,2.529,2.442,False,On-time delivery %,higher,within noise,1.4,12.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,All,otd_pct,30,67.382,58.838,72.181,65.811,1.571,1.269,False,On-time delivery %,higher,within noise,1.803,10.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,GB300,otd_pct,30,73.931,61.785,82.09,74.361,-0.43,1.204,False,On-time delivery %,higher,within noise,1.924,8.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,VR,otd_pct,30,10.579,0.0,25.165,9.451,1.129,2.217,False,On-time delivery %,higher,within noise,1.4,12.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,All,otd_pct,30,65.579,53.421,72.537,65.811,-0.232,1.135,False,On-time delivery %,higher,within noise,1.803,10.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,GB300,otd_pct,30,33.334,19.344,49.231,74.361,-41.027,1.951,True,On-time delivery %,higher,worse,50.163,1.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,VR,otd_pct,30,2.999,0.0,9.56,9.451,-6.451,1.753,True,On-time delivery %,higher,worse,25.791,2.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,All,otd_pct,30,29.296,17.087,43.288,65.811,-36.515,1.76,True,On-time delivery %,higher,worse,47.006,1.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,GB300,otd_pct,30,83.497,80.675,87.086,74.361,9.136,1.173,True,On-time delivery %,higher,better,50.163,1.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,VR,otd_pct,30,28.79,7.464,50.057,9.451,19.339,2.705,True,On-time delivery %,higher,better,25.791,2.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,All,otd_pct,30,76.303,72.261,79.485,65.811,10.492,1.132,True,On-time delivery %,higher,better,47.006,1.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,GB300,otd_pct,30,73.737,64.809,80.872,74.361,-0.624,0.615,False,On-time delivery %,higher,within noise,0.98,11.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,VR,otd_pct,30,13.539,1.071,31.935,9.451,4.089,2.233,False,On-time delivery %,higher,within noise,5.323,7.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,All,otd_pct,30,65.781,59.899,72.147,65.811,-0.03,0.698,False,On-time delivery %,higher,within noise,0.168,12.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,GB300,otd_pct,30,74.716,63.897,81.927,74.361,0.355,0.413,False,On-time delivery %,higher,within noise,0.98,11.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,VR,otd_pct,30,8.217,0.0,21.281,9.451,-1.234,0.914,False,On-time delivery %,higher,within noise,5.323,7.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,All,otd_pct,30,65.949,57.891,72.682,65.811,0.138,0.393,False,On-time delivery %,higher,within noise,0.168,12.0
+base,Base case (all mid),base,,mid,all mid,GB300,ctb_attainment_pct,30,92.671,85.625,98.156,92.671,0.0,0.0,False,CTB attainment %,higher,within noise,,
+base,Base case (all mid),base,,mid,all mid,VR,ctb_attainment_pct,30,52.702,39.576,65.923,52.702,0.0,0.0,False,CTB attainment %,higher,within noise,,
+base,Base case (all mid),base,,mid,all mid,All,ctb_attainment_pct,30,83.988,76.946,89.463,83.988,0.0,0.0,False,CTB attainment %,higher,within noise,,
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,GB300,ctb_attainment_pct,30,91.832,85.016,97.259,92.671,-0.839,0.792,False,CTB attainment %,higher,within noise,0.381,10.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,VR,ctb_attainment_pct,30,54.249,43.18,64.675,52.702,1.547,2.356,False,CTB attainment %,higher,within noise,3.838,8.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,All,ctb_attainment_pct,30,82.396,75.343,88.077,83.988,-1.593,1.001,False,CTB attainment %,higher,within noise,1.235,10.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,GB300,ctb_attainment_pct,30,92.213,87.493,97.923,92.671,-0.458,1.135,False,CTB attainment %,higher,within noise,0.381,10.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,VR,ctb_attainment_pct,30,50.411,37.673,58.664,52.702,-2.29,1.973,False,CTB attainment %,higher,within noise,3.838,8.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,All,ctb_attainment_pct,30,83.631,75.419,89.371,83.988,-0.358,1.04,False,CTB attainment %,higher,within noise,1.235,10.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,GB300,ctb_attainment_pct,30,92.263,85.294,97.461,92.671,-0.407,0.434,False,CTB attainment %,higher,within noise,0.183,12.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,VR,ctb_attainment_pct,30,53.501,39.805,70.249,52.702,0.799,2.18,False,CTB attainment %,higher,within noise,0.916,10.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,All,ctb_attainment_pct,30,86.504,80.365,92.932,83.988,2.516,0.707,True,CTB attainment %,higher,better,6.615,3.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,GB300,ctb_attainment_pct,30,92.08,84.752,97.647,92.671,-0.59,0.529,False,CTB attainment %,higher,within noise,0.183,12.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,VR,ctb_attainment_pct,30,54.417,44.458,67.869,52.702,1.715,1.597,False,CTB attainment %,higher,within noise,0.916,10.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,All,ctb_attainment_pct,30,79.89,72.721,86.288,83.988,-4.099,0.65,True,CTB attainment %,higher,worse,6.615,3.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,GB300,ctb_attainment_pct,30,93.285,86.868,98.247,92.671,0.615,1.04,False,CTB attainment %,higher,within noise,4.237,5.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,VR,ctb_attainment_pct,30,56.944,42.563,70.535,52.702,4.242,2.649,False,CTB attainment %,higher,within noise,6.57,5.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,All,ctb_attainment_pct,30,85.725,80.863,92.165,83.988,1.736,1.165,False,CTB attainment %,higher,within noise,5.769,4.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,GB300,ctb_attainment_pct,30,89.049,77.976,98.447,92.671,-3.622,1.53,True,CTB attainment %,higher,worse,4.237,5.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,VR,ctb_attainment_pct,30,50.374,34.969,67.285,52.702,-2.328,2.542,False,CTB attainment %,higher,within noise,6.57,5.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,All,ctb_attainment_pct,30,79.956,71.305,88.381,83.988,-4.033,1.313,True,CTB attainment %,higher,worse,5.769,4.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,GB300,ctb_attainment_pct,30,88.883,82.453,96.665,92.671,-3.787,1.022,True,CTB attainment %,higher,worse,6.522,3.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,VR,ctb_attainment_pct,30,52.879,42.533,63.922,52.702,0.177,2.049,False,CTB attainment %,higher,within noise,1.651,9.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,All,ctb_attainment_pct,30,81.019,74.31,85.905,83.988,-2.969,1.027,True,CTB attainment %,higher,worse,5.605,5.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,GB300,ctb_attainment_pct,30,95.406,91.025,98.524,92.671,2.735,0.866,True,CTB attainment %,higher,better,6.522,3.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,VR,ctb_attainment_pct,30,54.53,42.046,66.201,52.702,1.829,2.717,False,CTB attainment %,higher,within noise,1.651,9.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,All,ctb_attainment_pct,30,86.624,81.727,91.379,83.988,2.636,1.164,True,CTB attainment %,higher,better,5.605,5.0
+capacity,Line capacity multiplier,scenario,L3,low,99,GB300,ctb_attainment_pct,30,92.418,86.327,98.156,92.671,-0.253,0.202,False,CTB attainment %,higher,within noise,0.265,11.0
+capacity,Line capacity multiplier,scenario,L3,low,99,VR,ctb_attainment_pct,30,51.887,42.731,62.679,52.702,-0.815,0.994,False,CTB attainment %,higher,within noise,4.216,7.0
+capacity,Line capacity multiplier,scenario,L3,low,99,All,ctb_attainment_pct,30,84.052,77.228,89.205,83.988,0.064,0.254,False,CTB attainment %,higher,within noise,0.537,12.0
+capacity,Line capacity multiplier,scenario,L3,high,1,GB300,ctb_attainment_pct,30,92.683,86.091,98.16,92.671,0.012,0.275,False,CTB attainment %,higher,within noise,0.265,11.0
+capacity,Line capacity multiplier,scenario,L3,high,1,VR,ctb_attainment_pct,30,56.103,45.209,68.944,52.702,3.402,1.151,True,CTB attainment %,higher,better,4.216,7.0
+capacity,Line capacity multiplier,scenario,L3,high,1,All,ctb_attainment_pct,30,84.589,77.254,89.554,83.988,0.601,0.396,False,CTB attainment %,higher,within noise,0.537,12.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,GB300,ctb_attainment_pct,30,92.275,83.18,97.939,92.671,-0.395,0.95,False,CTB attainment %,higher,within noise,1.215,7.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,VR,ctb_attainment_pct,30,53.161,40.701,65.731,52.702,0.459,1.859,False,CTB attainment %,higher,within noise,0.406,11.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,All,ctb_attainment_pct,30,83.515,79.398,87.999,83.988,-0.474,0.993,False,CTB attainment %,higher,within noise,1.038,11.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,GB300,ctb_attainment_pct,30,93.49,87.51,98.09,92.671,0.82,0.883,False,CTB attainment %,higher,within noise,1.215,7.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,VR,ctb_attainment_pct,30,53.567,39.626,70.08,52.702,0.865,2.845,False,CTB attainment %,higher,within noise,0.406,11.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,All,ctb_attainment_pct,30,84.552,79.121,89.356,83.988,0.564,1.067,False,CTB attainment %,higher,within noise,1.038,11.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,GB300,ctb_attainment_pct,30,89.483,79.632,96.755,92.671,-3.188,1.151,True,CTB attainment %,higher,worse,5.252,4.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,VR,ctb_attainment_pct,30,52.361,38.751,66.733,52.702,-0.341,2.078,False,CTB attainment %,higher,within noise,0.015,13.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,All,ctb_attainment_pct,30,81.402,74.14,87.374,83.988,-2.587,1.247,True,CTB attainment %,higher,worse,3.793,7.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,GB300,ctb_attainment_pct,30,94.735,91.033,97.814,92.671,2.064,0.863,True,CTB attainment %,higher,better,5.252,4.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,VR,ctb_attainment_pct,30,52.377,42.338,68.021,52.702,-0.325,2.294,False,CTB attainment %,higher,within noise,0.015,13.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,All,ctb_attainment_pct,30,85.194,81.236,90.651,83.988,1.206,1.01,False,CTB attainment %,higher,within noise,3.793,7.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,GB300,ctb_attainment_pct,30,82.55,74.129,89.462,92.671,-10.12,1.299,True,CTB attainment %,higher,worse,16.368,2.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,VR,ctb_attainment_pct,30,39.971,31.501,50.33,52.702,-12.73,1.929,True,CTB attainment %,higher,worse,28.521,1.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,All,ctb_attainment_pct,30,72.532,67.042,77.51,83.988,-11.456,1.213,True,CTB attainment %,higher,worse,20.718,2.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,GB300,ctb_attainment_pct,30,98.918,96.516,100.0,92.671,6.248,0.779,True,CTB attainment %,higher,better,16.368,2.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,VR,ctb_attainment_pct,30,68.493,57.96,82.515,52.702,15.791,2.037,True,CTB attainment %,higher,better,28.521,1.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,All,ctb_attainment_pct,30,93.25,90.554,96.607,83.988,9.262,0.892,True,CTB attainment %,higher,better,20.718,2.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,GB300,ctb_attainment_pct,30,92.759,85.987,98.156,92.671,0.089,0.105,False,CTB attainment %,higher,within noise,0.089,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,VR,ctb_attainment_pct,30,52.746,39.576,65.923,52.702,0.044,0.197,False,CTB attainment %,higher,within noise,0.044,12.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,All,ctb_attainment_pct,30,84.107,76.946,89.463,83.988,0.119,0.097,False,CTB attainment %,higher,within noise,0.119,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,GB300,ctb_attainment_pct,30,92.671,85.625,98.156,92.671,0.0,0.0,False,CTB attainment %,higher,within noise,0.089,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,VR,ctb_attainment_pct,30,52.702,39.576,65.923,52.702,0.0,0.0,False,CTB attainment %,higher,within noise,0.044,12.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,All,ctb_attainment_pct,30,83.988,76.946,89.463,83.988,0.0,0.0,False,CTB attainment %,higher,within noise,0.119,13.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,GB300,ctb_attainment_pct,30,92.356,86.708,97.59,92.671,-0.315,0.6,False,CTB attainment %,higher,within noise,1.528,6.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,VR,ctb_attainment_pct,30,57.232,48.206,66.025,52.702,4.531,2.48,False,CTB attainment %,higher,within noise,9.387,3.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,All,ctb_attainment_pct,30,84.87,79.773,90.447,83.988,0.881,0.932,False,CTB attainment %,higher,within noise,3.932,6.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,GB300,ctb_attainment_pct,30,90.828,83.506,96.215,92.671,-1.843,0.776,True,CTB attainment %,higher,worse,1.528,6.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,VR,ctb_attainment_pct,30,47.845,38.866,58.483,52.702,-4.856,2.329,True,CTB attainment %,higher,worse,9.387,3.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,All,ctb_attainment_pct,30,80.938,75.929,86.083,83.988,-3.051,0.865,True,CTB attainment %,higher,worse,3.932,6.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,GB300,ctb_attainment_pct,30,93.422,87.897,97.789,92.671,0.751,0.94,False,CTB attainment %,higher,within noise,1.058,8.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,VR,ctb_attainment_pct,30,54.637,46.519,68.33,52.702,1.936,2.113,False,CTB attainment %,higher,within noise,4.445,6.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,All,ctb_attainment_pct,30,85.042,80.015,90.086,83.988,1.054,1.069,False,CTB attainment %,higher,within noise,1.845,9.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,GB300,ctb_attainment_pct,30,92.364,85.621,97.138,92.671,-0.307,0.827,False,CTB attainment %,higher,within noise,1.058,8.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,VR,ctb_attainment_pct,30,50.192,41.556,62.273,52.702,-2.51,2.247,False,CTB attainment %,higher,within noise,4.445,6.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,All,ctb_attainment_pct,30,83.198,76.588,88.321,83.988,-0.791,0.888,False,CTB attainment %,higher,within noise,1.845,9.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,GB300,ctb_attainment_pct,30,65.801,57.916,73.493,92.671,-26.87,1.02,True,CTB attainment %,higher,worse,34.199,1.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,VR,ctb_attainment_pct,30,47.751,40.768,57.845,52.702,-4.951,2.322,True,CTB attainment %,higher,worse,22.548,2.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,All,ctb_attainment_pct,30,62.314,56.698,69.241,83.988,-21.674,1.056,True,CTB attainment %,higher,worse,31.941,1.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,GB300,ctb_attainment_pct,30,100.0,100.0,100.0,92.671,7.329,0.855,True,CTB attainment %,higher,better,34.199,1.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,VR,ctb_attainment_pct,30,70.299,56.369,85.006,52.702,17.597,2.256,True,CTB attainment %,higher,better,22.548,2.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,All,ctb_attainment_pct,30,94.256,90.303,97.866,83.988,10.267,0.932,True,CTB attainment %,higher,better,31.941,1.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,GB300,ctb_attainment_pct,30,92.168,87.57,97.799,92.671,-0.503,0.476,False,CTB attainment %,higher,within noise,0.597,9.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,VR,ctb_attainment_pct,30,57.435,45.778,72.05,52.702,4.733,1.832,True,CTB attainment %,higher,better,7.978,4.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,All,ctb_attainment_pct,30,84.99,77.97,91.193,83.988,1.002,0.656,False,CTB attainment %,higher,within noise,1.989,8.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,GB300,ctb_attainment_pct,30,92.765,86.083,98.189,92.671,0.095,0.311,False,CTB attainment %,higher,within noise,0.597,9.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,VR,ctb_attainment_pct,30,49.456,37.769,67.339,52.702,-3.246,1.151,True,CTB attainment %,higher,worse,7.978,4.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,All,ctb_attainment_pct,30,83.001,75.093,88.666,83.988,-0.988,0.423,True,CTB attainment %,higher,worse,1.989,8.0
+base,Base case (all mid),base,,mid,all mid,GB300,gated_weeks,30,5.8,2.0,10.0,5.8,0.0,0.0,False,Material-gated weeks,lower,within noise,,
+base,Base case (all mid),base,,mid,all mid,VR,gated_weeks,30,18.0,15.0,20.0,18.0,0.0,0.0,False,Material-gated weeks,lower,within noise,,
+base,Base case (all mid),base,,mid,all mid,All,gated_weeks,30,23.8,19.9,29.0,23.8,0.0,0.0,False,Material-gated weeks,lower,within noise,,
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,GB300,gated_weeks,30,5.467,1.9,9.1,5.8,-0.333,0.524,False,Material-gated weeks,lower,within noise,0.233,10.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,VR,gated_weeks,30,16.133,11.8,20.0,18.0,-1.867,0.507,True,Material-gated weeks,lower,better,2.067,3.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,All,gated_weeks,30,21.6,16.0,27.0,23.8,-2.2,0.69,True,Material-gated weeks,lower,better,2.3,6.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,GB300,gated_weeks,30,5.7,2.0,10.0,5.8,-0.1,0.797,False,Material-gated weeks,lower,within noise,0.233,10.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,VR,gated_weeks,30,18.2,15.9,20.0,18.0,0.2,0.382,False,Material-gated weeks,lower,within noise,2.067,3.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,All,gated_weeks,30,23.9,19.9,29.1,23.8,0.1,0.804,False,Material-gated weeks,lower,within noise,2.3,6.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,GB300,gated_weeks,30,6.133,2.9,10.0,5.8,0.333,0.241,False,Material-gated weeks,lower,within noise,0.3,9.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,VR,gated_weeks,30,17.1,11.9,20.0,18.0,-0.9,0.393,True,Material-gated weeks,lower,better,0.667,8.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,All,gated_weeks,30,23.233,15.9,28.1,23.8,-0.567,0.457,False,Material-gated weeks,lower,within noise,0.367,11.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,GB300,gated_weeks,30,5.833,2.0,10.0,5.8,0.033,0.316,False,Material-gated weeks,lower,within noise,0.3,9.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,VR,gated_weeks,30,17.767,14.9,20.0,18.0,-0.233,0.257,False,Material-gated weeks,lower,within noise,0.667,8.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,All,gated_weeks,30,23.6,18.9,27.2,23.8,-0.2,0.382,False,Material-gated weeks,lower,within noise,0.367,11.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,GB300,gated_weeks,30,6.267,3.0,10.0,5.8,0.467,0.66,False,Material-gated weeks,lower,within noise,0.933,7.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,VR,gated_weeks,30,17.633,15.9,19.1,18.0,-0.367,0.433,False,Material-gated weeks,lower,within noise,1.7,5.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,All,gated_weeks,30,23.9,19.8,28.0,23.8,0.1,0.823,False,Material-gated weeks,lower,within noise,0.767,8.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,GB300,gated_weeks,30,7.2,1.0,13.1,5.8,1.4,0.948,False,Material-gated weeks,lower,within noise,0.933,7.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,VR,gated_weeks,30,15.933,12.9,20.0,18.0,-2.067,0.555,True,Material-gated weeks,lower,better,1.7,5.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,All,gated_weeks,30,23.133,16.0,31.2,23.8,-0.667,1.117,False,Material-gated weeks,lower,within noise,0.767,8.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,GB300,gated_weeks,30,7.5,3.0,12.1,5.8,1.7,0.568,True,Material-gated weeks,lower,worse,3.5,3.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,VR,gated_weeks,30,17.633,14.0,20.0,18.0,-0.367,0.438,False,Material-gated weeks,lower,within noise,0.7,7.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,All,gated_weeks,30,25.133,19.9,31.1,23.8,1.333,0.665,True,Material-gated weeks,lower,worse,4.2,3.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,GB300,gated_weeks,30,4.0,2.0,7.0,5.8,-1.8,0.453,True,Material-gated weeks,lower,better,3.5,3.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,VR,gated_weeks,30,16.933,12.9,20.0,18.0,-1.067,0.426,True,Material-gated weeks,lower,better,0.7,7.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,All,gated_weeks,30,20.933,16.0,25.1,23.8,-2.867,0.621,True,Material-gated weeks,lower,better,4.2,3.0
+capacity,Line capacity multiplier,scenario,L3,low,99,GB300,gated_weeks,30,5.767,2.0,9.1,5.8,-0.033,0.148,False,Material-gated weeks,lower,within noise,0.133,11.0
+capacity,Line capacity multiplier,scenario,L3,low,99,VR,gated_weeks,30,17.7,14.0,20.0,18.0,-0.3,0.187,False,Material-gated weeks,lower,within noise,0.167,11.0
+capacity,Line capacity multiplier,scenario,L3,low,99,All,gated_weeks,30,23.467,19.9,27.1,23.8,-0.333,0.264,False,Material-gated weeks,lower,within noise,0.033,13.0
+capacity,Line capacity multiplier,scenario,L3,high,1,GB300,gated_weeks,30,5.633,2.0,9.0,5.8,-0.167,0.152,False,Material-gated weeks,lower,within noise,0.133,11.0
+capacity,Line capacity multiplier,scenario,L3,high,1,VR,gated_weeks,30,17.867,15.0,20.0,18.0,-0.133,0.157,False,Material-gated weeks,lower,within noise,0.167,11.0
+capacity,Line capacity multiplier,scenario,L3,high,1,All,gated_weeks,30,23.5,19.9,27.2,23.8,-0.3,0.236,False,Material-gated weeks,lower,within noise,0.033,13.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,GB300,gated_weeks,30,6.167,2.0,11.1,5.8,0.367,0.609,False,Material-gated weeks,lower,within noise,0.967,6.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,VR,gated_weeks,30,17.233,13.0,20.0,18.0,-0.767,0.38,True,Material-gated weeks,lower,better,0.433,9.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,All,gated_weeks,30,23.4,17.0,28.2,23.8,-0.4,0.665,False,Material-gated weeks,lower,within noise,0.533,10.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,GB300,gated_weeks,30,5.2,2.0,9.1,5.8,-0.6,0.644,False,Material-gated weeks,lower,within noise,0.967,6.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,VR,gated_weeks,30,17.667,15.0,20.0,18.0,-0.333,0.416,False,Material-gated weeks,lower,within noise,0.433,9.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,All,gated_weeks,30,22.867,19.0,27.0,23.8,-0.933,0.798,False,Material-gated weeks,lower,within noise,0.533,10.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,GB300,gated_weeks,30,7.3,3.0,12.2,5.8,1.5,0.646,True,Material-gated weeks,lower,worse,2.567,4.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,VR,gated_weeks,30,17.9,15.0,20.0,18.0,-0.1,0.382,False,Material-gated weeks,lower,within noise,0.1,13.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,All,gated_weeks,30,25.2,20.9,32.0,23.8,1.4,0.789,False,Material-gated weeks,lower,within noise,2.667,5.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,GB300,gated_weeks,30,4.733,2.0,7.1,5.8,-1.067,0.601,False,Material-gated weeks,lower,within noise,2.567,4.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,VR,gated_weeks,30,17.8,15.0,20.0,18.0,-0.2,0.363,False,Material-gated weeks,lower,within noise,0.1,13.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,All,gated_weeks,30,22.533,19.0,26.1,23.8,-1.267,0.664,False,Material-gated weeks,lower,within noise,2.667,5.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,GB300,gated_weeks,30,12.5,7.9,17.1,5.8,6.7,0.766,True,Material-gated weeks,lower,worse,11.5,2.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,VR,gated_weeks,30,19.667,19.0,20.0,18.0,1.667,0.347,True,Material-gated weeks,lower,worse,6.767,1.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,All,gated_weeks,30,32.167,27.8,37.1,23.8,8.367,0.838,True,Material-gated weeks,lower,worse,18.267,2.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,GB300,gated_weeks,30,1.0,0.0,2.1,5.8,-4.8,0.508,True,Material-gated weeks,lower,better,11.5,2.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,VR,gated_weeks,30,12.9,8.9,17.1,18.0,-5.1,0.584,True,Material-gated weeks,lower,better,6.767,1.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,All,gated_weeks,30,13.9,9.0,18.1,23.8,-9.9,0.7,True,Material-gated weeks,lower,better,18.267,2.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,GB300,gated_weeks,30,5.7,2.0,10.0,5.8,-0.1,0.074,False,Material-gated weeks,lower,within noise,0.1,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,VR,gated_weeks,30,18.167,15.9,20.0,18.0,0.167,0.084,False,Material-gated weeks,lower,within noise,0.167,12.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,All,gated_weeks,30,23.867,19.9,29.0,23.8,0.067,0.095,False,Material-gated weeks,lower,within noise,0.067,12.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,GB300,gated_weeks,30,5.8,2.0,10.0,5.8,0.0,0.0,False,Material-gated weeks,lower,within noise,0.1,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,VR,gated_weeks,30,18.0,15.0,20.0,18.0,0.0,0.0,False,Material-gated weeks,lower,within noise,0.167,12.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,All,gated_weeks,30,23.8,19.9,29.0,23.8,0.0,0.0,False,Material-gated weeks,lower,within noise,0.067,12.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,GB300,gated_weeks,30,5.8,3.0,9.0,5.8,0.0,0.349,False,Material-gated weeks,lower,within noise,1.3,5.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,VR,gated_weeks,30,16.6,14.0,20.0,18.0,-1.4,0.481,True,Material-gated weeks,lower,better,1.767,4.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,All,gated_weeks,30,22.4,16.9,26.1,23.8,-1.4,0.562,True,Material-gated weeks,lower,better,3.067,4.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,GB300,gated_weeks,30,7.1,3.0,11.0,5.8,1.3,0.487,True,Material-gated weeks,lower,worse,1.3,5.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,VR,gated_weeks,30,18.367,15.9,20.0,18.0,0.367,0.341,False,Material-gated weeks,lower,within noise,1.767,4.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,All,gated_weeks,30,25.467,19.9,29.1,23.8,1.667,0.568,True,Material-gated weeks,lower,worse,3.067,4.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,GB300,gated_weeks,30,5.633,3.0,9.0,5.8,-0.167,0.541,False,Material-gated weeks,lower,within noise,0.6,8.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,VR,gated_weeks,30,17.3,15.0,20.0,18.0,-0.7,0.336,True,Material-gated weeks,lower,better,0.4,10.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,All,gated_weeks,30,22.933,18.9,28.0,23.8,-0.867,0.73,False,Material-gated weeks,lower,within noise,1.0,7.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,GB300,gated_weeks,30,6.233,3.0,11.0,5.8,0.433,0.567,False,Material-gated weeks,lower,within noise,0.6,8.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,VR,gated_weeks,30,17.7,14.9,20.0,18.0,-0.3,0.41,False,Material-gated weeks,lower,within noise,0.4,10.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,All,gated_weeks,30,23.933,19.9,27.3,23.8,0.133,0.623,False,Material-gated weeks,lower,within noise,1.0,7.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,GB300,gated_weeks,30,21.767,18.0,25.1,5.8,15.967,0.637,True,Material-gated weeks,lower,worse,21.767,1.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,VR,gated_weeks,30,18.9,17.0,20.0,18.0,0.9,0.305,True,Material-gated weeks,lower,worse,6.667,2.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,All,gated_weeks,30,40.667,36.0,45.0,23.8,16.867,0.719,True,Material-gated weeks,lower,worse,28.433,1.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,GB300,gated_weeks,30,0.0,0.0,0.0,5.8,-5.8,0.554,True,Material-gated weeks,lower,better,21.767,1.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,VR,gated_weeks,30,12.233,6.0,17.0,18.0,-5.767,0.608,True,Material-gated weeks,lower,better,6.667,2.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,All,gated_weeks,30,12.233,6.0,17.0,23.8,-11.567,0.796,True,Material-gated weeks,lower,better,28.433,1.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,GB300,gated_weeks,30,5.833,2.0,9.0,5.8,0.033,0.277,False,Material-gated weeks,lower,within noise,0.133,12.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,VR,gated_weeks,30,17.467,13.9,20.0,18.0,-0.533,0.358,False,Material-gated weeks,lower,within noise,0.767,6.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,All,gated_weeks,30,23.3,15.9,28.0,23.8,-0.5,0.518,False,Material-gated weeks,lower,within noise,0.633,9.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,GB300,gated_weeks,30,5.7,1.9,9.0,5.8,-0.1,0.227,False,Material-gated weeks,lower,within noise,0.133,12.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,VR,gated_weeks,30,18.233,15.0,20.0,18.0,0.233,0.207,False,Material-gated weeks,lower,within noise,0.767,6.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,All,gated_weeks,30,23.933,18.9,29.0,23.8,0.133,0.313,False,Material-gated weeks,lower,within noise,0.633,9.0
+base,Base case (all mid),base,,mid,all mid,GB300,backlog_end_pct,30,0.838,0.355,1.725,0.838,0.0,0.0,False,"Backlog at wk 26, % of demand",lower,within noise,,
+base,Base case (all mid),base,,mid,all mid,VR,backlog_end_pct,30,19.21,6.469,31.754,19.21,0.0,0.0,False,"Backlog at wk 26, % of demand",lower,within noise,,
+base,Base case (all mid),base,,mid,all mid,All,backlog_end_pct,30,3.275,1.478,5.05,3.275,0.0,0.0,False,"Backlog at wk 26, % of demand",lower,within noise,,
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,GB300,backlog_end_pct,30,0.903,0.0,1.588,0.838,0.066,0.188,False,"Backlog at wk 26, % of demand",lower,within noise,0.052,12.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,VR,backlog_end_pct,30,15.502,7.482,23.403,19.21,-3.708,2.058,False,"Backlog at wk 26, % of demand",lower,within noise,5.549,5.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,All,backlog_end_pct,30,3.13,1.327,4.849,3.275,-0.145,0.33,False,"Backlog at wk 26, % of demand",lower,within noise,0.286,11.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,GB300,backlog_end_pct,30,0.956,0.471,1.277,0.838,0.118,0.211,False,"Backlog at wk 26, % of demand",lower,within noise,0.052,12.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,VR,backlog_end_pct,30,21.05,10.792,30.192,19.21,1.841,1.61,False,"Backlog at wk 26, % of demand",lower,within noise,5.549,5.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,All,backlog_end_pct,30,3.416,1.887,4.754,3.275,0.141,0.29,False,"Backlog at wk 26, % of demand",lower,within noise,0.286,11.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,GB300,backlog_end_pct,30,0.935,0.198,1.611,0.838,0.097,0.118,False,"Backlog at wk 26, % of demand",lower,within noise,0.063,11.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,VR,backlog_end_pct,30,19.573,9.21,31.989,19.21,0.363,2.139,False,"Backlog at wk 26, % of demand",lower,within noise,0.55,12.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,All,backlog_end_pct,30,2.484,1.419,3.692,3.275,-0.791,0.252,True,"Backlog at wk 26, % of demand",lower,better,2.583,3.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,GB300,backlog_end_pct,30,0.871,0.381,1.334,0.838,0.034,0.146,False,"Backlog at wk 26, % of demand",lower,within noise,0.063,11.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,VR,backlog_end_pct,30,20.123,10.863,28.185,19.21,0.914,1.828,False,"Backlog at wk 26, % of demand",lower,within noise,0.55,12.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,All,backlog_end_pct,30,5.066,2.942,7.359,3.275,1.791,0.322,True,"Backlog at wk 26, % of demand",lower,worse,2.583,3.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,GB300,backlog_end_pct,30,1.205,0.368,2.342,0.838,0.367,0.178,True,"Backlog at wk 26, % of demand",lower,worse,0.203,7.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,VR,backlog_end_pct,30,17.68,10.338,30.275,19.21,-1.53,2.282,False,"Backlog at wk 26, % of demand",lower,within noise,3.558,8.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,All,backlog_end_pct,30,3.369,1.971,6.016,3.275,0.094,0.375,False,"Backlog at wk 26, % of demand",lower,within noise,0.346,10.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,GB300,backlog_end_pct,30,1.002,0.199,1.991,0.838,0.165,0.198,False,"Backlog at wk 26, % of demand",lower,within noise,0.203,7.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,VR,backlog_end_pct,30,21.238,9.4,36.752,19.21,2.029,2.13,False,"Backlog at wk 26, % of demand",lower,within noise,3.558,8.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,All,backlog_end_pct,30,3.715,1.638,6.374,3.275,0.44,0.324,False,"Backlog at wk 26, % of demand",lower,within noise,0.346,10.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,GB300,backlog_end_pct,30,1.944,0.777,3.685,0.838,1.106,0.208,True,"Backlog at wk 26, % of demand",lower,worse,1.506,2.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,VR,backlog_end_pct,30,22.416,10.224,32.333,19.21,3.207,2.419,False,"Backlog at wk 26, % of demand",lower,within noise,7.566,4.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,All,backlog_end_pct,30,4.679,2.786,6.985,3.275,1.404,0.397,True,"Backlog at wk 26, % of demand",lower,worse,2.297,4.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,GB300,backlog_end_pct,30,0.438,0.0,0.964,0.838,-0.4,0.123,True,"Backlog at wk 26, % of demand",lower,better,1.506,2.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,VR,backlog_end_pct,30,14.85,3.522,25.603,19.21,-4.36,2.219,False,"Backlog at wk 26, % of demand",lower,within noise,7.566,4.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,All,backlog_end_pct,30,2.382,0.678,4.166,3.275,-0.893,0.336,True,"Backlog at wk 26, % of demand",lower,better,2.297,4.0
+capacity,Line capacity multiplier,scenario,L3,low,99,GB300,backlog_end_pct,30,0.964,0.355,1.912,0.838,0.127,0.088,False,"Backlog at wk 26, % of demand",lower,within noise,0.171,8.0
+capacity,Line capacity multiplier,scenario,L3,low,99,VR,backlog_end_pct,30,14.206,6.173,20.641,19.21,-5.003,1.147,True,"Backlog at wk 26, % of demand",lower,better,10.342,3.0
+capacity,Line capacity multiplier,scenario,L3,low,99,All,backlog_end_pct,30,2.722,1.358,4.175,3.275,-0.553,0.152,True,"Backlog at wk 26, % of demand",lower,better,1.231,6.0
+capacity,Line capacity multiplier,scenario,L3,high,1,GB300,backlog_end_pct,30,0.793,0.194,1.552,0.838,-0.044,0.079,False,"Backlog at wk 26, % of demand",lower,within noise,0.171,8.0
+capacity,Line capacity multiplier,scenario,L3,high,1,VR,backlog_end_pct,30,24.548,15.151,35.726,19.21,5.339,1.238,True,"Backlog at wk 26, % of demand",lower,worse,10.342,3.0
+capacity,Line capacity multiplier,scenario,L3,high,1,All,backlog_end_pct,30,3.952,2.173,5.811,3.275,0.677,0.2,True,"Backlog at wk 26, % of demand",lower,worse,1.231,6.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,GB300,backlog_end_pct,30,0.747,0.0,1.867,0.838,-0.09,0.159,False,"Backlog at wk 26, % of demand",lower,within noise,1.08,3.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,VR,backlog_end_pct,30,15.94,4.502,24.5,19.21,-3.27,2.062,False,"Backlog at wk 26, % of demand",lower,within noise,5.02,6.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,All,backlog_end_pct,30,2.791,1.023,4.314,3.275,-0.484,0.303,False,"Backlog at wk 26, % of demand",lower,within noise,1.592,5.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,GB300,backlog_end_pct,30,1.827,0.766,2.822,0.838,0.989,0.236,True,"Backlog at wk 26, % of demand",lower,worse,1.08,3.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,VR,backlog_end_pct,30,20.959,12.13,32.747,19.21,1.75,2.037,False,"Backlog at wk 26, % of demand",lower,within noise,5.02,6.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,All,backlog_end_pct,30,4.383,2.482,6.625,3.275,1.108,0.277,True,"Backlog at wk 26, % of demand",lower,worse,1.592,5.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,GB300,backlog_end_pct,30,1.572,0.196,3.527,0.838,0.734,0.23,True,"Backlog at wk 26, % of demand",lower,worse,0.704,5.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,VR,backlog_end_pct,30,19.98,9.236,30.21,19.21,0.77,2.22,False,"Backlog at wk 26, % of demand",lower,within noise,3.156,9.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,All,backlog_end_pct,30,4.028,1.794,7.295,3.275,0.753,0.395,False,"Backlog at wk 26, % of demand",lower,within noise,1.015,7.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,GB300,backlog_end_pct,30,0.868,0.387,1.543,0.838,0.031,0.146,False,"Backlog at wk 26, % of demand",lower,within noise,0.704,5.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,VR,backlog_end_pct,30,16.824,7.435,29.136,19.21,-2.386,1.921,False,"Backlog at wk 26, % of demand",lower,within noise,3.156,9.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,All,backlog_end_pct,30,3.013,1.625,4.74,3.275,-0.262,0.275,False,"Backlog at wk 26, % of demand",lower,within noise,1.015,7.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,GB300,backlog_end_pct,30,1.617,0.573,3.1,0.838,0.779,0.201,True,"Backlog at wk 26, % of demand",lower,worse,0.92,4.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,VR,backlog_end_pct,30,26.181,17.329,36.006,19.21,6.971,2.132,True,"Backlog at wk 26, % of demand",lower,worse,15.195,2.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,All,backlog_end_pct,30,4.869,2.989,7.113,3.275,1.595,0.373,True,"Backlog at wk 26, % of demand",lower,worse,2.802,2.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,GB300,backlog_end_pct,30,0.696,0.378,1.169,0.838,-0.141,0.093,False,"Backlog at wk 26, % of demand",lower,within noise,0.92,4.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,VR,backlog_end_pct,30,10.986,3.294,21.058,19.21,-8.224,1.797,True,"Backlog at wk 26, % of demand",lower,better,15.195,2.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,All,backlog_end_pct,30,2.068,0.987,3.299,3.275,-1.207,0.257,True,"Backlog at wk 26, % of demand",lower,better,2.802,2.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,GB300,backlog_end_pct,30,0.844,0.355,1.725,0.838,0.006,0.058,False,"Backlog at wk 26, % of demand",lower,within noise,0.006,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,VR,backlog_end_pct,30,19.234,6.151,32.015,19.21,0.024,0.338,False,"Backlog at wk 26, % of demand",lower,within noise,0.024,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,All,backlog_end_pct,30,3.284,1.474,5.203,3.275,0.01,0.078,False,"Backlog at wk 26, % of demand",lower,within noise,0.01,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,GB300,backlog_end_pct,30,0.838,0.355,1.725,0.838,0.0,0.0,False,"Backlog at wk 26, % of demand",lower,within noise,0.006,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,VR,backlog_end_pct,30,19.21,6.469,31.754,19.21,0.0,0.0,False,"Backlog at wk 26, % of demand",lower,within noise,0.024,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,All,backlog_end_pct,30,3.275,1.478,5.05,3.275,0.0,0.0,False,"Backlog at wk 26, % of demand",lower,within noise,0.01,13.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,GB300,backlog_end_pct,30,0.909,0.196,1.956,0.838,0.072,0.142,False,"Backlog at wk 26, % of demand",lower,within noise,0.092,9.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,VR,backlog_end_pct,30,15.526,7.298,26.625,19.21,-3.683,2.301,False,"Backlog at wk 26, % of demand",lower,within noise,4.13,7.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,All,backlog_end_pct,30,2.844,1.489,4.297,3.275,-0.431,0.335,False,"Backlog at wk 26, % of demand",lower,within noise,0.615,8.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,GB300,backlog_end_pct,30,1.001,0.386,1.478,0.838,0.163,0.181,False,"Backlog at wk 26, % of demand",lower,within noise,0.092,9.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,VR,backlog_end_pct,30,19.656,11.532,31.733,19.21,0.446,2.266,False,"Backlog at wk 26, % of demand",lower,within noise,4.13,7.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,All,backlog_end_pct,30,3.459,1.978,5.677,3.275,0.184,0.32,False,"Backlog at wk 26, % of demand",lower,within noise,0.615,8.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,GB300,backlog_end_pct,30,0.799,0.387,1.506,0.838,-0.038,0.092,False,"Backlog at wk 26, % of demand",lower,within noise,0.261,6.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,VR,backlog_end_pct,30,17.088,6.338,26.452,19.21,-2.121,1.832,False,"Backlog at wk 26, % of demand",lower,within noise,3.106,10.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,All,backlog_end_pct,30,2.978,1.671,4.687,3.275,-0.297,0.257,False,"Backlog at wk 26, % of demand",lower,within noise,0.608,9.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,GB300,backlog_end_pct,30,1.06,0.194,1.946,0.838,0.222,0.154,False,"Backlog at wk 26, % of demand",lower,within noise,0.261,6.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,VR,backlog_end_pct,30,20.194,11.081,30.014,19.21,0.985,2.051,False,"Backlog at wk 26, % of demand",lower,within noise,3.106,10.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,All,backlog_end_pct,30,3.586,2.115,5.021,3.275,0.311,0.303,False,"Backlog at wk 26, % of demand",lower,within noise,0.608,9.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,GB300,backlog_end_pct,30,2.968,0.949,5.258,0.838,2.13,0.337,True,"Backlog at wk 26, % of demand",lower,worse,2.326,1.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,VR,backlog_end_pct,30,26.701,16.065,40.836,19.21,7.491,2.408,True,"Backlog at wk 26, % of demand",lower,worse,17.101,1.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,All,backlog_end_pct,30,6.11,3.737,8.459,3.275,2.835,0.421,True,"Backlog at wk 26, % of demand",lower,worse,4.271,1.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,GB300,backlog_end_pct,30,0.642,0.196,1.185,0.838,-0.195,0.079,True,"Backlog at wk 26, % of demand",lower,better,2.326,1.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,VR,backlog_end_pct,30,9.6,3.881,17.906,19.21,-9.61,1.864,True,"Backlog at wk 26, % of demand",lower,better,17.101,1.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,All,backlog_end_pct,30,1.839,0.851,3.13,3.275,-1.436,0.253,True,"Backlog at wk 26, % of demand",lower,better,4.271,1.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,GB300,backlog_end_pct,30,0.863,0.387,1.543,0.838,0.025,0.084,False,"Backlog at wk 26, % of demand",lower,within noise,0.07,10.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,VR,backlog_end_pct,30,17.611,9.378,31.381,19.21,-1.598,1.881,False,"Backlog at wk 26, % of demand",lower,within noise,2.551,11.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,All,backlog_end_pct,30,3.095,2.006,5.296,3.275,-0.18,0.285,False,"Backlog at wk 26, % of demand",lower,within noise,0.26,12.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,GB300,backlog_end_pct,30,0.792,0.198,1.383,0.838,-0.045,0.06,False,"Backlog at wk 26, % of demand",lower,within noise,0.07,10.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,VR,backlog_end_pct,30,20.162,10.93,33.372,19.21,0.952,0.863,False,"Backlog at wk 26, % of demand",lower,within noise,2.551,11.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,All,backlog_end_pct,30,3.355,1.666,5.222,3.275,0.08,0.123,False,"Backlog at wk 26, % of demand",lower,within noise,0.26,12.0
+base,Base case (all mid),base,,mid,all mid,GB300,hpm_inventory_usd_m,30,97.405,92.994,102.468,97.405,0.0,0.0,False,"Avg HPM inventory, USD m",lower,within noise,,
+base,Base case (all mid),base,,mid,all mid,VR,hpm_inventory_usd_m,30,23.495,17.26,28.913,23.495,0.0,0.0,False,"Avg HPM inventory, USD m",lower,within noise,,
+base,Base case (all mid),base,,mid,all mid,All,hpm_inventory_usd_m,30,120.9,109.96,129.223,120.9,0.0,0.0,False,"Avg HPM inventory, USD m",lower,within noise,,
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,GB300,hpm_inventory_usd_m,30,49.527,46.879,53.04,97.405,-47.878,0.734,True,"Avg HPM inventory, USD m",lower,better,143.719,1.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,VR,hpm_inventory_usd_m,30,14.601,11.025,18.443,23.495,-8.893,0.961,True,"Avg HPM inventory, USD m",lower,better,27.436,1.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,All,hpm_inventory_usd_m,30,64.128,59.099,69.463,120.9,-56.772,1.263,True,"Avg HPM inventory, USD m",lower,better,171.155,1.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,GB300,hpm_inventory_usd_m,30,193.246,180.629,202.723,97.405,95.841,1.466,True,"Avg HPM inventory, USD m",lower,worse,143.719,1.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,VR,hpm_inventory_usd_m,30,42.037,34.815,54.615,23.495,18.542,1.614,True,"Avg HPM inventory, USD m",lower,worse,27.436,1.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,All,hpm_inventory_usd_m,30,235.283,225.196,247.528,120.9,114.383,1.911,True,"Avg HPM inventory, USD m",lower,worse,171.155,1.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,GB300,hpm_inventory_usd_m,30,98.723,92.069,104.093,97.405,1.318,0.562,True,"Avg HPM inventory, USD m",lower,worse,1.037,8.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,VR,hpm_inventory_usd_m,30,15.589,11.962,19.731,23.495,-7.906,0.825,True,"Avg HPM inventory, USD m",lower,better,23.026,2.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,All,hpm_inventory_usd_m,30,114.312,107.37,122.805,120.9,-6.588,1.229,True,"Avg HPM inventory, USD m",lower,better,21.988,4.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,GB300,hpm_inventory_usd_m,30,97.686,92.318,102.316,97.405,0.281,0.373,False,"Avg HPM inventory, USD m",lower,within noise,1.037,8.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,VR,hpm_inventory_usd_m,30,38.615,30.326,46.252,23.495,15.12,1.172,True,"Avg HPM inventory, USD m",lower,worse,23.026,2.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,All,hpm_inventory_usd_m,30,136.301,122.13,144.751,120.9,15.401,1.358,True,"Avg HPM inventory, USD m",lower,worse,21.988,4.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,GB300,hpm_inventory_usd_m,30,97.061,93.763,102.083,97.405,-0.345,1.095,False,"Avg HPM inventory, USD m",lower,within noise,1.886,7.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,VR,hpm_inventory_usd_m,30,21.585,17.124,26.474,23.495,-1.91,1.079,False,"Avg HPM inventory, USD m",lower,within noise,4.829,4.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,All,hpm_inventory_usd_m,30,118.646,111.347,126.69,120.9,-2.254,1.867,False,"Avg HPM inventory, USD m",lower,within noise,6.716,7.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,GB300,hpm_inventory_usd_m,30,98.947,88.016,109.751,97.405,1.542,1.557,False,"Avg HPM inventory, USD m",lower,within noise,1.886,7.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,VR,hpm_inventory_usd_m,30,26.415,17.999,34.121,23.495,2.92,1.313,True,"Avg HPM inventory, USD m",lower,worse,4.829,4.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,All,hpm_inventory_usd_m,30,125.362,114.106,136.765,120.9,4.462,2.219,True,"Avg HPM inventory, USD m",lower,worse,6.716,7.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,GB300,hpm_inventory_usd_m,30,93.817,88.055,98.081,97.405,-3.588,1.078,True,"Avg HPM inventory, USD m",lower,better,6.186,5.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,VR,hpm_inventory_usd_m,30,23.673,19.267,29.129,23.495,0.178,1.047,False,"Avg HPM inventory, USD m",lower,within noise,1.287,11.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,All,hpm_inventory_usd_m,30,117.49,108.593,124.866,120.9,-3.41,1.775,False,"Avg HPM inventory, USD m",lower,within noise,4.899,9.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,GB300,hpm_inventory_usd_m,30,100.003,94.041,104.249,97.405,2.598,0.871,True,"Avg HPM inventory, USD m",lower,worse,6.186,5.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,VR,hpm_inventory_usd_m,30,22.386,18.168,31.376,23.495,-1.109,1.097,False,"Avg HPM inventory, USD m",lower,within noise,1.287,11.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,All,hpm_inventory_usd_m,30,122.389,114.122,132.277,120.9,1.489,1.605,False,"Avg HPM inventory, USD m",lower,within noise,4.899,9.0
+capacity,Line capacity multiplier,scenario,L3,low,99,GB300,hpm_inventory_usd_m,30,97.276,92.858,102.271,97.405,-0.129,0.209,False,"Avg HPM inventory, USD m",lower,within noise,0.819,10.0
+capacity,Line capacity multiplier,scenario,L3,low,99,VR,hpm_inventory_usd_m,30,20.894,16.56,25.744,23.495,-2.601,0.445,True,"Avg HPM inventory, USD m",lower,better,4.236,5.0
+capacity,Line capacity multiplier,scenario,L3,low,99,All,hpm_inventory_usd_m,30,118.17,108.464,125.242,120.9,-2.73,0.563,True,"Avg HPM inventory, USD m",lower,better,5.055,8.0
+capacity,Line capacity multiplier,scenario,L3,high,1,GB300,hpm_inventory_usd_m,30,98.094,93.322,103.578,97.405,0.689,0.262,True,"Avg HPM inventory, USD m",lower,worse,0.819,10.0
+capacity,Line capacity multiplier,scenario,L3,high,1,VR,hpm_inventory_usd_m,30,25.13,19.201,31.736,23.495,1.635,0.458,True,"Avg HPM inventory, USD m",lower,worse,4.236,5.0
+capacity,Line capacity multiplier,scenario,L3,high,1,All,hpm_inventory_usd_m,30,123.224,113.473,132.401,120.9,2.324,0.521,True,"Avg HPM inventory, USD m",lower,worse,5.055,8.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,GB300,hpm_inventory_usd_m,30,98.51,93.081,103.009,97.405,1.105,0.903,False,"Avg HPM inventory, USD m",lower,within noise,0.825,9.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,VR,hpm_inventory_usd_m,30,23.306,17.926,28.331,23.495,-0.189,0.92,False,"Avg HPM inventory, USD m",lower,within noise,0.072,13.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,All,hpm_inventory_usd_m,30,121.816,115.18,128.963,120.9,0.916,1.635,False,"Avg HPM inventory, USD m",lower,within noise,0.897,13.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,GB300,hpm_inventory_usd_m,30,97.685,91.954,103.245,97.405,0.28,0.792,False,"Avg HPM inventory, USD m",lower,within noise,0.825,9.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,VR,hpm_inventory_usd_m,30,23.234,18.406,28.871,23.495,-0.261,1.197,False,"Avg HPM inventory, USD m",lower,within noise,0.072,13.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,All,hpm_inventory_usd_m,30,120.919,113.27,128.201,120.9,0.019,1.543,False,"Avg HPM inventory, USD m",lower,within noise,0.897,13.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,GB300,hpm_inventory_usd_m,30,92.337,85.898,97.01,97.405,-5.068,0.917,True,"Avg HPM inventory, USD m",lower,better,8.989,4.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,VR,hpm_inventory_usd_m,30,22.438,17.752,27.987,23.495,-1.057,0.999,False,"Avg HPM inventory, USD m",lower,within noise,1.087,12.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,All,hpm_inventory_usd_m,30,114.774,108.531,121.299,120.9,-6.125,1.542,True,"Avg HPM inventory, USD m",lower,better,10.076,5.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,GB300,hpm_inventory_usd_m,30,101.326,94.789,106.28,97.405,3.921,0.752,True,"Avg HPM inventory, USD m",lower,worse,8.989,4.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,VR,hpm_inventory_usd_m,30,23.524,18.739,27.869,23.495,0.03,1.06,False,"Avg HPM inventory, USD m",lower,within noise,1.087,12.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,All,hpm_inventory_usd_m,30,124.85,115.926,133.263,120.9,3.95,1.46,True,"Avg HPM inventory, USD m",lower,worse,10.076,5.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,GB300,hpm_inventory_usd_m,30,108.381,101.5,113.304,97.405,10.976,1.356,True,"Avg HPM inventory, USD m",lower,worse,15.528,3.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,VR,hpm_inventory_usd_m,30,30.311,24.826,35.734,23.495,6.817,0.991,True,"Avg HPM inventory, USD m",lower,worse,14.201,3.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,All,hpm_inventory_usd_m,30,138.693,129.073,146.873,120.9,17.793,1.958,True,"Avg HPM inventory, USD m",lower,worse,29.729,3.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,GB300,hpm_inventory_usd_m,30,92.853,86.761,98.253,97.405,-4.552,0.855,True,"Avg HPM inventory, USD m",lower,better,15.528,3.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,VR,hpm_inventory_usd_m,30,16.11,13.604,18.394,23.495,-7.384,0.817,True,"Avg HPM inventory, USD m",lower,better,14.201,3.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,All,hpm_inventory_usd_m,30,108.964,102.358,115.537,120.9,-11.936,1.348,True,"Avg HPM inventory, USD m",lower,better,29.729,3.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,GB300,hpm_inventory_usd_m,30,97.43,91.921,103.449,97.405,0.025,0.133,False,"Avg HPM inventory, USD m",lower,within noise,0.011,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,VR,hpm_inventory_usd_m,30,21.072,14.881,26.738,23.495,-2.422,0.162,True,"Avg HPM inventory, USD m",lower,better,3.128,8.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,All,hpm_inventory_usd_m,30,118.502,107.198,126.603,120.9,-2.398,0.196,True,"Avg HPM inventory, USD m",lower,better,3.117,10.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,GB300,hpm_inventory_usd_m,30,97.419,93.073,102.474,97.405,0.014,0.011,False,"Avg HPM inventory, USD m",lower,within noise,0.011,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,VR,hpm_inventory_usd_m,30,24.2,17.983,29.56,23.495,0.706,0.012,True,"Avg HPM inventory, USD m",lower,worse,3.128,8.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,All,hpm_inventory_usd_m,30,121.619,110.775,130.0,120.9,0.719,0.014,True,"Avg HPM inventory, USD m",lower,worse,3.117,10.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,GB300,hpm_inventory_usd_m,30,101.094,95.697,106.332,97.405,3.689,0.888,True,"Avg HPM inventory, USD m",lower,worse,5.791,6.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,VR,hpm_inventory_usd_m,30,26.188,20.607,30.804,23.495,2.693,1.077,True,"Avg HPM inventory, USD m",lower,worse,3.67,7.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,All,hpm_inventory_usd_m,30,127.282,119.15,136.112,120.9,6.382,1.656,True,"Avg HPM inventory, USD m",lower,worse,9.46,6.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,GB300,hpm_inventory_usd_m,30,95.303,90.935,102.43,97.405,-2.102,0.794,True,"Avg HPM inventory, USD m",lower,better,5.791,6.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,VR,hpm_inventory_usd_m,30,22.518,19.571,27.316,23.495,-0.976,0.918,False,"Avg HPM inventory, USD m",lower,within noise,3.67,7.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,All,hpm_inventory_usd_m,30,117.822,111.28,124.618,120.9,-3.078,1.168,True,"Avg HPM inventory, USD m",lower,better,9.46,6.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,GB300,hpm_inventory_usd_m,30,97.392,91.227,101.98,97.405,-0.013,0.879,False,"Avg HPM inventory, USD m",lower,within noise,0.254,12.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,VR,hpm_inventory_usd_m,30,22.096,18.083,26.53,23.495,-1.399,0.913,False,"Avg HPM inventory, USD m",lower,within noise,1.444,10.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,All,hpm_inventory_usd_m,30,119.488,112.594,126.201,120.9,-1.411,1.554,False,"Avg HPM inventory, USD m",lower,within noise,1.699,12.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,GB300,hpm_inventory_usd_m,30,97.647,93.031,101.462,97.405,0.242,0.747,False,"Avg HPM inventory, USD m",lower,within noise,0.254,12.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,VR,hpm_inventory_usd_m,30,23.54,18.785,28.849,23.495,0.045,0.865,False,"Avg HPM inventory, USD m",lower,within noise,1.444,10.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,All,hpm_inventory_usd_m,30,121.187,113.602,128.032,120.9,0.287,1.223,False,"Avg HPM inventory, USD m",lower,within noise,1.699,12.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,GB300,hpm_inventory_usd_m,30,76.734,68.641,86.088,97.405,-20.671,1.438,True,"Avg HPM inventory, USD m",lower,better,116.06,2.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,VR,hpm_inventory_usd_m,30,23.804,18.679,29.252,23.495,0.31,1.078,False,"Avg HPM inventory, USD m",lower,within noise,3.722,6.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,All,hpm_inventory_usd_m,30,100.538,87.554,109.647,120.9,-20.362,2.05,True,"Avg HPM inventory, USD m",lower,better,119.782,2.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,GB300,hpm_inventory_usd_m,30,192.793,187.165,197.615,97.405,95.388,0.752,True,"Avg HPM inventory, USD m",lower,worse,116.06,2.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,VR,hpm_inventory_usd_m,30,27.527,23.416,31.06,23.495,4.032,0.908,True,"Avg HPM inventory, USD m",lower,worse,3.722,6.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,All,hpm_inventory_usd_m,30,220.32,213.552,229.78,120.9,99.42,1.346,True,"Avg HPM inventory, USD m",lower,worse,119.782,2.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,GB300,hpm_inventory_usd_m,30,98.301,93.533,103.242,97.405,0.896,0.456,False,"Avg HPM inventory, USD m",lower,within noise,0.814,11.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,VR,hpm_inventory_usd_m,30,21.405,17.621,25.149,23.495,-2.089,0.768,True,"Avg HPM inventory, USD m",lower,better,2.935,9.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,All,hpm_inventory_usd_m,30,119.706,113.243,129.547,120.9,-1.194,0.964,False,"Avg HPM inventory, USD m",lower,within noise,2.12,11.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,GB300,hpm_inventory_usd_m,30,97.487,92.764,102.268,97.405,0.081,0.326,False,"Avg HPM inventory, USD m",lower,within noise,0.814,11.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,VR,hpm_inventory_usd_m,30,24.34,16.829,30.504,23.495,0.845,0.615,False,"Avg HPM inventory, USD m",lower,within noise,2.935,9.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,All,hpm_inventory_usd_m,30,121.827,110.37,131.665,120.9,0.927,0.711,False,"Avg HPM inventory, USD m",lower,within noise,2.12,11.0
+base,Base case (all mid),base,,mid,all mid,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,,
+base,Base case (all mid),base,,mid,all mid,VR,eo_units,30,144.867,87.2,215.3,144.867,0.0,0.0,False,E&O units at wk 26,lower,within noise,,
+base,Base case (all mid),base,,mid,all mid,All,eo_units,30,144.867,87.2,215.3,144.867,0.0,0.0,False,E&O units at wk 26,lower,within noise,,
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,5.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,VR,eo_units,30,95.6,57.0,138.8,144.867,-49.267,11.225,True,E&O units at wk 26,lower,better,184.733,2.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,low,10,All,eo_units,30,95.6,57.0,138.8,144.867,-49.267,11.225,True,E&O units at wk 26,lower,better,184.733,2.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,5.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,VR,eo_units,30,280.333,170.6,440.0,144.867,135.467,22.627,True,E&O units at wk 26,lower,worse,184.733,2.0
+gb300_volume,GB300 volume (racks/week),scenario,J4,high,40,All,eo_units,30,280.333,170.6,440.0,144.867,135.467,22.627,True,E&O units at wk 26,lower,worse,184.733,2.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,13.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,VR,eo_units,30,102.733,58.8,151.3,144.867,-42.133,8.922,True,E&O units at wk 26,lower,better,126.1,4.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,low,0.25,All,eo_units,30,102.733,58.8,151.3,144.867,-42.133,8.922,True,E&O units at wk 26,lower,better,126.1,4.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,13.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,VR,eo_units,30,228.833,164.0,321.0,144.867,83.967,8.915,True,E&O units at wk 26,lower,worse,126.1,4.0
+vr_peak_ratio,VR peak volume vs GB300,scenario,J3,high,1,All,eo_units,30,228.833,164.0,321.0,144.867,83.967,8.915,True,E&O units at wk 26,lower,worse,126.1,4.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,4.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,VR,eo_units,30,130.967,85.7,195.2,144.867,-13.9,11.606,False,E&O units at wk 26,lower,within noise,50.267,6.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,low,0.05 / 0.15,All,eo_units,30,130.967,85.7,195.2,144.867,-13.9,11.606,False,E&O units at wk 26,lower,within noise,50.267,6.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,4.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,VR,eo_units,30,181.233,104.4,258.5,144.867,36.367,15.704,True,E&O units at wk 26,lower,worse,50.267,6.0
+forecast_volatility,Forecast revision SD (GB300 / VR),scenario,J5,high,0.2 / 0.5,All,eo_units,30,181.233,104.4,258.5,144.867,36.367,15.704,True,E&O units at wk 26,lower,worse,50.267,6.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,3.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,VR,eo_units,30,149.033,106.8,207.2,144.867,4.167,11.762,False,E&O units at wk 26,lower,within noise,2.5,12.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,low,0.85 / 0.7,All,eo_units,30,149.033,106.8,207.2,144.867,4.167,11.762,False,E&O units at wk 26,lower,within noise,2.5,12.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,3.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,VR,eo_units,30,146.533,103.2,208.3,144.867,1.667,12.591,False,E&O units at wk 26,lower,within noise,2.5,12.0
+first_pass_yield,First-pass test yield (GB300 / VR),scenario,J6,high,0.97 / 0.92,All,eo_units,30,146.533,103.2,208.3,144.867,1.667,12.591,False,E&O units at wk 26,lower,within noise,2.5,12.0
+capacity,Line capacity multiplier,scenario,L3,low,99,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,1.0
+capacity,Line capacity multiplier,scenario,L3,low,99,VR,eo_units,30,129.867,75.5,199.3,144.867,-15.0,5.6,True,E&O units at wk 26,lower,better,15.7,8.0
+capacity,Line capacity multiplier,scenario,L3,low,99,All,eo_units,30,129.867,75.5,199.3,144.867,-15.0,5.6,True,E&O units at wk 26,lower,better,15.7,8.0
+capacity,Line capacity multiplier,scenario,L3,high,1,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,1.0
+capacity,Line capacity multiplier,scenario,L3,high,1,VR,eo_units,30,145.567,87.2,202.4,144.867,0.7,6.282,False,E&O units at wk 26,lower,within noise,15.7,8.0
+capacity,Line capacity multiplier,scenario,L3,high,1,All,eo_units,30,145.567,87.2,202.4,144.867,0.7,6.282,False,E&O units at wk 26,lower,within noise,15.7,8.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,10.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,VR,eo_units,30,149.433,88.8,206.9,144.867,4.567,10.217,False,E&O units at wk 26,lower,within noise,8.167,10.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,low,1,All,eo_units,30,149.433,88.8,206.9,144.867,4.567,10.217,False,E&O units at wk 26,lower,within noise,8.167,10.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,10.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,VR,eo_units,30,157.6,104.6,208.7,144.867,12.733,13.116,False,E&O units at wk 26,lower,within noise,8.167,10.0
+repair_weeks,Bonepile repair time (weeks),scenario,L3,high,4,All,eo_units,30,157.6,104.6,208.7,144.867,12.733,13.116,False,E&O units at wk 26,lower,within noise,8.167,10.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,9.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,VR,eo_units,30,144.267,103.0,205.1,144.867,-0.6,10.555,False,E&O units at wk 26,lower,within noise,11.4,9.0
+repair_success,Bonepile repair success rate,scenario,L3,low,0.7,All,eo_units,30,144.267,103.0,205.1,144.867,-0.6,10.555,False,E&O units at wk 26,lower,within noise,11.4,9.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,9.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,VR,eo_units,30,155.667,105.0,218.2,144.867,10.8,11.999,False,E&O units at wk 26,lower,within noise,11.4,9.0
+repair_success,Bonepile repair success rate,scenario,L3,high,0.95,All,eo_units,30,155.667,105.0,218.2,144.867,10.8,11.999,False,E&O units at wk 26,lower,within noise,11.4,9.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,12.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,VR,eo_units,30,186.7,121.4,258.0,144.867,41.833,12.447,True,E&O units at wk 26,lower,worse,78.733,5.0
+supplier_otd,Supplier on-time rate,scenario,J8,low,0.7,All,eo_units,30,186.7,121.4,258.0,144.867,41.833,12.447,True,E&O units at wk 26,lower,worse,78.733,5.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,12.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,VR,eo_units,30,107.967,70.8,145.3,144.867,-36.9,8.556,True,E&O units at wk 26,lower,better,78.733,5.0
+supplier_otd,Supplier on-time rate,scenario,J8,high,0.95,All,eo_units,30,107.967,70.8,145.3,144.867,-36.9,8.556,True,E&O units at wk 26,lower,better,78.733,5.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,8.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,VR,eo_units,30,143.667,71.0,215.3,144.867,-1.2,1.2,False,E&O units at wk 26,lower,within noise,1.2,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,low,0.8,All,eo_units,30,143.667,71.0,215.3,144.867,-1.2,1.2,False,E&O units at wk 26,lower,within noise,1.2,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,8.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,VR,eo_units,30,144.867,87.2,215.3,144.867,0.0,0.0,False,E&O units at wk 26,lower,within noise,1.2,13.0
+nvidia_allocation,NVIDIA allocation fill rate,scenario,J9,high,1,All,eo_units,30,144.867,87.2,215.3,144.867,0.0,0.0,False,E&O units at wk 26,lower,within noise,1.2,13.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,7.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,VR,eo_units,30,144.1,101.9,198.9,144.867,-0.767,12.215,False,E&O units at wk 26,lower,within noise,35.933,7.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,low,8,All,eo_units,30,144.1,101.9,198.9,144.867,-0.767,12.215,False,E&O units at wk 26,lower,within noise,35.933,7.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,7.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,VR,eo_units,30,180.033,123.0,240.5,144.867,35.167,10.951,True,E&O units at wk 26,lower,worse,35.933,7.0
+lead_time_no_evidence,"Lead time, parts without evidence (weeks)",scenario,J7,high,16,All,eo_units,30,180.033,123.0,240.5,144.867,35.167,10.951,True,E&O units at wk 26,lower,worse,35.933,7.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,6.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,VR,eo_units,30,86.933,60.0,111.5,144.867,-57.933,11.701,True,E&O units at wk 26,lower,better,129.7,3.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,low,CDU 20 / CPL 14 / MANI 18,All,eo_units,30,86.933,60.0,111.5,144.867,-57.933,11.701,True,E&O units at wk 26,lower,better,129.7,3.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,6.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,VR,eo_units,30,216.633,149.4,279.9,144.867,71.767,14.444,True,E&O units at wk 26,lower,worse,129.7,3.0
+lead_time_evidence,"Lead time, CDU / manifold / cold plate",evidence_range,F2-F4,high,CDU 26 / CPL 20 / MANI 24,All,eo_units,30,216.633,149.4,279.9,144.867,71.767,14.444,True,E&O units at wk 26,lower,worse,129.7,3.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,11.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,VR,eo_units,30,157.6,94.5,226.1,144.867,12.733,12.812,False,E&O units at wk 26,lower,within noise,5.867,11.0
+safety_stock,Safety stock (weeks),decision,J12,low,1,All,eo_units,30,157.6,94.5,226.1,144.867,12.733,12.812,False,E&O units at wk 26,lower,within noise,5.867,11.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,11.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,VR,eo_units,30,163.467,115.1,218.5,144.867,18.6,10.983,False,E&O units at wk 26,lower,within noise,5.867,11.0
+safety_stock,Safety stock (weeks),decision,J12,high,4,All,eo_units,30,163.467,115.1,218.5,144.867,18.6,10.983,False,E&O units at wk 26,lower,within noise,5.867,11.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,2.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,VR,eo_units,30,0.0,0.0,0.0,144.867,-144.867,9.649,True,E&O units at wk 26,lower,better,330.6,1.0
+eco_count,Engineering changes (ECOs),scenario,L3,low,0,All,eo_units,30,0.0,0.0,0.0,144.867,-144.867,9.649,True,E&O units at wk 26,lower,better,330.6,1.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,GB300,eo_units,30,0.0,0.0,0.0,0.0,0.0,0.0,False,E&O units at wk 26,lower,within noise,0.0,2.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,VR,eo_units,30,330.6,205.2,460.2,144.867,185.733,17.221,True,E&O units at wk 26,lower,worse,330.6,1.0
+eco_count,Engineering changes (ECOs),scenario,L3,high,2,All,eo_units,30,330.6,205.2,460.2,144.867,185.733,17.221,True,E&O units at wk 26,lower,worse,330.6,1.0

@@ -1,0 +1,53 @@
+week_no,product_id,demand_to_build,ctb_racks,racks_built,material_short_racks,gating_part,ctb_attainment_pct,gating_part_description,gating_part_supplier
+1,GB300,18,30,18,0,,100.0,,
+2,GB300,22,19,19,3,GB3-BF3,86.4,BlueField-3 B3240 DPU,Supplier A - networking modules
+3,GB300,23,36,23,0,,100.0,,
+4,GB300,19,35,19,0,,100.0,,
+5,GB300,25,16,16,9,GB3-CX8,64.0,ConnectX-8 mezzanine board,Supplier A - networking modules
+6,GB300,28,14,14,14,GB3-CX8,50.0,ConnectX-8 mezzanine board,Supplier A - networking modules
+7,GB300,35,43,33,0,,100.0,,
+8,GB300,20,34,20,0,,100.0,,
+9,GB300,18,34,18,0,,100.0,,
+10,GB300,19,35,19,0,,100.0,,
+11,GB300,16,35,16,0,,100.0,,
+12,GB300,20,40,20,0,,100.0,,
+13,GB300,21,36,21,0,,100.0,,
+14,GB300,19,35,19,0,,100.0,,
+15,GB300,19,31,19,0,,100.0,,
+16,GB300,17,34,17,0,,100.0,,
+17,GB300,19,36,19,0,,100.0,,
+18,GB300,18,17,17,1,GB3-PSU,94.4,PSU 5.5 kW,Supplier E - power shelves and PSUs
+19,GB300,21,18,18,3,GB3-CPL,85.7,Cold plate set (per tray),Supplier C - cold plates
+20,GB300,22,20,20,2,GB3-CPL,90.9,Cold plate set (per tray),Supplier C - cold plates
+21,GB300,22,38,22,0,,100.0,,
+22,GB300,21,37,21,0,,100.0,,
+23,GB300,17,38,17,0,,100.0,,
+24,GB300,17,35,17,0,,100.0,,
+25,GB300,15,40,15,0,,100.0,,
+26,GB300,18,42,18,0,,100.0,,
+1,VR,0,0,0,0,,,,
+2,VR,0,0,0,0,,,,
+3,VR,0,0,0,0,,,,
+4,VR,0,0,0,0,,,,
+5,VR,0,0,0,0,,,,
+6,VR,0,0,0,0,,,,
+7,VR,1,1,0,0,,100.0,,
+8,VR,2,2,2,0,,100.0,,
+9,VR,1,1,1,0,,100.0,,
+10,VR,1,0,0,1,VR2-MANI,0.0,Liquid cooling manifold,Supplier D - CDU and manifolds
+11,VR,3,1,1,2,VR2-BUS,33.3,Busbar 5000 A,Supplier F - busbars
+12,VR,3,2,2,1,VR2-CPL,66.7,Cold plate set rev A (per tray),Supplier C - cold plates
+13,VR,2,2,2,0,,100.0,,
+14,VR,1,1,1,0,,100.0,,
+15,VR,2,1,1,1,VR2-CX9,50.0,ConnectX-9 module (2 SuperNICs),Supplier A - networking modules
+16,VR,3,2,2,1,VR2-E1SB,66.7,E1.S boot drive,Supplier B - storage
+17,VR,3,0,0,3,VR2-PSU,0.0,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs
+18,VR,7,5,5,2,VR2-CDU,71.4,Coolant distribution unit,Supplier D - CDU and manifolds
+19,VR,5,0,0,5,VR2-CPL,0.0,Cold plate set rev A (per tray),Supplier C - cold plates
+20,VR,12,4,4,8,VR2-MANI,33.3,Liquid cooling manifold,Supplier D - CDU and manifolds
+21,VR,14,7,7,7,VR2-NVSW,50.0,NVLink 6 switch tray,Supplier A - networking modules
+22,VR,13,6,6,7,VR2-BUS,46.2,Busbar 5000 A,Supplier F - busbars
+23,VR,14,12,12,2,VR2-BUS,85.7,Busbar 5000 A,Supplier F - busbars
+24,VR,15,3,3,12,VR2-PSU,20.0,PSU 18.3 kW rev A,Supplier E - power shelves and PSUs
+25,VR,25,2,2,23,VR2-MANI,8.0,Liquid cooling manifold,Supplier D - CDU and manifolds
+26,VR,34,19,15,15,VR2-E1SB,55.9,E1.S boot drive,Supplier B - storage

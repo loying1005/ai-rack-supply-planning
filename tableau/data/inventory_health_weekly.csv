@@ -1,0 +1,859 @@
+week_no,part_id,description,product_scope,supply_type,supplier_id,on_hand_mes,on_hand_erp,erp_minus_mes,avg_weekly_need,safety_stock_weeks,safety_stock_units,weeks_of_cover,cover_status,supplier_name
+1,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,345,345,0,350.3,2,701,1.0,Below safety stock,Supplier A - networking modules
+2,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,3,3,0,347.5,2,695,0.0,Below safety stock,Supplier A - networking modules
+3,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,759,759,0,343.4,2,687,2.2,Watch (< 2x safety stock),Supplier A - networking modules
+4,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,666,666,0,346.2,2,692,1.9,Below safety stock,Supplier A - networking modules
+5,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,378,378,0,339.2,2,678,1.1,Below safety stock,Supplier A - networking modules
+6,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,375,375,0,342.0,2,684,1.1,Below safety stock,Supplier A - networking modules
+7,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,219,219,0,335.1,2,670,0.7,Below safety stock,Supplier A - networking modules
+8,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,645,645,0,339.2,2,678,1.9,Below safety stock,Supplier A - networking modules
+9,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,1014,1014,0,343.4,2,687,3.0,Watch (< 2x safety stock),Supplier A - networking modules
+10,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,672,672,0,343.4,2,687,2.0,Below safety stock,Supplier A - networking modules
+11,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,720,720,0,350.3,2,701,2.1,Watch (< 2x safety stock),Supplier A - networking modules
+12,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,600,600,0,343.4,2,687,1.7,Below safety stock,Supplier A - networking modules
+13,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,900,900,0,336.5,2,673,2.7,Watch (< 2x safety stock),Supplier A - networking modules
+14,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,558,558,0,336.5,2,673,1.7,Below safety stock,Supplier A - networking modules
+15,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,216,216,0,339.2,2,678,0.6,Below safety stock,Supplier A - networking modules
+16,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,1023,1023,0,344.8,2,690,3.0,Watch (< 2x safety stock),Supplier A - networking modules
+17,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,1104,1104,0,344.8,2,690,3.2,Watch (< 2x safety stock),Supplier A - networking modules
+18,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,1155,1155,0,348.9,2,698,3.3,Watch (< 2x safety stock),Supplier A - networking modules
+19,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,1131,1131,0,348.9,2,698,3.2,Watch (< 2x safety stock),Supplier A - networking modules
+20,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,771,771,0,350.3,2,701,2.2,Watch (< 2x safety stock),Supplier A - networking modules
+21,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,702,702,0,350.3,2,701,2.0,Watch (< 2x safety stock),Supplier A - networking modules
+22,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,324,324,0,347.5,2,695,0.9,Below safety stock,Supplier A - networking modules
+23,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,411,411,0,347.5,2,695,1.2,Below safety stock,Supplier A - networking modules
+24,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,723,723,0,350.3,2,701,2.1,Watch (< 2x safety stock),Supplier A - networking modules
+25,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,747,747,0,357.2,2,714,2.1,Watch (< 2x safety stock),Supplier A - networking modules
+26,GB3-BF3,BlueField-3 B3240 DPU,GB300,nvidia_specified,SUP-A,1857,1857,0,360.0,2,720,5.2,Healthy,Supplier A - networking modules
+1,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,33,33,0,19.5,2,39,1.7,Below safety stock,Supplier F - busbars
+2,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,58,58,0,19.3,2,39,3.0,Watch (< 2x safety stock),Supplier F - busbars
+3,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,36,36,0,19.1,2,38,1.9,Below safety stock,Supplier F - busbars
+4,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,17,17,0,19.2,2,38,0.9,Below safety stock,Supplier F - busbars
+5,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,26,26,0,18.8,2,38,1.4,Below safety stock,Supplier F - busbars
+6,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,25,25,0,19.0,2,38,1.3,Below safety stock,Supplier F - busbars
+7,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,10,10,0,18.6,2,37,0.5,Below safety stock,Supplier F - busbars
+8,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,31,31,0,18.8,2,38,1.6,Below safety stock,Supplier F - busbars
+9,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,59,59,0,19.1,2,38,3.1,Watch (< 2x safety stock),Supplier F - busbars
+10,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,57,57,0,19.1,2,38,3.0,Watch (< 2x safety stock),Supplier F - busbars
+11,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,41,41,0,19.5,2,39,2.1,Watch (< 2x safety stock),Supplier F - busbars
+12,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,21,21,0,19.1,2,38,1.1,Below safety stock,Supplier F - busbars
+13,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,37,37,0,18.7,2,37,2.0,Below safety stock,Supplier F - busbars
+14,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,37,37,0,18.7,2,37,2.0,Below safety stock,Supplier F - busbars
+15,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,35,35,0,18.8,2,38,1.9,Below safety stock,Supplier F - busbars
+16,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,55,55,0,19.2,2,38,2.9,Watch (< 2x safety stock),Supplier F - busbars
+17,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,58,58,0,19.2,2,38,3.0,Watch (< 2x safety stock),Supplier F - busbars
+18,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,60,60,0,19.4,2,39,3.1,Watch (< 2x safety stock),Supplier F - busbars
+19,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,66,66,0,19.4,2,39,3.4,Watch (< 2x safety stock),Supplier F - busbars
+20,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,65,65,0,19.5,2,39,3.3,Watch (< 2x safety stock),Supplier F - busbars
+21,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,43,43,0,19.5,2,39,2.2,Watch (< 2x safety stock),Supplier F - busbars
+22,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,39,39,0,19.3,2,39,2.0,Watch (< 2x safety stock),Supplier F - busbars
+23,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,43,43,0,19.3,2,39,2.2,Watch (< 2x safety stock),Supplier F - busbars
+24,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,54,54,0,19.5,2,39,2.8,Watch (< 2x safety stock),Supplier F - busbars
+25,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,42,42,0,19.8,2,40,2.1,Watch (< 2x safety stock),Supplier F - busbars
+26,GB3-BUS,Busbar 1400 A,GB300,purchased,SUP-F,42,42,0,20.0,2,40,2.1,Watch (< 2x safety stock),Supplier F - busbars
+1,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,133,133,0,77.8,2,156,1.7,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+2,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,146,146,0,77.2,2,154,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+3,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,143,143,0,76.3,2,153,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+4,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,139,139,0,76.9,2,154,1.8,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+5,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,174,174,0,75.4,2,151,2.3,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+6,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,174,174,0,76.0,2,152,2.3,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+7,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,138,138,0,74.5,2,149,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+8,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,143,143,0,75.4,2,151,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+9,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,152,152,0,76.3,2,153,2.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+10,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,147,147,0,76.3,2,153,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+11,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,160,160,0,77.8,2,156,2.1,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+12,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,135,135,0,76.3,2,153,1.8,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+13,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,143,143,0,74.8,2,150,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+14,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,146,146,0,74.8,2,150,2.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+15,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,139,139,0,75.4,2,151,1.8,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+16,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,146,146,0,76.6,2,153,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+17,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,157,157,0,76.6,2,153,2.0,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+18,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,167,167,0,77.5,2,155,2.2,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+19,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,164,164,0,77.5,2,155,2.1,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+20,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,159,159,0,77.8,2,156,2.0,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+21,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,156,156,0,77.8,2,156,2.0,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+22,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,153,153,0,77.2,2,154,2.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+23,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,171,171,0,77.2,2,154,2.2,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+24,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,161,161,0,77.8,2,156,2.1,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+25,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,167,167,0,79.4,2,159,2.1,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+26,GB3-CART,NVLink cable cartridge,GB300,nvidia_supplied,SUP-NV,166,166,0,80.0,2,160,2.1,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+1,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,12,12,0,19.5,2,39,0.6,Below safety stock,Supplier D - CDU and manifolds
+2,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,15,15,0,19.3,2,39,0.8,Below safety stock,Supplier D - CDU and manifolds
+3,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,13,13,0,19.1,2,38,0.7,Below safety stock,Supplier D - CDU and manifolds
+4,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,37,37,0,19.2,2,38,1.9,Below safety stock,Supplier D - CDU and manifolds
+5,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,39,39,0,18.8,2,38,2.1,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+6,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,43,43,0,19.0,2,38,2.3,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+7,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,34,34,0,18.6,2,37,1.8,Below safety stock,Supplier D - CDU and manifolds
+8,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,14,14,0,18.8,2,38,0.7,Below safety stock,Supplier D - CDU and manifolds
+9,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,18,18,0,19.1,2,38,0.9,Below safety stock,Supplier D - CDU and manifolds
+10,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,22,22,0,19.1,2,38,1.2,Below safety stock,Supplier D - CDU and manifolds
+11,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,38,38,0,19.5,2,39,2.0,Below safety stock,Supplier D - CDU and manifolds
+12,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,36,36,0,19.1,2,38,1.9,Below safety stock,Supplier D - CDU and manifolds
+13,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,36,36,0,18.7,2,37,1.9,Below safety stock,Supplier D - CDU and manifolds
+14,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,36,36,0,18.7,2,37,1.9,Below safety stock,Supplier D - CDU and manifolds
+15,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,38,38,0,18.8,2,38,2.0,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+16,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,39,39,0,19.2,2,38,2.0,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+17,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,35,35,0,19.2,2,38,1.8,Below safety stock,Supplier D - CDU and manifolds
+18,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,39,39,0,19.4,2,39,2.0,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+19,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,46,46,0,19.4,2,39,2.4,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+20,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,42,42,0,19.5,2,39,2.2,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+21,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,41,41,0,19.5,2,39,2.1,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+22,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,43,43,0,19.3,2,39,2.2,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+23,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,40,40,0,19.3,2,39,2.1,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+24,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,61,61,0,19.5,2,39,3.1,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+25,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,68,68,0,19.8,2,40,3.4,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+26,GB3-CDU,Coolant distribution unit,GB300,purchased,SUP-D,68,68,0,20.0,2,40,3.4,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+1,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,594,594,0,350.3,2,701,1.7,Below safety stock,Supplier G - chassis and rack frames
+2,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,657,657,0,347.5,2,695,1.9,Below safety stock,Supplier G - chassis and rack frames
+3,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,1005,1005,0,343.4,2,687,2.9,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+4,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,663,663,0,346.2,2,692,1.9,Below safety stock,Supplier G - chassis and rack frames
+5,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,777,777,0,339.2,2,678,2.3,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+6,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,774,774,0,342.0,2,684,2.3,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+7,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,618,618,0,335.1,2,670,1.8,Below safety stock,Supplier G - chassis and rack frames
+8,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,258,258,0,339.2,2,678,0.8,Below safety stock,Supplier G - chassis and rack frames
+9,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,627,627,0,343.4,2,687,1.8,Below safety stock,Supplier G - chassis and rack frames
+10,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,1356,1356,0,343.4,2,687,3.9,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+11,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,1068,1068,0,350.3,2,701,3.0,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+12,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,948,948,0,343.4,2,687,2.8,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+13,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,627,627,0,336.5,2,673,1.9,Below safety stock,Supplier G - chassis and rack frames
+14,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,651,651,0,336.5,2,673,1.9,Below safety stock,Supplier G - chassis and rack frames
+15,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,618,618,0,339.2,2,678,1.8,Below safety stock,Supplier G - chassis and rack frames
+16,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,654,654,0,344.8,2,690,1.9,Below safety stock,Supplier G - chassis and rack frames
+17,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,312,312,0,344.8,2,690,0.9,Below safety stock,Supplier G - chassis and rack frames
+18,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,363,363,0,348.9,2,698,1.0,Below safety stock,Supplier G - chassis and rack frames
+19,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,732,732,0,348.9,2,698,2.1,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+20,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,1098,1098,0,350.3,2,701,3.1,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+21,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,1089,702,-387,350.3,2,701,3.1,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+22,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,711,324,-387,347.5,2,695,2.0,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+23,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,798,798,0,347.5,2,695,2.3,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+24,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,747,747,0,350.3,2,701,2.1,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+25,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,771,771,0,357.2,2,714,2.2,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+26,GB3-CHAS,Compute tray chassis,GB300,purchased,SUP-G,447,447,0,360.0,2,720,1.2,Below safety stock,Supplier G - chassis and rack frames
+1,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,680,680,0,350.3,2,701,1.9,Below safety stock,Supplier C - cold plates
+2,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,664,664,0,347.5,2,695,1.9,Below safety stock,Supplier C - cold plates
+3,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,644,644,0,343.4,2,687,1.9,Below safety stock,Supplier C - cold plates
+4,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,642,642,0,346.2,2,692,1.9,Below safety stock,Supplier C - cold plates
+5,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,678,678,0,339.2,2,678,2.0,Below safety stock,Supplier C - cold plates
+6,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,722,722,0,342.0,2,684,2.1,Watch (< 2x safety stock),Supplier C - cold plates
+7,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,570,570,0,335.1,2,670,1.7,Below safety stock,Supplier C - cold plates
+8,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,588,588,0,339.2,2,678,1.7,Below safety stock,Supplier C - cold plates
+9,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,621,621,0,343.4,2,687,1.8,Below safety stock,Supplier C - cold plates
+10,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,679,679,0,343.4,2,687,2.0,Below safety stock,Supplier C - cold plates
+11,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,987,987,0,350.3,2,701,2.8,Watch (< 2x safety stock),Supplier C - cold plates
+12,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,1008,1008,0,343.4,2,687,2.9,Watch (< 2x safety stock),Supplier C - cold plates
+13,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,674,674,0,336.5,2,673,2.0,Watch (< 2x safety stock),Supplier C - cold plates
+14,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,656,656,0,336.5,2,673,1.9,Below safety stock,Supplier C - cold plates
+15,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,650,650,0,339.2,2,678,1.9,Below safety stock,Supplier C - cold plates
+16,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,737,737,0,344.8,2,690,2.1,Watch (< 2x safety stock),Supplier C - cold plates
+17,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,639,639,0,344.8,2,690,1.9,Below safety stock,Supplier C - cold plates
+18,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,333,333,0,348.9,2,698,1.0,Below safety stock,Supplier C - cold plates
+19,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,9,9,0,348.9,2,698,0.0,Below safety stock,Supplier C - cold plates
+20,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,13,13,0,350.3,2,701,0.0,Below safety stock,Supplier C - cold plates
+21,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,292,292,0,350.3,2,701,0.8,Below safety stock,Supplier C - cold plates
+22,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,746,746,0,347.5,2,695,2.1,Watch (< 2x safety stock),Supplier C - cold plates
+23,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,440,440,0,347.5,2,695,1.3,Below safety stock,Supplier C - cold plates
+24,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,447,447,0,350.3,2,701,1.3,Below safety stock,Supplier C - cold plates
+25,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,828,828,0,357.2,2,714,2.3,Watch (< 2x safety stock),Supplier C - cold plates
+26,GB3-CPL,Cold plate set (per tray),GB300,purchased,SUP-C,869,869,0,360.0,2,720,2.4,Watch (< 2x safety stock),Supplier C - cold plates
+1,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,540,540,0,700.6,2,1401,0.8,Below safety stock,Supplier A - networking modules
+2,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,666,666,0,695.1,2,1390,1.0,Below safety stock,Supplier A - networking modules
+3,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,1284,1284,0,686.8,2,1374,1.9,Below safety stock,Supplier A - networking modules
+4,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,600,600,0,692.3,2,1385,0.9,Below safety stock,Supplier A - networking modules
+5,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,24,24,0,678.5,2,1357,0.0,Below safety stock,Supplier A - networking modules
+6,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,18,18,0,684.0,2,1368,0.0,Below safety stock,Supplier A - networking modules
+7,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,1236,1236,0,670.2,2,1340,1.8,Below safety stock,Supplier A - networking modules
+8,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,516,516,0,678.5,2,1357,0.8,Below safety stock,Supplier A - networking modules
+9,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,600,600,0,686.8,2,1374,0.9,Below safety stock,Supplier A - networking modules
+10,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,1314,1314,0,686.8,2,1374,1.9,Below safety stock,Supplier A - networking modules
+11,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,1440,1440,0,700.6,2,1401,2.1,Watch (< 2x safety stock),Supplier A - networking modules
+12,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,720,720,0,686.8,2,1374,1.0,Below safety stock,Supplier A - networking modules
+13,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,822,822,0,672.9,2,1346,1.2,Below safety stock,Supplier A - networking modules
+14,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,822,822,0,672.9,2,1346,1.2,Below safety stock,Supplier A - networking modules
+15,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,1266,1266,0,678.5,2,1357,1.9,Below safety stock,Supplier A - networking modules
+16,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,1950,1950,0,689.5,2,1379,2.8,Watch (< 2x safety stock),Supplier A - networking modules
+17,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,2940,2940,0,689.5,2,1379,4.3,Healthy,Supplier A - networking modules
+18,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,3042,3042,0,697.8,2,1396,4.4,Healthy,Supplier A - networking modules
+19,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,2394,2394,0,697.8,2,1396,3.4,Watch (< 2x safety stock),Supplier A - networking modules
+20,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,2196,2196,0,700.6,2,1401,3.1,Watch (< 2x safety stock),Supplier A - networking modules
+21,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,2178,2178,0,700.6,2,1401,3.1,Watch (< 2x safety stock),Supplier A - networking modules
+22,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,1422,1422,0,695.1,2,1390,2.0,Watch (< 2x safety stock),Supplier A - networking modules
+23,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,1548,1548,0,695.1,2,1390,2.2,Watch (< 2x safety stock),Supplier A - networking modules
+24,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,936,936,0,700.6,2,1401,1.3,Below safety stock,Supplier A - networking modules
+25,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,2622,2622,0,714.5,2,1429,3.7,Watch (< 2x safety stock),Supplier A - networking modules
+26,GB3-CX8,ConnectX-8 mezzanine board,GB300,nvidia_specified,SUP-A,2616,2616,0,720.0,2,1440,3.6,Watch (< 2x safety stock),Supplier A - networking modules
+1,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2376,2376,0,1401.2,2,2802,1.7,Below safety stock,Supplier B - storage
+2,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2628,2628,0,1390.2,2,2780,1.9,Below safety stock,Supplier B - storage
+3,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2568,2568,0,1373.5,2,2747,1.9,Below safety stock,Supplier B - storage
+4,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,3960,3960,0,1384.6,2,2769,2.9,Watch (< 2x safety stock),Supplier B - storage
+5,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,6504,6504,0,1356.9,2,2714,4.8,Healthy,Supplier B - storage
+6,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,6492,6492,0,1368.0,2,2736,4.7,Healthy,Supplier B - storage
+7,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,4116,4116,0,1340.3,2,2681,3.1,Watch (< 2x safety stock),Supplier B - storage
+8,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2676,2676,0,1356.9,2,2714,2.0,Below safety stock,Supplier B - storage
+9,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2748,2748,0,1373.5,2,2747,2.0,Watch (< 2x safety stock),Supplier B - storage
+10,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,4116,4116,0,1373.5,2,2747,3.0,Watch (< 2x safety stock),Supplier B - storage
+11,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,4368,4368,0,1401.2,2,2802,3.1,Watch (< 2x safety stock),Supplier B - storage
+12,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,3888,3888,0,1373.5,2,2747,2.8,Watch (< 2x safety stock),Supplier B - storage
+13,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2604,2604,0,1345.8,2,2692,1.9,Below safety stock,Supplier B - storage
+14,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,1236,1236,0,1345.8,2,2692,0.9,Below safety stock,Supplier B - storage
+15,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2472,2472,0,1356.9,2,2714,1.8,Below safety stock,Supplier B - storage
+16,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2616,2616,0,1379.1,2,2758,1.9,Below safety stock,Supplier B - storage
+17,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2820,2820,0,1379.1,2,2758,2.0,Watch (< 2x safety stock),Supplier B - storage
+18,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,3024,3024,0,1395.7,2,2791,2.2,Watch (< 2x safety stock),Supplier B - storage
+19,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2928,2928,0,1395.7,2,2791,2.1,Watch (< 2x safety stock),Supplier B - storage
+20,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2844,2844,0,1401.2,2,2802,2.0,Watch (< 2x safety stock),Supplier B - storage
+21,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2808,2808,0,1401.2,2,2802,2.0,Watch (< 2x safety stock),Supplier B - storage
+22,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2748,2748,0,1390.2,2,2780,2.0,Below safety stock,Supplier B - storage
+23,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,3096,3096,0,1390.2,2,2780,2.2,Watch (< 2x safety stock),Supplier B - storage
+24,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,2892,2892,0,1401.2,2,2802,2.1,Watch (< 2x safety stock),Supplier B - storage
+25,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,1812,1812,0,1428.9,2,2858,1.3,Below safety stock,Supplier B - storage
+26,GB3-E1S,E1.S NVMe drive,GB300,purchased,SUP-B,4344,4344,0,1440.0,2,2880,3.0,Watch (< 2x safety stock),Supplier B - storage
+1,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,33,33,0,19.5,2,39,1.7,Below safety stock,Supplier G - chassis and rack frames
+2,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,37,37,0,19.3,2,39,1.9,Below safety stock,Supplier G - chassis and rack frames
+3,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,36,36,0,19.1,2,38,1.9,Below safety stock,Supplier G - chassis and rack frames
+4,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,35,35,0,19.2,2,38,1.8,Below safety stock,Supplier G - chassis and rack frames
+5,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,44,44,0,18.8,2,38,2.3,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+6,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,43,43,0,19.0,2,38,2.3,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+7,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,35,35,0,18.6,2,37,1.9,Below safety stock,Supplier G - chassis and rack frames
+8,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,36,36,0,18.8,2,38,1.9,Below safety stock,Supplier G - chassis and rack frames
+9,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,18,18,0,19.1,2,38,0.9,Below safety stock,Supplier G - chassis and rack frames
+10,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,16,16,0,19.1,2,38,0.8,Below safety stock,Supplier G - chassis and rack frames
+11,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,19,19,0,19.5,2,39,1.0,Below safety stock,Supplier G - chassis and rack frames
+12,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,34,34,0,19.1,2,38,1.8,Below safety stock,Supplier G - chassis and rack frames
+13,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,37,37,0,18.7,2,37,2.0,Below safety stock,Supplier G - chassis and rack frames
+14,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,37,37,0,18.7,2,37,2.0,Below safety stock,Supplier G - chassis and rack frames
+15,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,35,35,0,18.8,2,38,1.9,Below safety stock,Supplier G - chassis and rack frames
+16,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,37,37,0,19.2,2,38,1.9,Below safety stock,Supplier G - chassis and rack frames
+17,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,40,40,0,19.2,2,38,2.1,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+18,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,42,42,0,19.4,2,39,2.2,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+19,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,41,41,0,19.4,2,39,2.1,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+20,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,40,40,0,19.5,2,39,2.1,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+21,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,60,60,0,19.5,2,39,3.1,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+22,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,60,60,0,19.3,2,39,3.1,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+23,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,64,64,0,19.3,2,39,3.3,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+24,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,47,47,0,19.5,2,39,2.4,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+25,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,42,42,0,19.8,2,40,2.1,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+26,GB3-FRAME,48U MGX rack frame,GB300,purchased,SUP-G,42,42,0,20.0,2,40,2.1,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+1,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1199,1199,0,700.6,2,1401,1.7,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+2,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1310,1310,0,695.1,2,1390,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+3,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1280,1280,0,686.8,2,1374,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+4,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1246,1246,0,692.3,2,1385,1.8,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+5,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1557,1557,0,678.5,2,1357,2.3,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+6,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1562,1562,0,684.0,2,1368,2.3,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+7,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1231,1231,0,670.2,2,1340,1.8,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+8,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1286,1286,0,678.5,2,1357,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+9,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1370,1370,0,686.8,2,1374,2.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+10,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1320,1320,0,686.8,2,1374,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+11,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1441,1441,0,700.6,2,1401,2.1,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+12,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1209,1209,0,686.8,2,1374,1.8,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+13,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1286,1286,0,672.9,2,1346,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+14,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1307,1307,0,672.9,2,1346,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+15,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1246,1246,0,678.5,2,1357,1.8,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+16,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1307,1307,0,689.5,2,1379,1.9,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+17,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1415,1415,0,689.5,2,1379,2.1,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+18,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1503,1503,0,697.8,2,1396,2.2,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+19,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1477,1477,0,697.8,2,1396,2.1,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+20,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1428,1428,0,700.6,2,1401,2.0,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+21,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1402,1402,0,700.6,2,1401,2.0,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+22,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1369,1369,0,695.1,2,1390,2.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+23,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1543,1543,0,695.1,2,1390,2.2,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+24,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1445,1445,0,700.6,2,1401,2.1,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+25,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1506,1506,0,714.5,2,1429,2.1,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+26,GB3-HPM,GB300 host processor board (1 Grace + 2 B300),GB300,nvidia_supplied,SUP-NV,1492,1492,0,720.0,2,1440,2.1,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+1,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,594,594,0,350.3,2,701,1.7,Below safety stock,Supplier B - storage
+2,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,252,252,0,347.5,2,695,0.7,Below safety stock,Supplier B - storage
+3,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,1008,1008,0,343.4,2,687,2.9,Watch (< 2x safety stock),Supplier B - storage
+4,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,987,987,0,346.2,2,692,2.9,Watch (< 2x safety stock),Supplier B - storage
+5,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,777,777,0,339.2,2,678,2.3,Watch (< 2x safety stock),Supplier B - storage
+6,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,525,525,0,342.0,2,684,1.5,Below safety stock,Supplier B - storage
+7,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,759,759,0,335.1,2,670,2.3,Watch (< 2x safety stock),Supplier B - storage
+8,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,1386,1386,0,339.2,2,678,4.1,Healthy,Supplier B - storage
+9,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,1428,1428,0,343.4,2,687,4.2,Healthy,Supplier B - storage
+10,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,1086,1086,0,343.4,2,687,3.2,Watch (< 2x safety stock),Supplier B - storage
+11,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,798,798,0,350.3,2,701,2.3,Watch (< 2x safety stock),Supplier B - storage
+12,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,600,600,0,343.4,2,687,1.7,Below safety stock,Supplier B - storage
+13,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,651,651,0,336.5,2,673,1.9,Below safety stock,Supplier B - storage
+14,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,1422,1422,0,336.5,2,673,4.2,Healthy,Supplier B - storage
+15,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,1080,1080,0,339.2,2,678,3.2,Watch (< 2x safety stock),Supplier B - storage
+16,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,774,774,0,344.8,2,690,2.2,Watch (< 2x safety stock),Supplier B - storage
+17,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,705,705,0,344.8,2,690,2.0,Watch (< 2x safety stock),Supplier B - storage
+18,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,1005,1005,0,348.9,2,698,2.9,Watch (< 2x safety stock),Supplier B - storage
+19,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,981,981,0,348.9,2,698,2.8,Watch (< 2x safety stock),Supplier B - storage
+20,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,711,711,0,350.3,2,701,2.0,Watch (< 2x safety stock),Supplier B - storage
+21,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,702,702,0,350.3,2,701,2.0,Watch (< 2x safety stock),Supplier B - storage
+22,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,687,687,0,347.5,2,695,2.0,Below safety stock,Supplier B - storage
+23,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,381,381,0,347.5,2,695,1.1,Below safety stock,Supplier B - storage
+24,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,330,330,0,350.3,2,701,0.9,Below safety stock,Supplier B - storage
+25,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,747,747,0,357.2,2,714,2.1,Watch (< 2x safety stock),Supplier B - storage
+26,GB3-M2,M.2 NVMe boot drive,GB300,purchased,SUP-B,744,744,0,360.0,2,720,2.1,Watch (< 2x safety stock),Supplier B - storage
+1,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,32,32,0,38.9,2,78,0.8,Below safety stock,Supplier D - CDU and manifolds
+2,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,73,73,0,38.6,2,77,1.9,Below safety stock,Supplier D - CDU and manifolds
+3,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,68,68,0,38.2,2,76,1.8,Below safety stock,Supplier D - CDU and manifolds
+4,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,67,67,0,38.5,2,77,1.7,Below safety stock,Supplier D - CDU and manifolds
+5,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,80,80,0,37.7,2,75,2.1,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+6,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,88,88,0,38.0,2,76,2.3,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+7,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,68,68,0,37.2,2,74,1.8,Below safety stock,Supplier D - CDU and manifolds
+8,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,70,70,0,37.7,2,75,1.9,Below safety stock,Supplier D - CDU and manifolds
+9,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,66,66,0,38.2,2,76,1.7,Below safety stock,Supplier D - CDU and manifolds
+10,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,68,68,0,38.2,2,76,1.8,Below safety stock,Supplier D - CDU and manifolds
+11,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,76,76,0,38.9,2,78,2.0,Below safety stock,Supplier D - CDU and manifolds
+12,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,73,73,0,38.2,2,76,1.9,Below safety stock,Supplier D - CDU and manifolds
+13,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,31,31,0,37.4,2,75,0.8,Below safety stock,Supplier D - CDU and manifolds
+14,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,33,33,0,37.4,2,75,0.9,Below safety stock,Supplier D - CDU and manifolds
+15,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,66,66,0,37.7,2,75,1.8,Below safety stock,Supplier D - CDU and manifolds
+16,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,72,72,0,38.3,2,77,1.9,Below safety stock,Supplier D - CDU and manifolds
+17,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,79,79,0,38.3,2,77,2.1,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+18,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,79,79,0,38.8,2,78,2.0,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+19,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,87,87,0,38.8,2,78,2.2,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+20,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,93,93,0,38.9,2,78,2.4,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+21,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,78,78,0,38.9,2,78,2.0,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+22,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,114,114,0,38.6,2,77,3.0,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+23,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,80,80,0,38.6,2,77,2.1,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+24,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,84,84,0,38.9,2,78,2.2,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+25,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,96,96,0,39.7,2,79,2.4,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+26,GB3-MANI,Liquid cooling manifold,GB300,purchased,SUP-D,105,105,0,40.0,2,80,2.6,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+1,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,297,297,0,175.2,2,350,1.7,Below safety stock,Supplier A - networking modules
+2,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,329,329,0,173.8,2,348,1.9,Below safety stock,Supplier A - networking modules
+3,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,122,122,0,171.7,2,343,0.7,Below safety stock,Supplier A - networking modules
+4,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,311,311,0,173.1,2,346,1.8,Below safety stock,Supplier A - networking modules
+5,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,389,389,0,169.6,2,339,2.3,Watch (< 2x safety stock),Supplier A - networking modules
+6,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,387,387,0,171.0,2,342,2.3,Watch (< 2x safety stock),Supplier A - networking modules
+7,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,309,309,0,167.5,2,335,1.8,Below safety stock,Supplier A - networking modules
+8,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,323,323,0,169.6,2,339,1.9,Below safety stock,Supplier A - networking modules
+9,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,344,344,0,171.7,2,343,2.0,Watch (< 2x safety stock),Supplier A - networking modules
+10,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,329,329,0,171.7,2,343,1.9,Below safety stock,Supplier A - networking modules
+11,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,360,360,0,175.2,2,350,2.1,Watch (< 2x safety stock),Supplier A - networking modules
+12,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,180,180,0,171.7,2,343,1.0,Below safety stock,Supplier A - networking modules
+13,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,326,326,0,168.2,2,336,1.9,Below safety stock,Supplier A - networking modules
+14,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,155,155,0,168.2,2,336,0.9,Below safety stock,Supplier A - networking modules
+15,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,337,337,0,169.6,2,339,2.0,Below safety stock,Supplier A - networking modules
+16,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,355,355,0,172.4,2,345,2.1,Watch (< 2x safety stock),Supplier A - networking modules
+17,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,353,353,0,172.4,2,345,2.0,Watch (< 2x safety stock),Supplier A - networking modules
+18,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,378,378,0,174.5,2,349,2.2,Watch (< 2x safety stock),Supplier A - networking modules
+19,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,366,366,0,174.5,2,349,2.1,Watch (< 2x safety stock),Supplier A - networking modules
+20,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,356,356,0,175.2,2,350,2.0,Watch (< 2x safety stock),Supplier A - networking modules
+21,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,158,158,0,175.2,2,350,0.9,Below safety stock,Supplier A - networking modules
+22,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,151,151,0,173.8,2,348,0.9,Below safety stock,Supplier A - networking modules
+23,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,387,387,0,173.8,2,348,2.2,Watch (< 2x safety stock),Supplier A - networking modules
+24,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,482,482,0,175.2,2,350,2.8,Watch (< 2x safety stock),Supplier A - networking modules
+25,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,374,374,0,178.6,2,357,2.1,Watch (< 2x safety stock),Supplier A - networking modules
+26,GB3-NVSW,NVLink 5 switch tray,GB300,nvidia_specified,SUP-A,543,543,0,180.0,2,360,3.0,Watch (< 2x safety stock),Supplier A - networking modules
+1,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,264,264,0,155.7,2,311,1.7,Below safety stock,Supplier E - power shelves and PSUs
+2,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,292,292,0,154.5,2,309,1.9,Below safety stock,Supplier E - power shelves and PSUs
+3,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,286,286,0,152.6,2,305,1.9,Below safety stock,Supplier E - power shelves and PSUs
+4,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,276,276,0,153.8,2,308,1.8,Below safety stock,Supplier E - power shelves and PSUs
+5,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,346,346,0,150.8,2,302,2.3,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+6,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,344,344,0,152.0,2,304,2.3,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+7,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,448,448,0,148.9,2,298,3.0,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+8,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,460,460,0,150.8,2,302,3.1,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+9,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,316,316,0,152.6,2,305,2.1,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+10,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,292,292,0,152.6,2,305,1.9,Below safety stock,Supplier E - power shelves and PSUs
+11,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,320,164,-156,155.7,2,311,2.1,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+12,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,160,4,-156,152.6,2,305,1.0,Below safety stock,Supplier E - power shelves and PSUs
+13,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,290,290,0,149.5,2,299,1.9,Below safety stock,Supplier E - power shelves and PSUs
+14,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,290,290,0,149.5,2,299,1.9,Below safety stock,Supplier E - power shelves and PSUs
+15,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,275,275,0,150.8,2,302,1.8,Below safety stock,Supplier E - power shelves and PSUs
+16,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,139,139,0,153.2,2,306,0.9,Below safety stock,Supplier E - power shelves and PSUs
+17,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,162,162,0,153.2,2,306,1.1,Below safety stock,Supplier E - power shelves and PSUs
+18,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,336,336,0,155.1,2,310,2.2,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+19,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,326,326,0,155.1,2,310,2.1,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+20,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,316,316,0,155.7,2,311,2.0,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+21,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,312,312,0,155.7,2,311,2.0,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+22,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,306,306,0,154.5,2,309,2.0,Below safety stock,Supplier E - power shelves and PSUs
+23,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,344,344,0,154.5,2,309,2.2,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+24,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,429,429,0,155.7,2,311,2.8,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+25,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,332,332,0,158.8,2,318,2.1,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+26,GB3-PSHELF,Power shelf 33 kW,GB300,purchased,SUP-E,331,331,0,160.0,2,320,2.1,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+1,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,1584,1584,0,934.2,2,1868,1.7,Below safety stock,Supplier E - power shelves and PSUs
+2,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,1752,1752,0,926.8,2,1854,1.9,Below safety stock,Supplier E - power shelves and PSUs
+3,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,2680,2680,0,915.7,2,1831,2.9,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+4,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,3608,3608,0,923.1,2,1846,3.9,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+5,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,2840,2840,0,904.6,2,1809,3.1,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+6,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,2168,2168,0,912.0,2,1824,2.4,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+7,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,1448,1448,0,893.5,2,1787,1.6,Below safety stock,Supplier E - power shelves and PSUs
+8,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,2656,2656,0,904.6,2,1809,2.9,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+9,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,2762,2768,6,915.7,2,1831,3.0,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+10,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,3674,3680,6,915.7,2,1831,4.0,Healthy,Supplier E - power shelves and PSUs
+11,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,2906,2912,6,934.2,2,1868,3.1,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+12,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,2586,2592,6,915.7,2,1831,2.8,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+13,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,1730,1736,6,897.2,2,1794,1.9,Below safety stock,Supplier E - power shelves and PSUs
+14,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,1730,1736,6,897.2,2,1794,1.9,Below safety stock,Supplier E - power shelves and PSUs
+15,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,818,824,6,904.6,2,1809,0.9,Below safety stock,Supplier E - power shelves and PSUs
+16,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,914,920,6,919.4,2,1839,1.0,Below safety stock,Supplier E - power shelves and PSUs
+17,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,826,832,6,919.4,2,1839,0.9,Below safety stock,Supplier E - power shelves and PSUs
+18,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,10,16,6,930.5,2,1861,0.0,Below safety stock,Supplier E - power shelves and PSUs
+19,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,898,904,6,930.5,2,1861,1.0,Below safety stock,Supplier E - power shelves and PSUs
+20,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,1890,1896,6,934.2,2,1868,2.0,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+21,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,834,840,6,934.2,2,1868,0.9,Below safety stock,Supplier E - power shelves and PSUs
+22,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,1832,1838,6,926.8,2,1854,2.0,Below safety stock,Supplier E - power shelves and PSUs
+23,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,2064,2070,6,926.8,2,1854,2.2,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+24,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,1928,1934,6,934.2,2,1868,2.1,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+25,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,1208,1214,6,952.6,2,1905,1.3,Below safety stock,Supplier E - power shelves and PSUs
+26,GB3-PSU,PSU 5.5 kW,GB300,purchased,SUP-E,1200,1206,6,960.0,2,1920,1.3,Below safety stock,Supplier E - power shelves and PSUs
+1,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,66,66,0,40.3,2,81,1.6,Below safety stock,Supplier A - networking modules
+2,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,73,73,0,40.3,2,81,1.8,Below safety stock,Supplier A - networking modules
+3,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,72,72,0,40.2,2,80,1.8,Below safety stock,Supplier A - networking modules
+4,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,69,69,0,40.9,2,82,1.7,Below safety stock,Supplier A - networking modules
+5,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,87,87,0,40.6,2,81,2.1,Watch (< 2x safety stock),Supplier A - networking modules
+6,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,86,86,0,41.5,2,83,2.1,Watch (< 2x safety stock),Supplier A - networking modules
+7,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,71,71,0,41.5,2,83,1.7,Below safety stock,Supplier A - networking modules
+8,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,73,73,0,43.1,2,86,1.7,Below safety stock,Supplier A - networking modules
+9,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,114,114,0,44.3,2,89,2.6,Watch (< 2x safety stock),Supplier A - networking modules
+10,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,113,113,0,45.4,2,91,2.5,Watch (< 2x safety stock),Supplier A - networking modules
+11,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,86,86,0,47.7,2,95,1.8,Below safety stock,Supplier A - networking modules
+12,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,71,71,0,47.8,2,96,1.5,Below safety stock,Supplier A - networking modules
+13,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,75,75,0,48.8,2,98,1.5,Below safety stock,Supplier A - networking modules
+14,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,76,76,0,50.0,2,100,1.5,Below safety stock,Supplier A - networking modules
+15,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,75,75,0,50.8,2,102,1.5,Below safety stock,Supplier A - networking modules
+16,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,79,79,0,52.0,2,104,1.5,Below safety stock,Supplier A - networking modules
+17,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,92,92,0,53.7,2,107,1.7,Below safety stock,Supplier A - networking modules
+18,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,95,95,0,55.2,2,110,1.7,Below safety stock,Supplier A - networking modules
+19,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,101,101,0,55.8,2,112,1.8,Below safety stock,Supplier A - networking modules
+20,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,53,53,0,55.5,2,111,1.0,Below safety stock,Supplier A - networking modules
+21,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,108,108,0,56.0,2,112,1.9,Below safety stock,Supplier A - networking modules
+22,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,108,108,0,56.3,2,113,1.9,Below safety stock,Supplier A - networking modules
+23,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,50,50,0,56.8,2,114,0.9,Below safety stock,Supplier A - networking modules
+24,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,59,59,0,56.9,2,114,1.0,Below safety stock,Supplier A - networking modules
+25,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,83,83,0,57.4,2,115,1.4,Below safety stock,Supplier A - networking modules
+26,SH-SN2201,SN2201 OOB management switch (MSN2201-CSMRC),SHARED,nvidia_specified,SUP-A,149,149,0,57.8,2,116,2.6,Watch (< 2x safety stock),Supplier A - networking modules
+1,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,0,0,0,12.5,2,25,0.0,Below safety stock,Supplier A - networking modules
+2,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,0,0,0,15.2,2,30,0.0,Below safety stock,Supplier A - networking modules
+3,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,0,0,0,18.0,2,36,0.0,Below safety stock,Supplier A - networking modules
+4,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,0,0,0,22.2,2,44,0.0,Below safety stock,Supplier A - networking modules
+5,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,0,0,0,26.3,2,53,0.0,Below safety stock,Supplier A - networking modules
+6,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,0,0,0,31.8,2,64,0.0,Below safety stock,Supplier A - networking modules
+7,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,21,21,0,38.8,2,78,0.5,Below safety stock,Supplier A - networking modules
+8,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,6,6,0,48.5,2,97,0.1,Below safety stock,Supplier A - networking modules
+9,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,9,9,0,55.4,2,111,0.2,Below safety stock,Supplier A - networking modules
+10,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,30,30,0,65.1,2,130,0.5,Below safety stock,Supplier A - networking modules
+11,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,54,54,0,78.9,2,158,0.7,Below safety stock,Supplier A - networking modules
+12,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,18,18,0,87.2,2,174,0.2,Below safety stock,Supplier A - networking modules
+13,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,24,24,0,102.5,2,205,0.2,Below safety stock,Supplier A - networking modules
+14,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,27,27,0,113.5,2,227,0.2,Below safety stock,Supplier A - networking modules
+15,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,51,51,0,117.7,2,235,0.4,Below safety stock,Supplier A - networking modules
+16,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,57,57,0,123.2,2,246,0.5,Below safety stock,Supplier A - networking modules
+17,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,57,57,0,138.5,2,277,0.4,Below safety stock,Supplier A - networking modules
+18,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,93,93,0,148.2,2,296,0.6,Below safety stock,Supplier A - networking modules
+19,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,177,177,0,153.7,2,307,1.2,Below safety stock,Supplier A - networking modules
+20,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,225,225,0,149.5,2,299,1.5,Below safety stock,Supplier A - networking modules
+21,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,264,264,0,153.7,2,307,1.7,Below safety stock,Supplier A - networking modules
+22,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,282,282,0,159.2,2,318,1.8,Below safety stock,Supplier A - networking modules
+23,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,252,252,0,163.4,2,327,1.5,Below safety stock,Supplier A - networking modules
+24,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,198,198,0,162.0,2,324,1.2,Below safety stock,Supplier A - networking modules
+25,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,570,570,0,159.2,2,318,3.6,Watch (< 2x safety stock),Supplier A - networking modules
+26,VR2-BF4,BlueField-4 B4240V DPU,VR,nvidia_specified,SUP-A,300,300,0,160.6,2,321,1.9,Below safety stock,Supplier A - networking modules
+1,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,0,0,0,0.7,2,1,0.0,Below safety stock,Supplier F - busbars
+2,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,0,0,0,0.8,2,2,0.0,Below safety stock,Supplier F - busbars
+3,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,0,0,0,1.0,2,2,0.0,Below safety stock,Supplier F - busbars
+4,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,0,0,0,1.2,2,2,0.0,Below safety stock,Supplier F - busbars
+5,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,0,0,0,1.5,2,3,0.0,Below safety stock,Supplier F - busbars
+6,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,0,0,0,1.8,2,4,0.0,Below safety stock,Supplier F - busbars
+7,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,2,2,0,2.2,2,4,0.9,Below safety stock,Supplier F - busbars
+8,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,1,1,0,2.7,2,5,0.4,Below safety stock,Supplier F - busbars
+9,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,1,0,-1,3.1,2,6,0.3,Below safety stock,Supplier F - busbars
+10,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,1,0,-1,3.6,2,7,0.3,Below safety stock,Supplier F - busbars
+11,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,0,0,0,4.4,2,9,0.0,Below safety stock,Supplier F - busbars
+12,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,2,2,0,4.8,2,10,0.4,Below safety stock,Supplier F - busbars
+13,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,1,1,0,5.7,2,11,0.2,Below safety stock,Supplier F - busbars
+14,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,1,1,0,6.3,2,13,0.2,Below safety stock,Supplier F - busbars
+15,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,3,3,0,6.5,2,13,0.5,Below safety stock,Supplier F - busbars
+16,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,4,4,0,6.8,2,14,0.6,Below safety stock,Supplier F - busbars
+17,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,7,7,0,7.7,2,15,0.9,Below safety stock,Supplier F - busbars
+18,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,6,6,0,8.2,2,16,0.7,Below safety stock,Supplier F - busbars
+19,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,10,10,0,8.5,2,17,1.2,Below safety stock,Supplier F - busbars
+20,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,13,13,0,8.3,2,17,1.6,Below safety stock,Supplier F - busbars
+21,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,6,6,0,8.5,2,17,0.7,Below safety stock,Supplier F - busbars
+22,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,0,0,0,8.8,2,18,0.0,Below safety stock,Supplier F - busbars
+23,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,0,0,0,9.1,2,18,0.0,Below safety stock,Supplier F - busbars
+24,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,15,15,0,9.0,2,18,1.7,Below safety stock,Supplier F - busbars
+25,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,21,21,0,8.8,2,18,2.4,Watch (< 2x safety stock),Supplier F - busbars
+26,VR2-BUS,Busbar 5000 A,VR,purchased,SUP-F,34,34,0,8.9,2,18,3.8,Watch (< 2x safety stock),Supplier F - busbars
+1,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,0,0,0,2.8,2,6,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+2,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,0,0,0,3.4,2,7,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+3,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,0,0,0,4.0,2,8,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+4,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,0,0,0,4.9,2,10,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+5,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,0,0,0,5.8,2,12,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+6,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,0,0,0,7.1,2,14,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+7,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,4,4,0,8.6,2,17,0.5,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+8,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,1,1,0,10.8,2,22,0.1,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+9,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,1,1,0,12.3,2,25,0.1,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+10,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,6,6,0,14.5,2,29,0.4,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+11,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,11,11,0,17.5,2,35,0.6,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+12,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,8,8,0,19.4,2,39,0.4,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+13,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,5,5,0,22.8,2,46,0.2,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+14,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,5,5,0,25.2,2,50,0.2,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+15,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,11,11,0,26.2,2,52,0.4,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+16,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,12,12,0,27.4,2,55,0.4,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+17,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,26,26,0,30.8,2,62,0.8,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+18,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,20,20,0,32.9,2,66,0.6,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+19,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,40,40,0,34.2,2,68,1.2,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+20,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,49,49,0,33.2,2,66,1.5,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+21,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,57,57,0,34.2,2,68,1.7,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+22,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,61,61,0,35.4,2,71,1.7,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+23,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,53,53,0,36.3,2,73,1.5,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+24,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,82,82,0,36.0,2,72,2.3,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+25,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,124,124,0,35.4,2,71,3.5,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+26,VR2-CART,NVLink 6 cable cartridge,VR,nvidia_supplied,SUP-NV,128,128,0,35.7,2,71,3.6,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+1,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,0,0,0,0.7,2,1,0.0,Below safety stock,Supplier D - CDU and manifolds
+2,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,0,0,0,0.8,2,2,0.0,Below safety stock,Supplier D - CDU and manifolds
+3,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,0,0,0,1.0,2,2,0.0,Below safety stock,Supplier D - CDU and manifolds
+4,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,0,0,0,1.2,2,2,0.0,Below safety stock,Supplier D - CDU and manifolds
+5,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,0,0,0,1.5,2,3,0.0,Below safety stock,Supplier D - CDU and manifolds
+6,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,0,0,0,1.8,2,4,0.0,Below safety stock,Supplier D - CDU and manifolds
+7,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,2,2,0,2.2,2,4,0.9,Below safety stock,Supplier D - CDU and manifolds
+8,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,1,1,0,2.7,2,5,0.4,Below safety stock,Supplier D - CDU and manifolds
+9,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,1,1,0,3.1,2,6,0.3,Below safety stock,Supplier D - CDU and manifolds
+10,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,2,2,0,3.6,2,7,0.6,Below safety stock,Supplier D - CDU and manifolds
+11,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,2,2,0,4.4,2,9,0.5,Below safety stock,Supplier D - CDU and manifolds
+12,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,1,1,0,4.8,2,10,0.2,Below safety stock,Supplier D - CDU and manifolds
+13,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,0,0,0,5.7,2,11,0.0,Below safety stock,Supplier D - CDU and manifolds
+14,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,0,0,0,6.3,2,13,0.0,Below safety stock,Supplier D - CDU and manifolds
+15,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,1,1,0,6.5,2,13,0.2,Below safety stock,Supplier D - CDU and manifolds
+16,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,2,2,0,6.8,2,14,0.3,Below safety stock,Supplier D - CDU and manifolds
+17,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,5,5,0,7.7,2,15,0.7,Below safety stock,Supplier D - CDU and manifolds
+18,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,0,0,0,8.2,2,16,0.0,Below safety stock,Supplier D - CDU and manifolds
+19,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,11,11,0,8.5,2,17,1.3,Below safety stock,Supplier D - CDU and manifolds
+20,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,12,12,0,8.3,2,17,1.4,Below safety stock,Supplier D - CDU and manifolds
+21,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,5,5,0,8.5,2,17,0.6,Below safety stock,Supplier D - CDU and manifolds
+22,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,6,6,0,8.8,2,18,0.7,Below safety stock,Supplier D - CDU and manifolds
+23,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,11,11,0,9.1,2,18,1.2,Below safety stock,Supplier D - CDU and manifolds
+24,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,8,8,0,9.0,2,18,0.9,Below safety stock,Supplier D - CDU and manifolds
+25,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,17,17,0,8.8,2,18,1.9,Below safety stock,Supplier D - CDU and manifolds
+26,VR2-CDU,Coolant distribution unit,VR,purchased,SUP-D,18,18,0,8.9,2,18,2.0,Watch (< 2x safety stock),Supplier D - CDU and manifolds
+1,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,0,0,0,12.5,2,25,0.0,Below safety stock,Supplier G - chassis and rack frames
+2,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,0,0,0,15.2,2,30,0.0,Below safety stock,Supplier G - chassis and rack frames
+3,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,0,0,0,18.0,2,36,0.0,Below safety stock,Supplier G - chassis and rack frames
+4,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,0,0,0,22.2,2,44,0.0,Below safety stock,Supplier G - chassis and rack frames
+5,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,0,0,0,26.3,2,53,0.0,Below safety stock,Supplier G - chassis and rack frames
+6,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,0,0,0,31.8,2,64,0.0,Below safety stock,Supplier G - chassis and rack frames
+7,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,21,21,0,38.8,2,78,0.5,Below safety stock,Supplier G - chassis and rack frames
+8,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,6,6,0,48.5,2,97,0.1,Below safety stock,Supplier G - chassis and rack frames
+9,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,9,9,0,55.4,2,111,0.2,Below safety stock,Supplier G - chassis and rack frames
+10,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,30,30,0,65.1,2,130,0.5,Below safety stock,Supplier G - chassis and rack frames
+11,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,54,54,0,78.9,2,158,0.7,Below safety stock,Supplier G - chassis and rack frames
+12,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,18,18,0,87.2,2,174,0.2,Below safety stock,Supplier G - chassis and rack frames
+13,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,3,3,0,102.5,2,205,0.0,Below safety stock,Supplier G - chassis and rack frames
+14,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,6,6,0,113.5,2,227,0.1,Below safety stock,Supplier G - chassis and rack frames
+15,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,30,30,0,117.7,2,235,0.3,Below safety stock,Supplier G - chassis and rack frames
+16,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,36,36,0,123.2,2,246,0.3,Below safety stock,Supplier G - chassis and rack frames
+17,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,120,120,0,138.5,2,277,0.9,Below safety stock,Supplier G - chassis and rack frames
+18,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,93,93,0,148.2,2,296,0.6,Below safety stock,Supplier G - chassis and rack frames
+19,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,177,177,0,153.7,2,307,1.2,Below safety stock,Supplier G - chassis and rack frames
+20,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,225,225,0,149.5,2,299,1.5,Below safety stock,Supplier G - chassis and rack frames
+21,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,264,264,0,153.7,2,307,1.7,Below safety stock,Supplier G - chassis and rack frames
+22,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,282,282,0,159.2,2,318,1.8,Below safety stock,Supplier G - chassis and rack frames
+23,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,252,252,0,163.4,2,327,1.5,Below safety stock,Supplier G - chassis and rack frames
+24,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,402,402,0,162.0,2,324,2.5,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+25,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,591,591,0,159.2,2,318,3.7,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+26,VR2-CHAS,Compute tray chassis,VR,purchased,SUP-G,612,612,0,160.6,2,321,3.8,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+1,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,0,0,0,12.5,2,25,0.0,Below safety stock,Supplier C - cold plates
+2,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,0,0,0,15.2,2,30,0.0,Below safety stock,Supplier C - cold plates
+3,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,0,0,0,18.0,2,36,0.0,Below safety stock,Supplier C - cold plates
+4,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,0,0,0,22.2,2,44,0.0,Below safety stock,Supplier C - cold plates
+5,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,0,0,0,26.3,2,53,0.0,Below safety stock,Supplier C - cold plates
+6,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,0,0,0,31.8,2,64,0.0,Below safety stock,Supplier C - cold plates
+7,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,21,21,0,30.5,2,61,0.7,Below safety stock,Supplier C - cold plates
+8,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,5,5,0,29.1,2,58,0.2,Below safety stock,Supplier C - cold plates
+9,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,7,7,0,27.7,2,55,0.3,Below safety stock,Supplier C - cold plates
+10,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,27,27,0,26.3,2,53,1.0,Below safety stock,Supplier C - cold plates
+11,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,29,29,0,23.5,2,47,1.2,Below safety stock,Supplier C - cold plates
+12,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,13,13,0,20.8,2,42,0.6,Below safety stock,Supplier C - cold plates
+13,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,17,17,0,20.8,2,42,0.8,Below safety stock,Supplier C - cold plates
+14,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,20,20,0,19.4,2,39,1.0,Below safety stock,Supplier C - cold plates
+15,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,42,42,0,15.2,2,30,2.8,Watch (< 2x safety stock),Supplier C - cold plates
+16,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,46,46,0,12.5,2,25,3.7,Watch (< 2x safety stock),Supplier C - cold plates
+17,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,106,106,0,8.3,2,17,12.8,Healthy,Supplier C - cold plates
+18,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,16,16,0,4.2,2,8,3.9,Watch (< 2x safety stock),Supplier C - cold plates
+19,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,16,16,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+20,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,16,16,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+21,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,97,97,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+22,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,157,157,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+23,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,157,157,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+24,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,157,157,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+25,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,157,157,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+26,VR2-CPL,Cold plate set rev A (per tray),VR,purchased,SUP-C,157,157,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+1,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+2,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+3,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+4,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+5,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+6,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,0.0,2,0,,No forward demand,Supplier C - cold plates
+7,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,8.3,2,17,0.0,Below safety stock,Supplier C - cold plates
+8,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,19.4,2,39,0.0,Below safety stock,Supplier C - cold plates
+9,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,27.7,2,55,0.0,Below safety stock,Supplier C - cold plates
+10,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,38.8,2,78,0.0,Below safety stock,Supplier C - cold plates
+11,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,55.4,2,111,0.0,Below safety stock,Supplier C - cold plates
+12,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,66.5,2,133,0.0,Below safety stock,Supplier C - cold plates
+13,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,81.7,2,163,0.0,Below safety stock,Supplier C - cold plates
+14,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,94.2,2,188,0.0,Below safety stock,Supplier C - cold plates
+15,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,102.5,2,205,0.0,Below safety stock,Supplier C - cold plates
+16,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,110.8,2,222,0.0,Below safety stock,Supplier C - cold plates
+17,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,130.2,2,260,0.0,Below safety stock,Supplier C - cold plates
+18,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,144.0,2,288,0.0,Below safety stock,Supplier C - cold plates
+19,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,0,0,0,153.7,2,307,0.0,Below safety stock,Supplier C - cold plates
+20,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,49,49,0,149.5,2,299,0.3,Below safety stock,Supplier C - cold plates
+21,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,84,84,0,153.7,2,307,0.5,Below safety stock,Supplier C - cold plates
+22,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,117,117,0,159.2,2,318,0.7,Below safety stock,Supplier C - cold plates
+23,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,82,82,0,163.4,2,327,0.5,Below safety stock,Supplier C - cold plates
+24,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,28,28,0,162.0,2,324,0.2,Below safety stock,Supplier C - cold plates
+25,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,354,354,0,159.2,2,318,2.2,Watch (< 2x safety stock),Supplier C - cold plates
+26,VR2-CPL-B,Cold plate set rev B (ECO replacement),VR,purchased,SUP-C,305,305,0,160.6,2,321,1.9,Below safety stock,Supplier C - cold plates
+1,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,0,0,0,49.8,2,100,0.0,Below safety stock,Supplier A - networking modules
+2,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,0,0,0,60.9,2,122,0.0,Below safety stock,Supplier A - networking modules
+3,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,0,0,0,72.0,2,144,0.0,Below safety stock,Supplier A - networking modules
+4,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,0,0,0,88.6,2,177,0.0,Below safety stock,Supplier A - networking modules
+5,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,0,0,0,105.2,2,210,0.0,Below safety stock,Supplier A - networking modules
+6,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,0,0,0,127.4,2,255,0.0,Below safety stock,Supplier A - networking modules
+7,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,84,84,0,155.1,2,310,0.5,Below safety stock,Supplier A - networking modules
+8,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,24,24,0,193.8,2,388,0.1,Below safety stock,Supplier A - networking modules
+9,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,36,36,0,221.5,2,443,0.2,Below safety stock,Supplier A - networking modules
+10,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,120,120,0,260.3,2,521,0.5,Below safety stock,Supplier A - networking modules
+11,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,216,216,0,315.7,2,631,0.7,Below safety stock,Supplier A - networking modules
+12,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,156,156,0,348.9,2,698,0.4,Below safety stock,Supplier A - networking modules
+13,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,96,96,0,409.8,2,820,0.2,Below safety stock,Supplier A - networking modules
+14,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,108,108,0,454.2,2,908,0.2,Below safety stock,Supplier A - networking modules
+15,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,36,36,0,470.8,2,942,0.1,Below safety stock,Supplier A - networking modules
+16,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,228,228,0,492.9,2,986,0.5,Below safety stock,Supplier A - networking modules
+17,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,480,480,0,553.8,2,1108,0.9,Below safety stock,Supplier A - networking modules
+18,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,372,372,0,592.6,2,1185,0.6,Below safety stock,Supplier A - networking modules
+19,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,708,708,0,614.8,2,1230,1.2,Below safety stock,Supplier A - networking modules
+20,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,900,900,0,598.2,2,1196,1.5,Below safety stock,Supplier A - networking modules
+21,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,396,396,0,614.8,2,1230,0.6,Below safety stock,Supplier A - networking modules
+22,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,468,468,0,636.9,2,1274,0.7,Below safety stock,Supplier A - networking modules
+23,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,1008,1008,0,653.5,2,1307,1.5,Below safety stock,Supplier A - networking modules
+24,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,1524,1524,0,648.0,2,1296,2.4,Watch (< 2x safety stock),Supplier A - networking modules
+25,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,2280,2280,0,636.9,2,1274,3.6,Watch (< 2x safety stock),Supplier A - networking modules
+26,VR2-CX9,ConnectX-9 module (2 SuperNICs),VR,nvidia_specified,SUP-A,2364,2364,0,642.5,2,1285,3.7,Watch (< 2x safety stock),Supplier A - networking modules
+1,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,0,0,0,49.8,2,100,0.0,Below safety stock,Supplier B - storage
+2,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,0,0,0,60.9,2,122,0.0,Below safety stock,Supplier B - storage
+3,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,0,0,0,72.0,2,144,0.0,Below safety stock,Supplier B - storage
+4,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,0,0,0,88.6,2,177,0.0,Below safety stock,Supplier B - storage
+5,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,0,0,0,105.2,2,210,0.0,Below safety stock,Supplier B - storage
+6,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,0,0,0,127.4,2,255,0.0,Below safety stock,Supplier B - storage
+7,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,84,84,0,155.1,2,310,0.5,Below safety stock,Supplier B - storage
+8,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,24,24,0,193.8,2,388,0.1,Below safety stock,Supplier B - storage
+9,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,36,36,0,221.5,2,443,0.2,Below safety stock,Supplier B - storage
+10,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,120,120,0,260.3,2,521,0.5,Below safety stock,Supplier B - storage
+11,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,216,216,0,315.7,2,631,0.7,Below safety stock,Supplier B - storage
+12,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,156,156,0,348.9,2,698,0.4,Below safety stock,Supplier B - storage
+13,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,96,96,0,409.8,2,820,0.2,Below safety stock,Supplier B - storage
+14,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,24,24,0,454.2,2,908,0.1,Below safety stock,Supplier B - storage
+15,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,120,120,0,470.8,2,942,0.3,Below safety stock,Supplier B - storage
+16,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,144,144,0,492.9,2,986,0.3,Below safety stock,Supplier B - storage
+17,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,472,480,8,553.8,2,1108,0.9,Below safety stock,Supplier B - storage
+18,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,364,372,8,592.6,2,1185,0.6,Below safety stock,Supplier B - storage
+19,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,700,708,8,614.8,2,1230,1.1,Below safety stock,Supplier B - storage
+20,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,892,900,8,598.2,2,1196,1.5,Below safety stock,Supplier B - storage
+21,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,1048,1056,8,614.8,2,1230,1.7,Below safety stock,Supplier B - storage
+22,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,1120,1128,8,636.9,2,1274,1.8,Below safety stock,Supplier B - storage
+23,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,1000,1008,8,653.5,2,1307,1.5,Below safety stock,Supplier B - storage
+24,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,1516,1524,8,648.0,2,1296,2.3,Watch (< 2x safety stock),Supplier B - storage
+25,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,2272,2280,8,636.9,2,1274,3.6,Watch (< 2x safety stock),Supplier B - storage
+26,VR2-E1S,E1.S Gen6 NVMe drive,VR,purchased,SUP-B,2440,2448,8,642.5,2,1285,3.8,Watch (< 2x safety stock),Supplier B - storage
+1,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,0,0,0,12.5,2,25,0.0,Below safety stock,Supplier B - storage
+2,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,0,0,0,15.2,2,30,0.0,Below safety stock,Supplier B - storage
+3,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,0,0,0,18.0,2,36,0.0,Below safety stock,Supplier B - storage
+4,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,0,0,0,22.2,2,44,0.0,Below safety stock,Supplier B - storage
+5,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,0,0,0,26.3,2,53,0.0,Below safety stock,Supplier B - storage
+6,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,0,0,0,31.8,2,64,0.0,Below safety stock,Supplier B - storage
+7,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,21,21,0,38.8,2,78,0.5,Below safety stock,Supplier B - storage
+8,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,6,6,0,48.5,2,97,0.1,Below safety stock,Supplier B - storage
+9,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,9,9,0,55.4,2,111,0.2,Below safety stock,Supplier B - storage
+10,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,30,30,0,65.1,2,130,0.5,Below safety stock,Supplier B - storage
+11,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,12,12,0,78.9,2,158,0.2,Below safety stock,Supplier B - storage
+12,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,39,39,0,87.2,2,174,0.4,Below safety stock,Supplier B - storage
+13,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,24,24,0,102.5,2,205,0.2,Below safety stock,Supplier B - storage
+14,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,27,27,0,113.5,2,227,0.2,Below safety stock,Supplier B - storage
+15,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,51,51,0,117.7,2,235,0.4,Below safety stock,Supplier B - storage
+16,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,15,15,0,123.2,2,246,0.1,Below safety stock,Supplier B - storage
+17,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,120,120,0,138.5,2,277,0.9,Below safety stock,Supplier B - storage
+18,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,93,93,0,148.2,2,296,0.6,Below safety stock,Supplier B - storage
+19,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,177,177,0,153.7,2,307,1.2,Below safety stock,Supplier B - storage
+20,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,225,225,0,149.5,2,299,1.5,Below safety stock,Supplier B - storage
+21,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,264,264,0,153.7,2,307,1.7,Below safety stock,Supplier B - storage
+22,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,282,282,0,159.2,2,318,1.8,Below safety stock,Supplier B - storage
+23,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,294,294,0,163.4,2,327,1.8,Below safety stock,Supplier B - storage
+24,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,381,381,0,162.0,2,324,2.4,Watch (< 2x safety stock),Supplier B - storage
+25,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,345,345,0,159.2,2,318,2.2,Watch (< 2x safety stock),Supplier B - storage
+26,VR2-E1SB,E1.S boot drive,VR,purchased,SUP-B,75,75,0,160.6,2,321,0.5,Below safety stock,Supplier B - storage
+1,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,0,0,0,0.7,2,1,0.0,Below safety stock,Supplier G - chassis and rack frames
+2,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,0,0,0,0.8,2,2,0.0,Below safety stock,Supplier G - chassis and rack frames
+3,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,0,0,0,1.0,2,2,0.0,Below safety stock,Supplier G - chassis and rack frames
+4,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,0,0,0,1.2,2,2,0.0,Below safety stock,Supplier G - chassis and rack frames
+5,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,0,0,0,1.5,2,3,0.0,Below safety stock,Supplier G - chassis and rack frames
+6,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,0,0,0,1.8,2,4,0.0,Below safety stock,Supplier G - chassis and rack frames
+7,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,2,2,0,2.2,2,4,0.9,Below safety stock,Supplier G - chassis and rack frames
+8,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,1,1,0,2.7,2,5,0.4,Below safety stock,Supplier G - chassis and rack frames
+9,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,1,1,0,3.1,2,6,0.3,Below safety stock,Supplier G - chassis and rack frames
+10,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,2,2,0,3.6,2,7,0.6,Below safety stock,Supplier G - chassis and rack frames
+11,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,3,3,0,4.4,2,9,0.7,Below safety stock,Supplier G - chassis and rack frames
+12,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,3,3,0,4.8,2,10,0.6,Below safety stock,Supplier G - chassis and rack frames
+13,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,2,2,0,5.7,2,11,0.4,Below safety stock,Supplier G - chassis and rack frames
+14,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,2,2,0,6.3,2,13,0.3,Below safety stock,Supplier G - chassis and rack frames
+15,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,3,3,0,6.5,2,13,0.5,Below safety stock,Supplier G - chassis and rack frames
+16,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,4,4,0,6.8,2,14,0.6,Below safety stock,Supplier G - chassis and rack frames
+17,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,7,7,0,7.7,2,15,0.9,Below safety stock,Supplier G - chassis and rack frames
+18,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,6,6,0,8.2,2,16,0.7,Below safety stock,Supplier G - chassis and rack frames
+19,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,10,10,0,8.5,2,17,1.2,Below safety stock,Supplier G - chassis and rack frames
+20,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,13,13,0,8.3,2,17,1.6,Below safety stock,Supplier G - chassis and rack frames
+21,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,6,6,0,8.5,2,17,0.7,Below safety stock,Supplier G - chassis and rack frames
+22,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,7,7,0,8.8,2,18,0.8,Below safety stock,Supplier G - chassis and rack frames
+23,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,5,5,0,9.1,2,18,0.6,Below safety stock,Supplier G - chassis and rack frames
+24,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,22,22,0,9.0,2,18,2.4,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+25,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,32,32,0,8.8,2,18,3.6,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+26,VR2-FRAME,48U MGX rack frame,VR,purchased,SUP-G,33,33,0,8.9,2,18,3.7,Watch (< 2x safety stock),Supplier G - chassis and rack frames
+1,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,0,0,0,24.9,2,50,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+2,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,0,0,0,30.5,2,61,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+3,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,0,0,0,36.0,2,72,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+4,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,0,0,0,44.3,2,89,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+5,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,0,0,0,52.6,2,105,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+6,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,0,0,0,63.7,2,127,0.0,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+7,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,39,39,0,77.5,2,155,0.5,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+8,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,8,8,0,96.9,2,194,0.1,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+9,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,14,14,0,110.8,2,222,0.1,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+10,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,56,56,0,130.2,2,260,0.4,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+11,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,102,102,0,157.8,2,316,0.6,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+12,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,74,74,0,174.5,2,349,0.4,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+13,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,44,44,0,204.9,2,410,0.2,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+14,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,50,50,0,227.1,2,454,0.2,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+15,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,96,96,0,235.4,2,471,0.4,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+16,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,108,108,0,246.5,2,493,0.4,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+17,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,232,232,0,276.9,2,554,0.8,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+18,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,178,178,0,296.3,2,593,0.6,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+19,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,347,347,0,307.4,2,615,1.1,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+20,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,440,440,0,299.1,2,598,1.5,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+21,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,514,514,0,307.4,2,615,1.7,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+22,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,554,554,0,318.5,2,637,1.7,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+23,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,490,490,0,326.8,2,654,1.5,Below safety stock,NVIDIA (supplier of NVIDIA-supplied material)
+24,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,746,746,0,324.0,2,648,2.3,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+25,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,1120,1120,0,318.5,2,637,3.5,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+26,VR2-HPM,VR host processor board (1 Vera + 2 Rubin),VR,nvidia_supplied,SUP-NV,1154,1154,0,321.2,2,642,3.6,Watch (< 2x safety stock),NVIDIA (supplier of NVIDIA-supplied material)
+1,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,0,0,0,1.4,2,3,0.0,Below safety stock,Supplier D - CDU and manifolds
+2,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,0,0,0,1.7,2,3,0.0,Below safety stock,Supplier D - CDU and manifolds
+3,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,0,0,0,2.0,2,4,0.0,Below safety stock,Supplier D - CDU and manifolds
+4,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,0,0,0,2.5,2,5,0.0,Below safety stock,Supplier D - CDU and manifolds
+5,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,0,0,0,2.9,2,6,0.0,Below safety stock,Supplier D - CDU and manifolds
+6,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,0,0,0,3.5,2,7,0.0,Below safety stock,Supplier D - CDU and manifolds
+7,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,3,3,0,4.3,2,9,0.7,Below safety stock,Supplier D - CDU and manifolds
+8,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,1,1,0,5.4,2,11,0.2,Below safety stock,Supplier D - CDU and manifolds
+9,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,1,1,0,6.2,2,12,0.2,Below safety stock,Supplier D - CDU and manifolds
+10,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,1,1,0,7.2,2,14,0.1,Below safety stock,Supplier D - CDU and manifolds
+11,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,1,1,0,8.8,2,18,0.1,Below safety stock,Supplier D - CDU and manifolds
+12,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,2,2,0,9.7,2,19,0.2,Below safety stock,Supplier D - CDU and manifolds
+13,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,0,0,0,11.4,2,23,0.0,Below safety stock,Supplier D - CDU and manifolds
+14,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,0,0,0,12.6,2,25,0.0,Below safety stock,Supplier D - CDU and manifolds
+15,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,2,2,0,13.1,2,26,0.2,Below safety stock,Supplier D - CDU and manifolds
+16,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,3,3,0,13.7,2,27,0.2,Below safety stock,Supplier D - CDU and manifolds
+17,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,12,12,0,15.4,2,31,0.8,Below safety stock,Supplier D - CDU and manifolds
+18,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,8,8,0,16.5,2,33,0.5,Below safety stock,Supplier D - CDU and manifolds
+19,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,8,8,0,17.1,2,34,0.5,Below safety stock,Supplier D - CDU and manifolds
+20,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,0,0,0,16.6,2,33,0.0,Below safety stock,Supplier D - CDU and manifolds
+21,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,2,2,0,17.1,2,34,0.1,Below safety stock,Supplier D - CDU and manifolds
+22,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,22,22,0,17.7,2,35,1.2,Below safety stock,Supplier D - CDU and manifolds
+23,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,11,11,0,18.2,2,36,0.6,Below safety stock,Supplier D - CDU and manifolds
+24,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,5,5,0,18.0,2,36,0.3,Below safety stock,Supplier D - CDU and manifolds
+25,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,1,1,0,17.7,2,35,0.1,Below safety stock,Supplier D - CDU and manifolds
+26,VR2-MANI,Liquid cooling manifold,VR,purchased,SUP-D,15,15,0,17.8,2,36,0.8,Below safety stock,Supplier D - CDU and manifolds
+1,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,0,0,0,6.2,2,12,0.0,Below safety stock,Supplier A - networking modules
+2,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,0,0,0,7.6,2,15,0.0,Below safety stock,Supplier A - networking modules
+3,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,0,0,0,9.0,2,18,0.0,Below safety stock,Supplier A - networking modules
+4,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,0,0,0,11.1,2,22,0.0,Below safety stock,Supplier A - networking modules
+5,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,0,0,0,13.2,2,26,0.0,Below safety stock,Supplier A - networking modules
+6,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,0,0,0,15.9,2,32,0.0,Below safety stock,Supplier A - networking modules
+7,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,11,11,0,19.4,2,39,0.6,Below safety stock,Supplier A - networking modules
+8,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,3,3,0,24.2,2,48,0.1,Below safety stock,Supplier A - networking modules
+9,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,5,5,0,27.7,2,55,0.2,Below safety stock,Supplier A - networking modules
+10,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,15,15,0,32.5,2,65,0.5,Below safety stock,Supplier A - networking modules
+11,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,27,27,0,39.5,2,79,0.7,Below safety stock,Supplier A - networking modules
+12,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,20,20,0,43.6,2,87,0.5,Below safety stock,Supplier A - networking modules
+13,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,12,12,0,51.2,2,102,0.2,Below safety stock,Supplier A - networking modules
+14,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,14,14,0,56.8,2,114,0.2,Below safety stock,Supplier A - networking modules
+15,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,26,26,0,58.8,2,118,0.4,Below safety stock,Supplier A - networking modules
+16,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,29,29,0,61.6,2,123,0.5,Below safety stock,Supplier A - networking modules
+17,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,60,60,0,69.2,2,138,0.9,Below safety stock,Supplier A - networking modules
+18,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,47,47,0,74.1,2,148,0.6,Below safety stock,Supplier A - networking modules
+19,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,47,47,0,76.8,2,154,0.6,Below safety stock,Supplier A - networking modules
+20,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,71,71,0,74.8,2,150,0.9,Below safety stock,Supplier A - networking modules
+21,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,8,8,0,76.8,2,154,0.1,Below safety stock,Supplier A - networking modules
+22,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,141,141,0,79.6,2,159,1.8,Below safety stock,Supplier A - networking modules
+23,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,33,33,0,81.7,2,163,0.4,Below safety stock,Supplier A - networking modules
+24,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,98,98,0,81.0,2,162,1.2,Below safety stock,Supplier A - networking modules
+25,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,285,285,0,79.6,2,159,3.6,Watch (< 2x safety stock),Supplier A - networking modules
+26,VR2-NVSW,NVLink 6 switch tray,VR,nvidia_specified,SUP-A,296,296,0,80.3,2,161,3.7,Watch (< 2x safety stock),Supplier A - networking modules
+1,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,0,0,0,2.8,2,6,0.0,Below safety stock,Supplier E - power shelves and PSUs
+2,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,0,0,0,3.4,2,7,0.0,Below safety stock,Supplier E - power shelves and PSUs
+3,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,0,0,0,4.0,2,8,0.0,Below safety stock,Supplier E - power shelves and PSUs
+4,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,0,0,0,4.9,2,10,0.0,Below safety stock,Supplier E - power shelves and PSUs
+5,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,0,0,0,5.8,2,12,0.0,Below safety stock,Supplier E - power shelves and PSUs
+6,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,0,0,0,7.1,2,14,0.0,Below safety stock,Supplier E - power shelves and PSUs
+7,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,5,5,0,8.6,2,17,0.6,Below safety stock,Supplier E - power shelves and PSUs
+8,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,2,2,0,10.8,2,22,0.2,Below safety stock,Supplier E - power shelves and PSUs
+9,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,2,2,0,12.3,2,25,0.2,Below safety stock,Supplier E - power shelves and PSUs
+10,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,2,2,0,14.5,2,29,0.1,Below safety stock,Supplier E - power shelves and PSUs
+11,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,7,7,0,17.5,2,35,0.4,Below safety stock,Supplier E - power shelves and PSUs
+12,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,4,4,0,19.4,2,39,0.2,Below safety stock,Supplier E - power shelves and PSUs
+13,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,6,6,0,22.8,2,46,0.3,Below safety stock,Supplier E - power shelves and PSUs
+14,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,6,6,0,25.2,2,50,0.2,Below safety stock,Supplier E - power shelves and PSUs
+15,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,12,12,0,26.2,2,52,0.5,Below safety stock,Supplier E - power shelves and PSUs
+16,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,13,13,0,27.4,2,55,0.5,Below safety stock,Supplier E - power shelves and PSUs
+17,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,27,27,0,30.8,2,62,0.9,Below safety stock,Supplier E - power shelves and PSUs
+18,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,21,21,0,32.9,2,66,0.6,Below safety stock,Supplier E - power shelves and PSUs
+19,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,40,40,0,34.2,2,68,1.2,Below safety stock,Supplier E - power shelves and PSUs
+20,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,50,50,0,33.2,2,66,1.5,Below safety stock,Supplier E - power shelves and PSUs
+21,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,59,59,0,34.2,2,68,1.7,Below safety stock,Supplier E - power shelves and PSUs
+22,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,68,68,0,35.4,2,71,1.9,Below safety stock,Supplier E - power shelves and PSUs
+23,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,61,61,0,36.3,2,73,1.7,Below safety stock,Supplier E - power shelves and PSUs
+24,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,49,49,0,36.0,2,72,1.4,Below safety stock,Supplier E - power shelves and PSUs
+25,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,86,86,0,35.4,2,71,2.4,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+26,VR2-PSHELF,Power shelf 110 kW,VR,purchased,SUP-E,132,132,0,35.7,2,71,3.7,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+1,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,0,0,0,16.6,2,33,0.0,Below safety stock,Supplier E - power shelves and PSUs
+2,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,0,0,0,20.3,2,41,0.0,Below safety stock,Supplier E - power shelves and PSUs
+3,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,0,0,0,24.0,2,48,0.0,Below safety stock,Supplier E - power shelves and PSUs
+4,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,0,0,0,29.5,2,59,0.0,Below safety stock,Supplier E - power shelves and PSUs
+5,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,0,0,0,35.1,2,70,0.0,Below safety stock,Supplier E - power shelves and PSUs
+6,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,0,0,0,42.5,2,85,0.0,Below safety stock,Supplier E - power shelves and PSUs
+7,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,28,28,0,51.7,2,103,0.5,Below safety stock,Supplier E - power shelves and PSUs
+8,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,8,8,0,64.6,2,129,0.1,Below safety stock,Supplier E - power shelves and PSUs
+9,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,12,12,0,73.8,2,148,0.2,Below safety stock,Supplier E - power shelves and PSUs
+10,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,40,40,0,86.8,2,174,0.5,Below safety stock,Supplier E - power shelves and PSUs
+11,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,72,72,0,105.2,2,210,0.7,Below safety stock,Supplier E - power shelves and PSUs
+12,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,52,52,0,116.3,2,233,0.4,Below safety stock,Supplier E - power shelves and PSUs
+13,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,32,32,0,136.6,2,273,0.2,Below safety stock,Supplier E - power shelves and PSUs
+14,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,8,8,0,151.4,2,303,0.1,Below safety stock,Supplier E - power shelves and PSUs
+15,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,12,12,0,156.9,2,314,0.1,Below safety stock,Supplier E - power shelves and PSUs
+16,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,20,20,0,164.3,2,329,0.1,Below safety stock,Supplier E - power shelves and PSUs
+17,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,20,20,0,184.6,2,369,0.1,Below safety stock,Supplier E - power shelves and PSUs
+18,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,40,40,0,197.5,2,395,0.2,Below safety stock,Supplier E - power shelves and PSUs
+19,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,236,236,0,204.9,2,410,1.2,Below safety stock,Supplier E - power shelves and PSUs
+20,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,300,300,0,199.4,2,399,1.5,Below safety stock,Supplier E - power shelves and PSUs
+21,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,352,352,0,204.9,2,410,1.7,Below safety stock,Supplier E - power shelves and PSUs
+22,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,376,376,0,212.3,2,425,1.8,Below safety stock,Supplier E - power shelves and PSUs
+23,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,88,88,0,217.8,2,436,0.4,Below safety stock,Supplier E - power shelves and PSUs
+24,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,16,16,0,216.0,2,432,0.1,Below safety stock,Supplier E - power shelves and PSUs
+25,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,268,268,0,212.3,2,425,1.3,Below safety stock,Supplier E - power shelves and PSUs
+26,VR2-PSU,PSU 18.3 kW rev A,VR,purchased,SUP-E,816,816,0,214.2,2,428,3.8,Watch (< 2x safety stock),Supplier E - power shelves and PSUs
+1,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+2,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+3,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+4,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+5,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+6,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+7,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+8,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+9,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+10,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+11,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+12,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+13,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+14,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+15,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+16,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+17,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+18,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+19,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+20,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+21,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+22,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+23,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+24,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+25,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
+26,VR2-PSU-B,PSU 18.3 kW rev B (ECO replacement),VR,purchased,SUP-E,0,0,0,0.0,2,0,,No forward demand,Supplier E - power shelves and PSUs
