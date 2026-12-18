@@ -276,37 +276,41 @@
   })();
 
   // 3. Safety stock curves (two charts, one axis each) ------------------------
-  function curve(id, title, key, unit, yMax, ticks, color, label) {
-    const host = document.getElementById(id);
-    header(host, title);
-    const W = 440, H = 280, m = { l: 48, r: 16, t: 12, b: 40 };
-    const s = svg(host, W, H, label);
+  (function ssTradeoff() {
+    const host = document.getElementById("chart-ss");
+    header(host, "What each extra week of safety stock costs, and what it buys");
     const rows = D.safety_stock;
-    const x = lin(0, 6, m.l, W - m.r);
-    const y = lin(0, yMax, H - m.b, m.t);
-    yGrid(s, y, ticks, m.l, W - m.r, unit === "%" ? "%" : "");
-    rows.forEach((r) => text(s, x(r.safety_stock_weeks), H - m.b + 18, r.safety_stock_weeks, { "text-anchor": "middle" }));
-    text(s, (m.l + W - m.r) / 2, H - 4, "Safety stock (weeks of demand)", { "text-anchor": "middle" });
-    const band = rows.map((r) => x(r.safety_stock_weeks) + "," + y(r[key + "_p90"])).concat(
-      rows.slice().reverse().map((r) => x(r.safety_stock_weeks) + "," + y(r[key + "_p10"])));
-    el("polygon", { points: band.join(" "), fill: "var(--band)" }, s);
-    el("path", { d: rows.map((r, i) => (i ? "L" : "M") + x(r.safety_stock_weeks) + "," + y(r[key + "_mean"])).join(""), fill: "none", stroke: color, "stroke-width": 2 }, s);
+    const W = 900, H = 400, m = { l: 56, r: 30, t: 16, b: 50 };
+    const s = svg(host, W, H, "On-time delivery against processor-board inventory for 0 to 6 weeks of safety stock");
+    const x = lin(80, 350, m.l, W - m.r);
+    const y = lin(0, 100, H - m.b, m.t);
+    yGrid(s, y, [0, 25, 50, 75, 100], m.l, W - m.r, "%");
+    [100, 150, 200, 250, 300, 350].forEach((t) => text(s, x(t), H - m.b + 18, "$" + t + "m", { "text-anchor": "middle" }));
+    text(s, (m.l + W - m.r) / 2, H - 6, "Average inventory of processor boards (the priciest part), USD millions", { "text-anchor": "middle" });
+    const t = el("text", { x: 14, y: (m.t + H - m.b) / 2, "text-anchor": "middle", transform: `rotate(-90 14 ${(m.t + H - m.b) / 2})` }, s);
+    t.textContent = "On-time delivery %";
+    const px = (r) => x(r.hpm_inventory_usd_m_mean), py = (r) => y(r.otd_pct_mean);
+    el("path", { d: rows.map((r, i) => (i ? "L" : "M") + px(r) + "," + py(r)).join(""), fill: "none", stroke: "var(--gb300)", "stroke-width": 2 }, s);
+    const r2 = rows[2], r3 = rows[3], r4 = rows[4];
+    // annotations for the two key steps
+    text(s, (px(r2) + px(r3)) / 2 + 6, (py(r2) + py(r3)) / 2 + 26, `2→3 wk: ${sign(r3.otd_pct_mean - r2.otd_pct_mean)} pts for $${fmt(r3.hpm_inventory_usd_m_mean - r2.hpm_inventory_usd_m_mean, 0)}m`, { class: "lbl", "font-size": 12, "font-weight": 600 });
+    text(s, px(r4), py(r4) - 18, `3→4 wk: ${sign(r4.otd_pct_mean - r3.otd_pct_mean)} pts for $${fmt(r4.hpm_inventory_usd_m_mean - r3.hpm_inventory_usd_m_mean, 0)}m`, { class: "lbl", "font-size": 12, "font-weight": 600 });
     rows.forEach((r) => {
-      const base = r.safety_stock_weeks === 2;
-      el("circle", { cx: x(r.safety_stock_weeks), cy: y(r[key + "_mean"]), r: base ? 6 : 4, fill: color, stroke: "var(--surface-1)", "stroke-width": 2 }, s);
-      if (base) text(s, x(2) + 9, y(r[key + "_mean"]) + + 18, "base", { class: "lbl", "font-size": 11 });
-      const hit = el("rect", { x: x(r.safety_stock_weeks) - 28, y: m.t, width: 56, height: H - m.t - m.b, fill: "transparent" }, s);
+      const wk = r.safety_stock_weeks, key = wk === 2 || wk === 3;
+      el("circle", { cx: px(r), cy: py(r), r: key ? 7 : 5, fill: wk === 3 ? "var(--vr)" : "var(--gb300)", stroke: "var(--surface-1)", "stroke-width": 2 }, s);
+      const lab = wk + " wk" + (wk === 2 ? " (base)" : wk === 3 ? " (sweet spot)" : "");
+      const pos = wk <= 1 ? [10, 4, "start"] : wk === 2 ? [-12, 4, "end"] : wk === 3 ? [-10, -12, "end"] : [0, 22, "middle"];
+      text(s, px(r) + pos[0], py(r) + pos[1], lab, { "text-anchor": pos[2], class: "lbl", "font-size": 12, "font-weight": key ? 700 : 400 });
+      const hit = el("circle", { cx: px(r), cy: py(r), r: 18, fill: "transparent" }, s);
       hit.addEventListener("mousemove", (e) => showTip(e, [
-        { text: r.safety_stock_weeks + " weeks of safety stock" },
-        { text: `OTD ${fmt(r.otd_pct_mean)}% (p10–p90 ${fmt(r.otd_pct_p10)}–${fmt(r.otd_pct_p90)})` },
-        { text: `CTB attainment ${fmt(r.ctb_attainment_pct_mean)}%` },
+        { text: wk + " weeks of safety stock" },
+        { text: `On-time delivery ${fmt(r.otd_pct_mean)}% (p10–p90 ${fmt(r.otd_pct_p10)}–${fmt(r.otd_pct_p90)})` },
         { text: `Processor-board inventory $${fmt(r.hpm_inventory_usd_m_mean)}m` },
+        { text: `CTB attainment ${fmt(r.ctb_attainment_pct_mean)}%` },
       ]));
       hit.addEventListener("mouseleave", hideTip);
     });
-  }
-  curve("chart-ss-otd", "On-time delivery %", "otd_pct", "%", 100, [0, 25, 50, 75, 100], "var(--gb300)", "On-time delivery by safety stock weeks");
-  curve("chart-ss-inv", "Average processor-board inventory, USD m", "hpm_inventory_usd_m", "", 400, [0, 100, 200, 300, 400], "var(--gb300)", "Processor board inventory by safety stock weeks");
+  })();
   (function ssTake() {
     const r = Object.fromEntries(D.safety_stock.map((d) => [d.safety_stock_weeks, d]));
     const take = document.getElementById("ss-take");
