@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Rack Material Planning &amp; Clear-to-Build Control Tower</title>
+<meta name="description" content="A simulated AI-rack plant building NVIDIA GB300 and Vera Rubin NVL72 racks: MRP, clear-to-build, shortage recovery, E&amp;O and ERP/MES reconciliation in Python, PostgreSQL, Excel and Tableau.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Supply chain analytics portfolio project</p>
+    <h1>AI Rack Material Planning &amp; Clear-to-Build Control Tower</h1>
+    <p class="lede">Can a plant building NVIDIA AI racks get enough parts to ship on time?<br>I simulated 26 weeks of material planning in Python, SQL, Excel and Tableau to find out.</p>
+    <p class="note">Simulated data, fictional company. Rack BOMs follow public NVIDIA specs; 52 automated checks pass.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/loying1005/ai-rack-supply-planning">View the code on GitHub</a>
+      <a class="btn" href="https://github.com/loying1005/ai-rack-supply-planning/raw/main/excel/AI_Rack_Material_Planning.xlsx">Download the Excel workbook</a>
+    </div>
+    <p class="kf">Key findings</p>
+    <div class="tiles" id="tiles"></div>
+  </div>
+</header>
+
+<nav class="toc"><div class="wrap">
+  <a href="#scenario">Scenario</a><a href="#pipeline">What I built</a><a href="#ctb">Clear-to-build</a><a href="#sensitivity">Sensitivity</a><a href="#safety">Safety stock</a><a href="#recon">ERP vs MES</a><a href="#tools">Tools</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="scenario">
+  <h2>The scenario</h2>
+  <p class="lede2">Ridgeline Compute Systems runs a mature <strong>GB300</strong> line while ramping <strong>Vera Rubin</strong> in 2026 Q3–Q4 (26 weeks).</p>
+  <div class="qgrid">
+    <div><b>Clear-to-build</b>How many racks can we build, and which part gates?</div>
+    <div><b>Shortages</b>What runs short in 8 weeks?</div>
+    <div><b>Forecast</b>How far out can we trust it?</div>
+    <div><b>Suppliers</b>Who delivers late?</div>
+    <div><b>E&amp;O</b>What stock is stranded by an engineering change?</div>
+    <div><b>ERP vs MES</b>Why do the two systems disagree?</div>
+    <div><b>Bonepile</b>How many failed racks wait for repair?</div>
+    <div><b>KPIs</b>OTD, backlog, CTB, first-pass yield</div>
+  </div>
+</section>
+
+<section id="pipeline">
+  <h2>What I built</h2>
+  <div class="steps">
+    <div class="step"><span class="wk">Week 1 · Python + SQL</span><h3>Simulation &amp; database</h3><p>Weekly plant simulation, PostgreSQL schema, ETL that catches injected data errors, 8 business queries.</p><span class="badge">11 checks pass</span></div>
+    <div class="step"><span class="wk">Week 2 · Excel</span><h3>Planning workbook</h3><p>CTB report, forecast waterfall, shortage recovery, E&amp;O, supplier scorecard. All formulas.</p><span class="badge">25 checks pass</span></div>
+    <div class="step"><span class="wk">Week 3 · Tableau</span><h3>Sensitivity &amp; dashboards</h3><p>13 parameters x low/high x 30 seeds to find which assumptions matter. Four dashboard designs.</p><span class="badge">16 checks pass</span></div>
+  </div>
+</section>
+
+<section id="ctb">
+  <h2>Clear-to-build: the new product line is the problem</h2>
+  <p class="lede2">Grey = planned, colour = built. The gap is material shortage. Hover for the gating part.</p>
+  <div class="chart" id="chart-ctb"></div>
+  <div class="takeaways" id="ctb-take"></div>
+  <details><summary>View data</summary><div id="table-ctb" class="tablewrap"></div></details>
+</section>
+
+<section id="sensitivity">
+  <h2>Which assumptions affect on-time delivery the most?</h2>
+  <p class="lede2">Each assumption is moved from its base value to a low and a high value, one at a time (<span id="n-seeds"></span> simulations each). Longer bar = bigger impact. Base on-time delivery: <span id="base-otd"></span>%.</p>
+  <div class="chart" id="chart-tornado"></div>
+  <div class="grid3 findings" id="tornado-cards"></div>
+  <details><summary>View data</summary><div id="table-tornado" class="tablewrap"></div></details>
+</section>
+
+<section id="safety">
+  <h2>How much safety stock is worth it?</h2>
+  <p class="lede2">Each dot is a safety stock level (0–6 weeks). Right = more money tied up in inventory, up = more racks shipped on time.</p>
+  <div class="chart" id="chart-ss"></div>
+  <div class="takeaways" id="ss-take"></div>
+  <details><summary>View data</summary><div id="table-ss" class="tablewrap"></div></details>
+</section>
+
+<section id="recon">
+  <h2>When ERP and MES disagree, the plan is wrong</h2>
+  <p class="lede2">ERP is the inventory on the books; MES is what is physically on the floor. SQL found every gap and its cause.</p>
+  <div class="grid3 findings" id="recon-cards"></div>
+  <details><summary>View the 6 gaps found</summary><div id="table-recon" class="tablewrap"></div></details>
+</section>
+
+<section id="tools">
+  <h2>Tools and skills</h2>
+  <div class="chips">
+    <span>Python (pandas, NumPy)</span><span>PostgreSQL 16</span><span>SQL: CTEs, window functions</span><span>Excel 365: XLOOKUP, FILTER, SORTBY, pivot tables</span><span>Tableau</span><span>Monte Carlo / sensitivity analysis</span><span>MRP &amp; clear-to-build logic</span><span>Data-quality testing</span><span>Git</span>
+  </div>
+  <h3>Known limitations</h3>
+  <p>No MOQ, single sourcing, one site, weekly buckets. See the <a href="https://github.com/loying1005/ai-rack-supply-planning/blob/main/docs/assumptions.md">assumption register</a>.</p>
+  <h3>Read more</h3>
+  <ul>
+    <li><a href="https://github.com/loying1005/ai-rack-supply-planning#readme">Project README</a></li>
+    <li><a href="https://github.com/loying1005/ai-rack-supply-planning/blob/main/docs/sensitivity_analysis.md">Sensitivity analysis write-up</a></li>
+    <li><a href="https://github.com/loying1005/ai-rack-supply-planning/blob/main/tableau/README.md">Tableau dashboard build guide</a></li>
+    <li><a href="https://github.com/loying1005/ai-rack-supply-planning/tree/main/sql/queries">The 8 SQL queries</a></li>
+  </ul>
+</section>
+</main>
+
+<footer><div class="wrap">Simulated data. Ridgeline Compute Systems is a fictional company. <a href="https://github.com/loying1005/ai-rack-supply-planning">github.com/loying1005/ai-rack-supply-planning</a></div></footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

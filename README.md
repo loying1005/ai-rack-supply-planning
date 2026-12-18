@@ -155,12 +155,21 @@ python src/sensitivity.py                 # 27 settings x 30 seeds + safety stoc
 python tests/validate_tableau_data.py     # 16 checks: Python KPIs = SQL, extracts complete and consistent
 ```
 
+## Showcase page
+
+`docs/index.html` is a one-page summary of the project with interactive charts (clear-to-build by week, sensitivity tornado, safety-stock trade-off, ERP/MES root causes). It reads `docs/assets/data.js`, which `src/build_site.py` generates from `tableau/data/*.csv`, so no number on the page is typed by hand. Published with GitHub Pages from the `docs/` folder on `main`.
+
+```bash
+python src/build_site.py                  # refresh docs/assets/data.js after re-running the exports
+```
+
 ## Roadmap
 
 - [x] Week 1: data model, simulation, ETL, SQL queries, validation
 - [x] Week 2: Excel planning workbook (weekly CTB report, forecast waterfall, shortage recovery plan, E&O)
 - [x] Week 3: one-at-a-time sensitivity analysis, Tableau data sources and dashboard build guide (executive KPIs, shortage & recovery, inventory health, sensitivity)
 - [ ] Week 3b: build and publish the four dashboards on Tableau Public, add screenshots
+- [x] Showcase page (GitHub Pages)
 - [ ] Week 4 (optional): Power BI on a real public supply-chain dataset
 
 ## Tools
