@@ -157,7 +157,7 @@ python tests/validate_tableau_data.py     # 16 checks: Python KPIs = SQL, extrac
 
 ## Showcase page
 
-`docs/index.html` is a one-page summary of the project with interactive charts (clear-to-build by week, sensitivity tornado, safety-stock trade-off, supplier on-time delivery, ERP/MES root causes). It reads `docs/assets/data.js`, which `src/build_site.py` generates from `tableau/data/*.csv`, so no number on the page is typed by hand. Published with GitHub Pages from the `docs/` folder on `main`.
+`docs/index.html` is a one-page summary of the project with interactive charts (clear-to-build by week, sensitivity tornado, safety-stock trade-off, ERP/MES root causes). It reads `docs/assets/data.js`, which `src/build_site.py` generates from `tableau/data/*.csv`, so no number on the page is typed by hand. Published with GitHub Pages from the `docs/` folder on `main`.
 
 ```bash
 python src/build_site.py                  # refresh docs/assets/data.js after re-running the exports
