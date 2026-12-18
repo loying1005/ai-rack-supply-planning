@@ -1,0 +1,39 @@
+asof_week,part_id,description,supply_type,supplier_id,first_short_week,max_shortage_qty,past_due_po_qty,next_po_week,lead_time_weeks
+2,GB3-BF3,BlueField-3 B3240 DPU,nvidia_specified,SUP-A,4,408,1020,3,12
+2,GB3-M2,M.2 NVMe boot drive,purchased,SUP-B,5,159,771,3,12
+3,VR2-CPL,Cold plate set rev A (per tray),purchased,SUP-C,11,7,0,7,17
+3,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,11,1,0,7,21
+4,VR2-CPL,Cold plate set rev A (per tray),purchased,SUP-C,11,7,0,7,17
+4,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,11,1,0,7,21
+5,GB3-CX8,ConnectX-8 mezzanine board,nvidia_specified,SUP-A,6,162,1530,6,12
+5,VR2-CPL,Cold plate set rev A (per tray),purchased,SUP-C,11,7,0,7,17
+5,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,11,1,0,7,21
+6,VR2-CPL,Cold plate set rev A (per tray),purchased,SUP-C,11,7,0,7,17
+6,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,11,1,0,7,21
+8,VR2-CPL,Cold plate set rev A (per tray),purchased,SUP-C,11,7,0,9,17
+8,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,11,1,0,9,21
+9,VR2-CPL,Cold plate set rev A (per tray),purchased,SUP-C,11,7,0,10,17
+9,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,11,1,0,10,21
+10,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,11,1,2,11,21
+13,VR2-CPL-B,Cold plate set rev B (ECO replacement),purchased,SUP-C,20,5,0,20,17
+14,GB3-BF3,BlueField-3 B3240 DPU,nvidia_specified,SUP-A,16,393,1113,17,12
+14,VR2-CPL-B,Cold plate set rev B (ECO replacement),purchased,SUP-C,20,6,0,20,17
+14,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,22,2,0,15,21
+15,GB3-BF3,BlueField-3 B3240 DPU,nvidia_specified,SUP-A,16,411,1113,17,12
+15,VR2-CPL-B,Cold plate set rev B (ECO replacement),purchased,SUP-C,20,5,0,20,17
+15,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,23,1,0,16,21
+16,VR2-CPL-B,Cold plate set rev B (ECO replacement),purchased,SUP-C,20,5,0,20,17
+17,VR2-CPL-B,Cold plate set rev B (ECO replacement),purchased,SUP-C,20,23,0,20,17
+18,GB3-PSU,PSU 5.5 kW,purchased,SUP-E,19,312,2200,19,12
+18,VR2-CPL-B,Cold plate set rev B (ECO replacement),purchased,SUP-C,20,5,0,20,17
+18,VR2-CDU,Coolant distribution unit,purchased,SUP-D,24,5,4,19,23
+19,GB3-CPL,Cold plate set (per tray),purchased,SUP-C,20,22,767,20,17
+19,VR2-CPL-B,Cold plate set rev B (ECO replacement),purchased,SUP-C,20,5,0,20,17
+20,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,22,2,24,21,21
+21,VR2-MANI,Liquid cooling manifold,purchased,SUP-D,22,3,24,22,21
+21,VR2-CDU,Coolant distribution unit,purchased,SUP-D,25,2,7,22,23
+22,VR2-CDU,Coolant distribution unit,purchased,SUP-D,25,2,7,23,23
+23,VR2-BUS,Busbar 5000 A,purchased,SUP-F,24,3,17,24,12
+23,VR2-CDU,Coolant distribution unit,purchased,SUP-D,25,1,0,24,23
+24,VR2-CPL-B,Cold plate set rev B (ECO replacement),purchased,SUP-C,25,45,201,25,17
+24,GB3-CX8,ConnectX-8 mezzanine board,nvidia_specified,SUP-A,28,162,1638,25,12
