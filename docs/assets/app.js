@@ -106,13 +106,13 @@
 
   // Hero tiles ------------------------------------------------------------------
   (function tiles() {
-    const k = Object.fromEntries(D.base_kpis.map((r) => [r.kpi, r]));
-    const settings = new Set(D.tornado.map((r) => r.param + r.level)).size + 1;
+    const tot = Object.fromEntries(D.totals.map((r) => [r.product_id, r]));
+    const ss = Object.fromEntries(D.safety_stock.map((d) => [d.safety_stock_weeks, d]));
+    const ssLow = D.tornado.find((r) => r.param === "safety_stock" && r.level === "low");
     const items = [
-      [fmt(k.otd_pct.mean) + "%", "On-time delivery, base case (mean of " + D.n_seeds + " seeds)"],
-      [fmt(k.ctb_attainment_pct.mean) + "%", "Clear-to-build attainment, base case"],
-      [String(settings * D.n_seeds), "Simulation runs in the sensitivity analysis"],
-      ["52", "Automated validation checks (SQL, Excel, Tableau)"],
+      [fmt(100 * tot.VR.racks_built / tot.VR.build_target, 0) + "%", "of planned Vera Rubin racks got built. The new-product ramp is the bottleneck."],
+      [sign(ssLow.delta_vs_base) + " pts", "on-time delivery if safety stock drops from 2 weeks to 1. The biggest lever."],
+      ["3 weeks", "is the safety-stock sweet spot: " + sign(ss[3].otd_pct_mean - ss[2].otd_pct_mean) + " pts on-time; a 4th week adds only " + sign(ss[4].otd_pct_mean - ss[3].otd_pct_mean) + "."],
     ];
     const host = document.getElementById("tiles");
     items.forEach(([v, l]) => {
@@ -127,53 +127,48 @@
     document.getElementById("n-seeds").textContent = D.n_seeds;
   })();
 
-  // 1. CTB attainment by week -------------------------------------------------
+  // 1. Racks planned vs built by week, one panel per product (own y-scale) ----
   (function ctb() {
     const host = document.getElementById("chart-ctb");
-    header(host, "CTB attainment % by week", [[PROD_NAME.GB300, PROD.GB300], [PROD_NAME.VR, PROD.VR]]);
-    const W = 900, H = 340, m = { l: 44, r: 70, t: 12, b: 34 };
-    const s = svg(host, W, H, "Line chart of weekly clear-to-build attainment for GB300 and Vera Rubin");
+    header(host, "Racks per week: planned vs built", [["Build target (planned)", "var(--target)"], ["GB300 built", PROD.GB300], ["Vera Rubin built", PROD.VR]]);
     const weeks = [...new Set(D.weekly.map((r) => r.week_no))];
-    const x = lin(1, weeks.length, m.l, W - m.r);
-    const y = lin(0, 100, H - m.b, m.t);
-    yGrid(s, y, [0, 25, 50, 75, 100], m.l, W - m.r, "%");
-    weeks.forEach((w) => { if (w === 1 || w % 5 === 0) text(s, x(w), H - m.b + 18, "Wk " + w, { "text-anchor": "middle" }); });
-    const by = (p) => D.weekly.filter((r) => r.product_id === p && r.build_target > 0);
     ["GB300", "VR"].forEach((p) => {
-      const rows = by(p);
-      el("path", {
-        d: rows.map((r, i) => (i ? "L" : "M") + x(r.week_no) + "," + y(r.ctb_attainment_pct)).join(""),
-        fill: "none", stroke: PROD[p], "stroke-width": 2, "stroke-linejoin": "round",
-      }, s);
-      rows.forEach((r) => el("circle", { cx: x(r.week_no), cy: y(r.ctb_attainment_pct), r: 4, fill: PROD[p], stroke: "var(--surface-1)", "stroke-width": 2 }, s));
-      const last = rows[rows.length - 1];
-      text(s, x(last.week_no) + 10, y(last.ctb_attainment_pct) + 4, p, { class: "lbl", "font-weight": 600 });
-    });
-    // crosshair + hover columns
-    const cross = el("line", { y1: m.t, y2: H - m.b, stroke: "var(--axis)", "stroke-dasharray": "3 3", visibility: "hidden" }, s);
-    const step = x(2) - x(1);
-    weeks.forEach((w) => {
-      const hit = el("rect", { x: x(w) - step / 2, y: m.t, width: step, height: H - m.t - m.b, fill: "transparent" }, s);
-      hit.addEventListener("mousemove", (e) => {
-        cross.setAttribute("x1", x(w)); cross.setAttribute("x2", x(w)); cross.setAttribute("visibility", "visible");
-        const rows = D.weekly.filter((r) => r.week_no === w);
-        const out = [{ text: "Week " + w + " (" + rows[0].week_start + ")" }];
-        rows.forEach((r) => {
-          if (!r.build_target) { out.push({ color: PROD[r.product_id], text: r.product_id + ": no build planned" }); return; }
-          out.push({ color: PROD[r.product_id], text: `${r.product_id}: ${fmt(r.ctb_attainment_pct)}%  (built ${r.racks_built} of ${r.build_target})` });
-          if (r.gating_part_description) out.push({ text: "   gated by " + r.gating_part_description });
+      const rows = D.weekly.filter((r) => r.product_id === p);
+      const W = 900, H = 230, m = { l: 44, r: 16, t: 26, b: 30 };
+      const s = svg(host, W, H, PROD_NAME[p] + ": racks planned vs built per week");
+      text(s, m.l, 14, PROD_NAME[p], { class: "lbl", "font-weight": 600 });
+      const maxV = Math.max(...rows.map((r) => r.build_target));
+      const top = Math.ceil(maxV / 10) * 10, tick = top <= 20 ? 5 : 10;
+      const y = lin(0, top, H - m.b, m.t);
+      const ticks = []; for (let t = 0; t <= top; t += tick) ticks.push(t);
+      yGrid(s, y, ticks, m.l, W - m.r);
+      const band = (W - m.l - m.r) / weeks.length, bw = Math.min(band * 0.7, 26);
+      const xc = (w) => m.l + band * (w - 0.5);
+      weeks.forEach((w) => { if (w === 1 || w % 5 === 0) text(s, xc(w), H - m.b + 18, "Wk " + w, { "text-anchor": "middle" }); });
+      rows.forEach((r) => {
+        const cx = xc(r.week_no);
+        if (r.build_target > 0) el("rect", { x: cx - bw / 2, y: y(r.build_target), width: bw, height: y(0) - y(r.build_target), rx: 3, fill: "var(--target)" }, s);
+        if (r.racks_built > 0) el("rect", { x: cx - bw / 2 + 4, y: y(r.racks_built), width: bw - 8, height: y(0) - y(r.racks_built), rx: 2, fill: PROD[p] }, s);
+        const hit = el("rect", { x: cx - band / 2, y: m.t, width: band, height: H - m.t - m.b, fill: "transparent" }, s);
+        hit.addEventListener("mousemove", (e) => {
+          const out = [{ text: `${PROD_NAME[p]}, week ${r.week_no} (${r.week_start})` }];
+          if (!r.build_target) out.push({ text: "No build planned" });
+          else {
+            out.push({ color: PROD[p], text: `Built ${r.racks_built} of ${r.build_target} planned` });
+            out.push({ text: `Material supported ${r.ctb_racks} racks (CTB ${fmt(r.ctb_attainment_pct, 0)}%)` });
+            if (r.gating_part_description) out.push({ text: "Gated by " + r.gating_part_description });
+          }
+          showTip(e, out);
         });
-        showTip(e, out);
+        hit.addEventListener("mouseleave", hideTip);
       });
-      hit.addEventListener("mouseleave", () => { cross.setAttribute("visibility", "hidden"); hideTip(); });
     });
-
     const tot = Object.fromEntries(D.totals.map((r) => [r.product_id, r]));
     const take = document.getElementById("ctb-take");
     [
-      [`${tot.GB300.racks_built} / ${tot.GB300.build_target}`, "GB300 racks built vs planned. The mature line is gated in " + tot.GB300.gated_weeks + " of 26 weeks."],
-      [`${tot.VR.racks_built} / ${tot.VR.build_target}`, "Vera Rubin racks built vs planned. The ramping line is gated in " + tot.VR.gated_weeks + " weeks, mostly by liquid-cooling and power parts (manifolds, busbars, cold plates, PSUs)."],
-      [`${tot.VR.racks_shipped} / ${tot.VR.racks_due}`, "Vera Rubin racks shipped vs due. New-product ramps, not the mature line, drive the delivery risk."],
+      [`${tot.GB300.racks_built} / ${tot.GB300.build_target}`, "GB300 built vs planned. Mature line, gated " + tot.GB300.gated_weeks + " of 26 weeks."],
+      [`${tot.VR.racks_built} / ${tot.VR.build_target}`, "Vera Rubin built vs planned. Gated " + tot.VR.gated_weeks + " weeks, mostly cooling and power parts."],
+      [`${tot.VR.racks_shipped} / ${tot.VR.racks_due}`, "Vera Rubin shipped vs due. The ramp drives delivery risk."],
     ].forEach(([b, t]) => {
       const d = document.createElement("div");
       const bb = document.createElement("b"); bb.textContent = b;
@@ -277,9 +272,9 @@
     const r = Object.fromEntries(D.safety_stock.map((d) => [d.safety_stock_weeks, d]));
     const take = document.getElementById("ss-take");
     [
-      [sign(r[3].otd_pct_mean - r[2].otd_pct_mean) + " pts OTD", `2 → 3 weeks, for about $${fmt(r[3].hpm_inventory_usd_m_mean - r[2].hpm_inventory_usd_m_mean, 0)}m more processor-board inventory. Worth it.`],
+      [sign(r[3].otd_pct_mean - r[2].otd_pct_mean) + " pts OTD", `2 → 3 weeks, for about $${fmt(r[3].hpm_inventory_usd_m_mean - r[2].hpm_inventory_usd_m_mean, 0)}m more inventory. Worth it.`],
       [sign(r[4].otd_pct_mean - r[3].otd_pct_mean) + " pts OTD", `3 → 4 weeks, for another $${fmt(r[4].hpm_inventory_usd_m_mean - r[3].hpm_inventory_usd_m_mean, 0)}m. Diminishing returns.`],
-      ["~" + fmt(100 - r[6].otd_pct_mean, 0) + " pts gap", "remains even at 6 weeks. It comes from test failures and bonepile time, which more material cannot fix."],
+      ["~" + fmt(100 - r[6].otd_pct_mean, 0) + " pts gap", "left at 6 weeks: test failures, not material."],
     ].forEach(([b, t]) => {
       const d = document.createElement("div");
       const bb = document.createElement("b"); bb.textContent = b;
