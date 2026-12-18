@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Rack Material Planning &amp; Clear-to-Build Control Tower</title>
+<meta name="description" content="A simulated AI-rack plant building NVIDIA GB300 and Vera Rubin NVL72 racks: MRP, clear-to-build, shortage recovery, E&amp;O and ERP/MES reconciliation in Python, PostgreSQL, Excel and Tableau.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Supply chain analytics portfolio project</p>
+    <h1>AI Rack Material Planning &amp; Clear-to-Build Control Tower</h1>
+    <p class="lede">A simulated plant that builds NVIDIA GB300 and Vera Rubin NVL72 racks in parallel. I modelled the weekly cycle of a material planner and a data analyst: forecast review, MRP, clear-to-build, shortage recovery, excess &amp; obsolete stock, ERP/MES reconciliation and bonepile tracking, then tested which assumptions actually change the answer.</p>
+    <p class="note"><strong>All operating data is simulated.</strong> Rack bills of materials follow public NVIDIA and Lenovo specifications; every other number is either cited from a public source or run as a labelled low / mid / high scenario. The company, <em>Ridgeline Compute Systems</em>, is fictional.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/loying1005/ai-rack-supply-planning">View the code on GitHub</a>
+      <a class="btn" href="https://github.com/loying1005/ai-rack-supply-planning/raw/main/excel/AI_Rack_Material_Planning.xlsx">Download the Excel workbook</a>
+    </div>
+    <div class="tiles" id="tiles"></div>
+  </div>
+</header>
+
+<nav class="toc"><div class="wrap">
+  <a href="#scenario">Scenario</a><a href="#pipeline">Pipeline</a><a href="#ctb">Clear-to-build</a><a href="#sensitivity">Sensitivity</a><a href="#safety">Safety stock</a><a href="#suppliers">Suppliers</a><a href="#recon">ERP vs MES</a><a href="#tools">Tools</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="scenario">
+  <h2>The scenario</h2>
+  <p>Ridgeline Compute Systems assembles and tests liquid-cooled NVL72 racks for hyperscale and AI-lab customers. One line runs a mature <strong>GB300</strong> product; a second line ramps <strong>Vera Rubin (VR)</strong> in the second half of 2026. The simulation covers 26 weeks (2026 Q3 to Q4) after a 24-week warm-up that builds a realistic open purchase-order pipeline.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Questions the plant answers every week</h3>
+      <ol class="qs">
+        <li>How many racks can we build this week, and which part is gating?</li>
+        <li>Which parts run short in the next 8 weeks, and what can we expedite?</li>
+        <li>How much does the customer forecast move, and how far out can we trust it?</li>
+        <li>Which suppliers deliver late, and by how much?</li>
+        <li>What inventory is excess or obsolete after an engineering change?</li>
+        <li>Why do ERP and MES inventory disagree?</li>
+        <li>How many racks sit in the bonepile, and for how long?</li>
+        <li>Weekly KPIs: on-time delivery, backlog, CTB attainment, first-pass yield.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>Why it is realistic</h3>
+      <ul>
+        <li><strong>Real rack structure:</strong> 18 compute trays, 9 NVLink switch trays, 8 x 33 kW (GB300) vs 4 x 110 kW (VR) power shelves, from NVIDIA reference architectures.</li>
+        <li><strong>Three supply types:</strong> purchased, NVIDIA-specified and NVIDIA-supplied (allocated) material behave differently.</li>
+        <li><strong>Deliberately dirty data:</strong> duplicate receipts, mixed date formats, missing supplier IDs, unposted scrap, late ERP postings and wrong storage locations, all caught by the ETL and SQL and checked against an answer key.</li>
+        <li><strong>Every assumption typed:</strong> fact, published range, scenario, planner decision or modelling method, each with its source.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="pipeline">
+  <h2>What I built, week by week</h2>
+  <div class="steps">
+    <div class="step"><span class="wk">Week 1</span><h3>Data model &amp; SQL</h3><p>Week-by-week plant simulation in Python, PostgreSQL schema (master data, demand, supply, two inventory systems, operations), ETL with a data-quality issue log, and 8 business queries using CTEs and window functions.</p><p class="small">11 validation checks: BOM vs spec, inventory flow balance for every part-week, no negative stock, answer-key match.</p></div>
+    <div class="step"><span class="wk">Week 2</span><h3>Excel planning workbook</h3><p>The workbook a planner opens every Monday: CTB report, forecast waterfall with MAPE by weeks out, shortage recovery log, E&amp;O analysis, inventory health, supplier scorecard and weekly KPIs. Every report number is a formula (XLOOKUP, SUMIFS, FILTER, SORTBY).</p><p class="small">25 checks: no formula errors, results equal the SQL at several drop-down selections.</p></div>
+    <div class="step"><span class="wk">Week 3</span><h3>Sensitivity &amp; Tableau</h3><p>One-at-a-time sensitivity analysis: 13 parameters x low/high, 30 paired random seeds each, effects under 2 standard errors reported as noise. Tableau extracts and a build guide for four dashboards.</p><p class="small">16 checks: Python KPIs equal the SQL definitions exactly.</p></div>
+  </div>
+  <pre class="flow" aria-label="Pipeline diagram">parameters.yaml + parts.csv (BOM)
+        │
+        ▼
+generate_data.py ── weekly simulation ──▶ raw CSVs (with injected data issues)
+        │
+        ▼
+etl_load.py ── clean + log every fix ──▶ PostgreSQL ──▶ 8 SQL queries
+                                                     ├──▶ Excel workbook
+                                                     ├──▶ Tableau extracts
+                                                     └──▶ validation suite</pre>
+</section>
+
+<section id="ctb">
+  <h2>Clear-to-build: the new product line is the problem</h2>
+  <p class="lede2">CTB attainment = racks the material on hand could support, capped at the build target, divided by the build target. Hover a week to see what gated it. Published run (seed 42, mid scenario).</p>
+  <div class="chart" id="chart-ctb"></div>
+  <div class="takeaways" id="ctb-take"></div>
+  <details><summary>View data</summary><div id="table-ctb" class="tablewrap"></div></details>
+</section>
+
+<section id="sensitivity">
+  <h2>Which assumptions change the answer?</h2>
+  <p class="lede2">Most operating parameters have no public evidence, so each one was moved to its low and high value while everything else stayed at mid. Bars show the change in on-time delivery vs the base case (<span id="base-otd"></span>% OTD, mean of <span id="n-seeds"></span> seeds). Grey bars are within noise (under 2 standard errors). In each pair, the top bar is the parameter at its low value and the bottom bar at its high value; hover for details.</p>
+  <div class="chart" id="chart-tornado"></div>
+  <div class="grid3 findings">
+    <div class="card"><h3>Safety stock is the biggest lever</h3><p>And it is a planner decision, not an uncertainty. Cutting it from 2 weeks to 1 costs 36.5 points of on-time delivery, more than any uncertain parameter.</p></div>
+    <div class="card"><h3>Test yield and repair time hurt delivery, not CTB</h3><p>Low first-pass yield costs 16.4 points of OTD but only 3.0 points of CTB. A planner who reports only CTB would miss this test-and-repair problem.</p></div>
+    <div class="card"><h3>Lateness matters, lead-time length does not</h3><p>Supplier on-time rate of 0.70 costs 12.9 points. Moving lead times from 8 to 16 weeks stays within noise: MRP plans for a known lead time, but not for a missed promise date.</p></div>
+  </div>
+  <details><summary>View data</summary><div id="table-tornado" class="tablewrap"></div></details>
+</section>
+
+<section id="safety">
+  <h2>How much safety stock is worth it?</h2>
+  <p class="lede2">Safety stock from 0 to 6 weeks, everything else at mid, 30 seeds each. Shaded band = p10 to p90 across seeds. Inventory is in dollars only for host processor boards, the one part with a public cost estimate.</p>
+  <div class="grid2">
+    <div class="chart" id="chart-ss-otd"></div>
+    <div class="chart" id="chart-ss-inv"></div>
+  </div>
+  <div class="takeaways" id="ss-take"></div>
+  <details><summary>View data</summary><div id="table-ss" class="tablewrap"></div></details>
+</section>
+
+<section id="suppliers">
+  <h2>Supplier on-time delivery: it depends how you count</h2>
+  <p class="lede2">On-time by PO line vs on-time by quantity, per supplier. NVIDIA's allocated material often arrives as a partial shipment: almost all of the quantity comes on time, but almost no line is complete on time.</p>
+  <div class="chart" id="chart-supplier"></div>
+  <details><summary>View data</summary><div id="table-supplier" class="tablewrap"></div></details>
+</section>
+
+<section id="recon">
+  <h2>Why ERP and MES disagree</h2>
+  <p class="lede2">The SQL reconciliation finds each period where book stock (ERP) differs from physical stock (MES) and classifies the likely root cause. All three injected problem types were found and match the answer key.</p>
+  <div id="table-recon" class="tablewrap"></div>
+</section>
+
+<section id="tools">
+  <h2>Tools and skills</h2>
+  <div class="chips">
+    <span>Python (pandas, NumPy)</span><span>PostgreSQL 16</span><span>SQL: CTEs, window functions</span><span>Excel 365: XLOOKUP, FILTER, SORTBY, pivot tables</span><span>Tableau</span><span>Monte Carlo / sensitivity analysis</span><span>MRP &amp; clear-to-build logic</span><span>Data-quality testing</span><span>Git</span>
+  </div>
+  <h3>Known limitations</h3>
+  <p>No minimum order quantities (E&amp;O is understated), single sourcing (shortages are overstated), one site, weekly buckets, and one-at-a-time sensitivity does not show interactions. Full list in the <a href="https://github.com/loying1005/ai-rack-supply-planning/blob/main/docs/assumptions.md">assumption register</a>.</p>
+  <h3>Read more</h3>
+  <ul>
+    <li><a href="https://github.com/loying1005/ai-rack-supply-planning#readme">Project README</a></li>
+    <li><a href="https://github.com/loying1005/ai-rack-supply-planning/blob/main/docs/sensitivity_analysis.md">Sensitivity analysis write-up</a></li>
+    <li><a href="https://github.com/loying1005/ai-rack-supply-planning/blob/main/tableau/README.md">Tableau dashboard build guide</a></li>
+    <li><a href="https://github.com/loying1005/ai-rack-supply-planning/tree/main/sql/queries">The 8 SQL queries</a></li>
+  </ul>
+</section>
+</main>
+
+<footer><div class="wrap">Simulated data. Ridgeline Compute Systems is a fictional company. <a href="https://github.com/loying1005/ai-rack-supply-planning">github.com/loying1005/ai-rack-supply-planning</a></div></footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
