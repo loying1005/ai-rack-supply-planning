@@ -191,7 +191,7 @@
   // Display names with the base (mid) value, and short labels for each level.
   const PARAM_SHOW = {
     safety_stock: { name: "Safety stock", base: "2 wk", low: "1 wk", high: "4 wk" },
-    first_pass_yield: { name: "Test yield, GB300/VR", base: "92/82%", low: "85/70%", high: "97/92%" },
+    first_pass_yield: { name: "Racks passing test 1st time", base: "92/82%", low: "85/70%", high: "97/92%" },
     supplier_otd: { name: "Supplier on-time rate", base: "85%", low: "70%", high: "95%" },
     repair_weeks: { name: "Bonepile repair time", base: "2 wk", low: "1 wk", high: "4 wk" },
     repair_success: { name: "Repair success rate", base: "85%", low: "70%", high: "95%" },
@@ -251,7 +251,7 @@
     // Top-3 cards, built from the same rows the chart shows
     const NOTE = {
       safety_stock: "A planner decision, not an uncertainty.",
-      first_pass_yield: "A testing problem, not a parts problem.",
+      first_pass_yield: "Failed racks go to repair and ship late. Not a parts problem.",
       supplier_otd: "Lead-time length itself had no effect.",
     };
     const cards = document.getElementById("tornado-cards");
