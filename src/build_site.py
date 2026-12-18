@@ -49,7 +49,6 @@ def main():
                                      "hpm_inventory_usd_m_mean", "hpm_inventory_usd_m_p10",
                                      "hpm_inventory_usd_m_p90"]]
 
-    supplier = pd.read_csv(SRC / "supplier_otd.csv")
     erp_mes = pd.read_csv(SRC / "erp_mes_root_causes.csv")
     eo = pd.read_csv(SRC / "excess_obsolete.csv")
     eo_summary = eo.groupby("eo_class")["eo_units"].sum().reset_index()
@@ -61,7 +60,6 @@ def main():
         "base_kpis": records(base_kpis),
         "tornado": records(tornado),
         "safety_stock": records(ss),
-        "supplier": records(supplier),
         "erp_mes": records(erp_mes),
         "eo_summary": records(eo_summary),
         "n_seeds": int(base["n_seeds"]),

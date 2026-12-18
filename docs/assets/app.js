@@ -334,44 +334,6 @@
     ], D.safety_stock);
   })();
 
-  // 4. Supplier dumbbell ------------------------------------------------------
-  (function supplier() {
-    const host = document.getElementById("chart-supplier");
-    header(host, "Supplier on-time delivery %", [["By PO line", "var(--line)"], ["By quantity", "var(--qty)"]]);
-    const rows = D.supplier.slice().sort((a, b) => a.otd_line_pct - b.otd_line_pct);
-    const rowH = 34, m = { l: 300, r: 30, t: 8, b: 30 }, W = 900, H = m.t + m.b + rows.length * rowH;
-    const s = svg(host, W, H, "Dot plot of supplier on-time delivery by PO line and by quantity");
-    const x = lin(0, 100, m.l, W - m.r);
-    const grid = el("g", { class: "grid" }, s);
-    [0, 25, 50, 75, 100].forEach((t) => {
-      el("line", { x1: x(t), x2: x(t), y1: m.t, y2: H - m.b }, grid);
-      text(s, x(t), H - m.b + 18, t + "%", { "text-anchor": "middle" });
-    });
-    rows.forEach((r, i) => {
-      const cy = m.t + i * rowH + rowH / 2;
-      const name = r.supplier_name.replace(" (supplier of NVIDIA-supplied material)", " (allocated material)");
-      text(s, m.l - 12, cy + 4, name, { "text-anchor": "end", class: "lbl" });
-      el("line", { x1: x(r.otd_line_pct), x2: x(r.otd_qty_pct), y1: cy, y2: cy, stroke: "var(--axis)", "stroke-width": 2 }, s);
-      el("circle", { cx: x(r.otd_line_pct), cy, r: 6, fill: "var(--line)", stroke: "var(--surface-1)", "stroke-width": 2 }, s);
-      el("circle", { cx: x(r.otd_qty_pct), cy, r: 6, fill: "var(--qty)", stroke: "var(--surface-1)", "stroke-width": 2 }, s);
-      const hit = el("rect", { x: m.l, y: cy - rowH / 2, width: W - m.l - m.r, height: rowH, fill: "transparent" }, s);
-      hit.addEventListener("mousemove", (e) => showTip(e, [
-        { text: r.supplier_name },
-        { color: "var(--line)", text: `By PO line: ${fmt(r.otd_line_pct)}% of ${r.po_lines} lines` },
-        { color: "var(--qty)", text: `By quantity: ${fmt(r.otd_qty_pct)}%` },
-        { text: `When late: ${fmt(r.avg_weeks_late_when_late, 2)} weeks on average` },
-      ]));
-      hit.addEventListener("mouseleave", hideTip);
-    });
-    table("table-supplier", [
-      { label: "Supplier", get: (r) => r.supplier_name },
-      { label: "PO lines", get: (r) => r.po_lines, num: true },
-      { label: "OTD by line %", get: (r) => fmt(r.otd_line_pct), num: true },
-      { label: "OTD by qty %", get: (r) => fmt(r.otd_qty_pct), num: true },
-      { label: "Avg weeks late", get: (r) => fmt(r.avg_weeks_late_when_late, 2), num: true },
-    ], D.supplier);
-  })();
-
   // 5. ERP vs MES table -------------------------------------------------------
   table("table-recon", [
     { label: "Part", get: (r) => r.part_id },
