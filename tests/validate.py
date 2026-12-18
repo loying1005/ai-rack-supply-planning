@@ -28,7 +28,7 @@ def q(cur, sql):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--scenario", default="mid")
-    ap.add_argument("--dsn", default=os.environ.get("PG_DSN", "host=/tmp user=postgres dbname=fii_scm"))
+    ap.add_argument("--dsn", default=os.environ.get("PG_DSN", "host=/tmp user=postgres dbname=rack_scm"))
     a = ap.parse_args()
     key = json.loads((ROOT / "tests" / f"injected_issues_answer_key_{a.scenario}.json").read_text())
 

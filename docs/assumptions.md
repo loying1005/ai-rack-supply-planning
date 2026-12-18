@@ -10,36 +10,33 @@ All IDs (B1, C1, D, E1 ...) are referenced from `config/parameters.yaml` and `co
 
 ## A. Target role profile (AI server manufacturing)
 
+Built from typical public job postings for AI-server manufacturing roles; no single employer is modelled.
+
 | Role | What the project has to show |
 |---|---|
 | Data Analyst | Tableau dashboards for factory management (60% of the role), SQL, Python, PostgreSQL, Excel; plus: electronics manufacturing, Git |
 | Material Planner | Product lines incl. **VR systems and GB300 racks**; weekly CTB report, shortage recovery, forecast waterfall, E&O, inventory health |
 | Global Service Project Coordinator | Daily trackers and KPI dashboards; data discrepancy investigation; SAP storage locations, MES clean-up, bonepile disposition |
 
-"VR = Vera Rubin" is an inference from context; the posting does not spell it out.
+"VR = Vera Rubin" is an inference from context; the postings do not spell it out.
 
 ## B. Reference plant (public information)
 
-The simulated plant is generic. These public facts about one real U.S. AI-rack plant were used to decide that GB300 and Vera Rubin should run in parallel.
+The simulated plant, **Ridgeline Compute Systems**, is fictional (see the README). Only industry-level public facts were used to decide that a U.S. rack plant would build GB300 and Vera Rubin in parallel.
 
 | # | Fact | Cred. | Source |
 |---|---|---|---|
-| B1 | NVIDIA: Foxconn's Houston factory manufactures NVIDIA AI systems, **including GB300 tray modules** | High | [NVIDIA blog](https://blogs.nvidia.com/blog/nvidia-and-partners-build-in-america-for-america/) |
-| B2 | Material Planner posting lists VR systems and GB300 racks | High | Job posting |
-| B3 | Foxconn to build DSX POD containerised data centres in Houston with Vera Rubin installed; first units early 2027 (reported 2026-12-02) | Medium | [Supply Chain 24/7](https://www.supplychain247.com/article/nvidia-foxconn-houston-modular-ai-data-centers/business) |
-| B4 | 2025 Reuters report: Houston expected to start GB300 production in Q1 2026 (pre-start expectation) | Medium | [Assembly Magazine](https://www.assemblymag.com/articles/99356-foxconn-may-deploy-humanoid-robots-at-texas-assembly-plant) |
-| B5 | NVIDIA + Foxconn robots on GB300 **tester tray** assembly: busbar >95% success, multi-connector 90-95% | High | [Focus Taiwan](https://focustaiwan.tw/sci-tech/202610050008) |
-| B6 | Claim that this is "live production in Houston" | **Low - not used** (CNA / Taipei Times do not say Houston) | TechTimes |
+| B1 | NVIDIA: U.S. partner factories manufacture NVIDIA AI systems, **including GB300 tray modules** | High | [NVIDIA blog](https://blogs.nvidia.com/blog/nvidia-and-partners-build-in-america-for-america/) |
+| B2 | Material Planner postings in AI-server manufacturing list VR systems and GB300 racks | High | Job postings |
 
 Plant volumes and rack-vs-tray mix: **no public data.**
 
-## C. Product timeline (Foxconn group)
+## C. Product timeline (NVIDIA)
 
 | # | Fact | Cred. | Source |
 |---|---|---|---|
-| C1 | Foxconn rotating CEO: Vera Rubin validation completes in Q3, volume shipments from Q4; GB-series demand stable at least into 2027 | High | [Economic Daily News](https://money.udn.com/money/story/5612/9793922) |
-| C2 | Next-gen AI rack: mass production Q3, shipments Q4, mainstream product in 2027 | High | [CNA](https://cna.com.tw/news/afe/202610040183.aspx) |
-| C3 | Reported SpaceX GB300 order shipping Q4 2026 - Q1 2027 | Medium | Wccftech (media relay) |
+| C1 | NVIDIA CFO (Q1 FY2027 call, 2026-05-20): Vera Rubin production shipments start in Q3, ramp continues into Q4; demand for GB300 NVL72 "particularly strong"; Blackwell and Rubin revenue foreseen through calendar 2027 | High | [NVIDIA earnings call transcript](https://s201.q4cdn.com/141608511/files/doc_financials/2027/q1/NVDA-Q1-2027-Earnings-Call-20-May-2026-5_00-PM-ET.pdf) |
+| C2 | NVIDIA (2026-05-31): Vera Rubin ramping into full production; system builders in full-scale production; production shipments begin "this fall" | High | [NVIDIA newsroom](https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory) |
 
 **GB300 and VR run in parallel. No GB300 ramp-down is assumed.**
 
@@ -71,7 +68,7 @@ Sources (High): [NVIDIA GB300 RA](https://docs.nvidia.com/reference-architecture
 
 HPM unit cost used in the model = E1 x E3 / 36 (GPU portion only; excludes CPU). All other unit costs: **not available -> left blank.**
 
-## F. Lead times (market-wide, not FII terms)
+## F. Lead times (market-wide, not any one company's terms)
 
 | # | Part | Lead time | Cred. | Source |
 |---|---|---|---|---|
