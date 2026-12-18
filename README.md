@@ -2,7 +2,7 @@
 
 **A simulated AI-rack plant building NVIDIA GB300 and Vera Rubin NVL72 racks in parallel. It runs the weekly cycle of a material planner and a data analyst: forecast review, MRP, clear-to-build, shortage recovery, E&O, ERP/MES reconciliation and bonepile tracking.**
 
-> **All operating data in this repository is simulated.** The rack bills of materials follow public NVIDIA and Lenovo specifications. Every other number is either taken from a cited public source or run as an explicitly labelled scenario parameter. Nothing here is Foxconn, FII or NVIDIA internal data. See [`docs/assumptions.md`](docs/assumptions.md).
+> **All operating data in this repository is simulated.** The rack bills of materials follow public NVIDIA and Lenovo specifications. Every other number is either taken from a cited public source or run as an explicitly labelled scenario parameter. See [`docs/assumptions.md`](docs/assumptions.md).
 
 ---
 
