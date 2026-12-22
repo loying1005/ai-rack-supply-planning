@@ -147,7 +147,12 @@ The validation recalculates the workbook in LibreOffice (24.8 or later, for XLOO
 | Supplier lateness matters, lead-time length does not | Supplier on-time 0.70: -12.9 pts; lead times 8 vs 16 weeks: within noise |
 | Conclusions do not depend on the volume guess | GB300 10 vs 40 racks/week: within noise on every ratio |
 
-**Tableau.** `src/export_for_tableau.py` exports the SQL results (plus `sql/tableau/inventory_health_weekly.sql`) to `tableau/data/`. [`tableau/README.md`](tableau/README.md) is a step-by-step build guide for four dashboards (Executive KPIs, Shortage & Recovery, Inventory Health, Sensitivity) with every calculated field and the numbers each view should show.
+**Tableau.** `src/export_for_tableau.py` exports the SQL results (plus `sql/tableau/inventory_health_weekly.sql`) to `tableau/data/`. [`tableau/README.md`](tableau/README.md) is a step-by-step build guide with every calculated field and the numbers each view should show. Two dashboards are published on Tableau Public: **[AI Rack Supply Planning Dashboards](https://public.tableau.com/app/profile/loyingwu/viz/AI_Rack_Supply_Planning_Dashboards/ExecutiveKPIs)**
+
+- **Executive KPIs**: weekly on-time delivery, clear-to-build attainment and first-pass test yield for GB300 and Vera Rubin.
+- **Shortage & Recovery**: the gating part each week, projected shortages, and past-due POs to expedite or pull in. Example: in week 18 the GB300 power supply (GB3-PSU) gates the build at 17 racks vs 18 needed; the projected shortage peaks at 312 units, and 2,200 past-due units could cover it if expedited.
+
+The guide also covers two more dashboards (Inventory Health, Sensitivity) that are not built yet.
 
 ```bash
 python src/export_for_tableau.py          # tableau/data/*.csv from the SQL queries (uses PG_DSN)
@@ -157,7 +162,7 @@ python tests/validate_tableau_data.py     # 16 checks: Python KPIs = SQL, extrac
 
 ## Showcase page
 
-`docs/index.html` is a one-page summary of the project with interactive charts (clear-to-build by week, sensitivity tornado, safety-stock trade-off, ERP/MES root causes). It reads `docs/assets/data.js`, which `src/build_site.py` generates from `tableau/data/*.csv`, so no number on the page is typed by hand. Published with GitHub Pages from the `docs/` folder on `main`.
+`docs/index.html` is a one-page summary of the project with interactive charts and the embedded Tableau dashboards (clear-to-build by week, sensitivity tornado, safety-stock trade-off, ERP/MES root causes). It reads `docs/assets/data.js`, which `src/build_site.py` generates from `tableau/data/*.csv`, so no number on the page is typed by hand. Published with GitHub Pages from the `docs/` folder on `main`.
 
 ```bash
 python src/build_site.py                  # refresh docs/assets/data.js after re-running the exports
@@ -168,7 +173,8 @@ python src/build_site.py                  # refresh docs/assets/data.js after re
 - [x] Week 1: data model, simulation, ETL, SQL queries, validation
 - [x] Week 2: Excel planning workbook (weekly CTB report, forecast waterfall, shortage recovery plan, E&O)
 - [x] Week 3: one-at-a-time sensitivity analysis, Tableau data sources and dashboard build guide (executive KPIs, shortage & recovery, inventory health, sensitivity)
-- [ ] Week 3b: build and publish the four dashboards on Tableau Public, add screenshots
+- [x] Week 3b: publish the Executive KPIs and Shortage & Recovery dashboards on Tableau Public
+- [ ] Optional: Inventory Health and Sensitivity dashboards
 - [x] Showcase page (GitHub Pages)
 - [ ] Week 4 (optional): Power BI on a real public supply-chain dataset
 

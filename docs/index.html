@@ -16,6 +16,7 @@
     <p class="note">Simulated data, fictional company. Rack BOMs follow public NVIDIA specs; 52 automated checks pass.</p>
     <div class="cta">
       <a class="btn primary" href="https://github.com/loying1005/ai-rack-supply-planning">View the code on GitHub</a>
+      <a class="btn" href="https://public.tableau.com/app/profile/loyingwu/viz/AI_Rack_Supply_Planning_Dashboards/ExecutiveKPIs">Open the Tableau dashboards</a>
       <a class="btn" href="https://github.com/loying1005/ai-rack-supply-planning/raw/main/excel/AI_Rack_Material_Planning.xlsx">Download the Excel workbook</a>
     </div>
     <p class="kf">Key findings</p>
@@ -24,7 +25,7 @@
 </header>
 
 <nav class="toc"><div class="wrap">
-  <a href="#scenario">Scenario</a><a href="#pipeline">What I built</a><a href="#ctb">Clear-to-build</a><a href="#sensitivity">Sensitivity</a><a href="#safety">Safety stock</a><a href="#recon">ERP vs MES</a><a href="#tools">Tools</a>
+  <a href="#scenario">Scenario</a><a href="#pipeline">What I built</a><a href="#tableau">Dashboards</a><a href="#ctb">Clear-to-build</a><a href="#sensitivity">Sensitivity</a><a href="#safety">Safety stock</a><a href="#recon">ERP vs MES</a><a href="#tools">Tools</a>
 </div></nav>
 
 <main class="wrap">
@@ -49,8 +50,15 @@
   <div class="steps">
     <div class="step"><span class="wk">Week 1 · Python + SQL</span><h3>Simulation &amp; database</h3><p>Weekly plant simulation, PostgreSQL schema, ETL that catches injected data errors, 8 business queries.</p><span class="badge">11 checks pass</span></div>
     <div class="step"><span class="wk">Week 2 · Excel</span><h3>Planning workbook</h3><p>CTB report, forecast waterfall, shortage recovery, E&amp;O, supplier scorecard. All formulas.</p><span class="badge">25 checks pass</span></div>
-    <div class="step"><span class="wk">Week 3 · Tableau</span><h3>Sensitivity &amp; dashboards</h3><p>13 parameters x low/high x 30 seeds to find which assumptions matter. Four dashboard designs.</p><span class="badge">16 checks pass</span></div>
+    <div class="step"><span class="wk">Week 3 · Tableau</span><h3>Sensitivity &amp; dashboards</h3><p>13 parameters x low/high x 30 seeds to find which assumptions matter. Two published Tableau dashboards.</p><span class="badge">16 checks pass</span></div>
   </div>
+</section>
+
+<section id="tableau">
+  <h2>Tableau dashboards</h2>
+  <p class="lede2">Two dashboards for the weekly plant review: <strong>Executive KPIs</strong> (on-time delivery, clear-to-build, test yield) and <strong>Shortage &amp; Recovery</strong> (which part gates the build, and what to expedite). Example: in week 18 the GB300 power supply (GB3-PSU) gates the build at 17 racks vs 18 needed; the shortage peaks at 312 units, and 2,200 past-due units could cover it if expedited.</p>
+  <div class="viz"><iframe src="https://public.tableau.com/views/AI_Rack_Supply_Planning_Dashboards/ExecutiveKPIs?:showVizHome=no&amp;:embed=true&amp;:tabs=yes" title="AI Rack Supply Planning dashboards on Tableau Public" loading="lazy" allowfullscreen></iframe></div>
+  <p class="small"><a href="https://public.tableau.com/app/profile/loyingwu/viz/AI_Rack_Supply_Planning_Dashboards/ExecutiveKPIs">Open full screen on Tableau Public</a></p>
 </section>
 
 <section id="ctb">
