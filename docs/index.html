@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Rack Material Planning &amp; Clear-to-Build Control Tower</title>
 <meta name="description" content="A simulated AI-rack plant building NVIDIA GB300 and Vera Rubin NVL72 racks: MRP, clear-to-build, shortage recovery, E&amp;O and ERP/MES reconciliation in Python, PostgreSQL, Excel and Tableau.">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=2">
 </head>
 <body>
 <header class="hero">
@@ -57,7 +57,7 @@
 <section id="tableau">
   <h2>Tableau dashboards</h2>
   <p class="lede2">Two dashboards for the weekly plant review: <strong>Executive KPIs</strong> (on-time delivery, clear-to-build, test yield) and <strong>Shortage &amp; Recovery</strong> (which part gates the build, and what to expedite). Example: in week 18 the GB300 power supply (GB3-PSU) gates the build at 17 racks vs 18 needed; the shortage peaks at 312 units, and 2,200 past-due units could cover it if expedited.</p>
-  <div class="viz"><iframe src="https://public.tableau.com/views/AI_Rack_Supply_Planning_Dashboards/ExecutiveKPIs?:showVizHome=no&amp;:embed=true&amp;:tabs=yes" title="AI Rack Supply Planning dashboards on Tableau Public" loading="lazy" allowfullscreen></iframe></div>
+  <div class="viz"><iframe width="1300" height="1050" style="width:100%;height:1050px;border:0;display:block" src="https://public.tableau.com/views/AI_Rack_Supply_Planning_Dashboards/ExecutiveKPIs?:showVizHome=no&amp;:embed=true&amp;:tabs=yes" title="AI Rack Supply Planning dashboards on Tableau Public" loading="lazy" allowfullscreen></iframe></div>
   <p class="small"><a href="https://public.tableau.com/app/profile/loyingwu/viz/AI_Rack_Supply_Planning_Dashboards/ExecutiveKPIs">Open full screen on Tableau Public</a></p>
 </section>
 
@@ -112,7 +112,7 @@
 <footer><div class="wrap">Simulated data. Ridgeline Compute Systems is a fictional company. <a href="https://github.com/loying1005/ai-rack-supply-planning">github.com/loying1005/ai-rack-supply-planning</a></div></footer>
 
 <div id="tip" class="tip" role="tooltip" hidden></div>
-<script src="assets/data.js"></script>
-<script src="assets/app.js"></script>
+<script src="assets/data.js?v=2"></script>
+<script src="assets/app.js?v=2"></script>
 </body>
 </html>
